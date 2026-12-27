@@ -374,6 +374,23 @@ inline int Simulate(int number,bool b,bool& valid){
 struct Session {
     int index=0,picked=-1,score=0,attempts=0;
     bool seen[Total]{};
+    bool mastered[Total]{};
+    int pending = 0;
+
+    // Search once around the deck, including the current trial last.
+    bool Seek(bool review)
+    {
+        for (int step = 1; step <= Total; ++step)
+        {
+            const int target = (index + step) % Total;
+            if (review ? (seen[target] && !mastered[target]) : !seen[target])
+            {
+                Move(step);
+                return true;
+            }
+        }
+        return false;
+    }
     const Challenge& Current() const {return Challenges[index];}
     void Move(int step){index=((index+step)%Total+Total)%Total;picked=-1;}
     bool Answer(int choice){
@@ -382,7 +399,20 @@ struct Session {
         int a=Simulate(index+21,false,valid),b=Simulate(index+21,true,valid);
         if(!valid||a!=Current().firstValue||b!=Current().secondValue)return false;
         picked=choice;
-        if(!seen[index]){++attempts;score+=int((b>a)==bool(choice));seen[index]=true;}
+        const bool correct = (b > a) == bool(choice);
+        if (!seen[index])
+        {
+            seen[index] = true;
+            ++attempts;
+            if (correct) ++score;
+            else ++pending;
+        }
+        else if (correct && !mastered[index])
+        {
+            --pending;
+        }
+        // Comparing the other outcome after success never reopens a trial.
+        if (correct) mastered[index] = true;
         return true;
     }
 };

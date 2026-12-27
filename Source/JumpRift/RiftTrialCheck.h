@@ -8,6 +8,7 @@ inline int CheckAll()
 {
     static_assert(Total == 180);
     Session Run;
+    Session Review;
     for (int Index = 0; Index < Total; ++Index)
     {
         const int Number = Index + 21;
@@ -24,6 +25,11 @@ inline int CheckAll()
             return Number;
         Run.Move(0);
         if (!Run.Answer(1 - Winner) || Run.attempts != Index + 1 || Run.score != Index + 1)
+            return Number;
+        if (Run.pending != 0 || Review.index != Index || !Review.Answer(1 - Winner) ||
+            Review.pending != 1 || !Review.Seek(true) || Review.index != Index ||
+            !Review.Answer(Winner) || Review.pending != 0 || Review.score != 0 ||
+            Review.attempts != Index + 1 || Review.Seek(false) != (Index + 1 < Total))
             return Number;
         Run.Move(1);
     }

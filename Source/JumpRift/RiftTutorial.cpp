@@ -143,7 +143,17 @@ void ARiftHUD::DrawTutorial()
                         {X100,518,702,54},30,Best100?Gold:Paper,1);
                 }
             }
-            Fit(TEXT("Only the first choice scores. Retry to compare both outcomes."),{110,591,1380,36},22,Mist,1);
+            const int32 Unseen100 = RiftTrials::Total - Trials100.attempts;
+            Button({84,584,330,54},FString::Printf(TEXT("Review misses (%d)"),Trials100.pending),
+                EAction::TutorialPage,308,Trials100.pending > 0);
+            Button({1162,584,330,54},FString::Printf(TEXT("Unanswered (%d)"),Unseen100),
+                EAction::TutorialPage,309,Unseen100 > 0);
+            const TCHAR* Progress100 = !Unseen100 && !Trials100.pending
+                ? TEXT("All 180 solved! Your first-choice score is final.")
+                : Trials100.seen[Index100] && !Trials100.mastered[Index100]
+                    ? TEXT("Retry and choose the best result to clear this miss.")
+                    : TEXT("Only your first choice counts toward your score.");
+            Fit(Progress100,{430,591,716,36},22,Mist,1);
             Button({84,672,252,56},TEXT("Back 20"),EAction::TutorialPage,306);
             Button({362,672,252,56},TEXT("Previous trial"),EAction::TutorialPage,301);
             Button({640,672,252,56},TEXT("Retry"),EAction::TutorialPage,305,Done100);

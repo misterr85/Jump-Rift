@@ -308,6 +308,8 @@ void ARiftHUD::HandleFront(const FHit& Hit)
                         case 305: Trials100.Move(0); break;
                         case 306: Trials100.Move(-20); break;
                         case 307: Trials100.Move(20); break;
+                        case 308: Trials100.Seek(true); break;
+                        case 309: Trials100.Seek(false); break;
                         default: break;
                     }
                 }

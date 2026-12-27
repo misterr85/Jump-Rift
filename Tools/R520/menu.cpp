@@ -71,6 +71,34 @@ struct Probe
 };
 int main()
 {
+    Probe review;
+    review.press(300);
+    review.render();
+    assert(!review.active[308] && review.active[309]);
+    auto best = [&]() {
+        const auto& item = review.Trials100.Current();
+        return item.secondValue > item.firstValue ? 304 : 303;
+    };
+    review.press(best() == 303 ? 304 : 303);
+    review.press(309);
+    assert(review.Trials100.index == 1);
+    review.press(best() == 303 ? 304 : 303);
+    review.press(308);
+    assert(review.Trials100.index == 0 && review.Trials100.pending == 2);
+    review.press(best());
+    review.press(305);
+    review.press(best() == 303 ? 304 : 303);
+    assert(review.Trials100.pending == 1);
+    review.press(308);
+    assert(review.Trials100.index == 1);
+    review.press(308);
+    review.press(best());
+    review.render();
+    assert(!review.active[308] && review.Trials100.score == 0 && review.Trials100.attempts == 2);
+    review.press(301);
+    review.press(309);
+    assert(review.Trials100.index == 2);
+
     Probe p;
     p.press(300);
     p.press(306);
@@ -87,6 +115,10 @@ int main()
         p.press(302);
     }
     assert(p.Trials100.attempts == 180 && p.Trials100.index == 0);
+    p.render();
+    assert(!p.active[309] && !p.active[308] && p.Trials100.pending == 0);
+    assert(!p.Trials100.Seek(true) && !p.Trials100.Seek(false));
+    puts("Miss review, unanswered navigation, wraparound and first-choice scoring passed");
     p.press(301);
     assert(p.Trials100.index == 179);
     p.press(100);

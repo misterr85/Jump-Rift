@@ -23,3 +23,7 @@ The packaged -RiftCheck now tests both choices in every challenge, duplicate sub
 Before release, repeat the [technical handoff](R520-TECHNICAL-HANDOFF.md) deck and portrait reviews, exercise the fourth tutorial page with mouse and controller, check attack timing with sound and reduced motion, and compare a disposable save before and after practice. Check [omitted media](R520-MISSING-FILES.csv) against the installed content. Counts alone cannot verify missing animation frames or portrait fidelity.
 
 The Windows build, packaged runtime checks and manual reviews are pending. The earlier Windows record applies only to the baseline.
+
+### Practice review
+
+Open How To Play, lesson 4, then Rule challenges. Answer two trials incorrectly. Review misses should cycle between them, including across the end of the deck. A correct retry removes that trial from review while keeping the original score. Unanswered skips every attempted trial. Each shortcut disables when its count reaches zero. Solving every trial displays a completion message. These counts last for the current HUD session only.
