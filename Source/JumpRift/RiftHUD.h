@@ -5,6 +5,9 @@
 #include "GameFramework/GameModeBase.h"
 #include "GameFramework/HUD.h"
 #include "RiftRules.h"
+#include "RiftCombat25.h"
+#include "RiftPractice40.h"
+#include "RiftChallenges.h"
 #include "RiftOpener.h"
 #include "RiftCampaign.h"
 #include "RiftGamepad.h"
@@ -122,7 +125,8 @@ private:
     void CheckPortraits();
     uint64 AttackVariation = 0;
     // The mixer starts on the next audio buffer. Keep travel and contact independent.
-    static constexpr double ReleaseCue = .16 - .018, ImpactCue = .42 - .018;
+    static constexpr double ReleaseCue = .16 - .018, ImpactCue = RiftCombat25::Contact - .018;
+    uint64 PresentedResolution = 0;
     uint64 StrikeNumber = 0, HeardRelease = 0, HeardStrike = 0, HeardFall = 0;
     void StrikeAudio(double Beat, bool bBegin = false);
     void CancelStrikeAudio() { HeardRelease = HeardStrike = HeardFall = StrikeNumber; }
@@ -172,7 +176,9 @@ private:
     TMap<int32, int32> LastLoreLines;
     TMap<int32, uint16> LoreReplayMasks;
     int32 WorldZoom = 1, PathNode = INDEX_NONE;
-    int32 TutorialPage = 0;
+    RiftReactions40::Practice Lab40;
+    RiftTrials::Session Trials100;
+    int32 TutorialPage = 0, LessonDetail = 0;
     double CreditsAt = 0;
     bool bWorldReview = false;
     bool bPopulationReview = false;
@@ -419,8 +425,8 @@ private:
     void DrawMenuButton(FFrame R, const FString& Value, EAction Action, int32 A, bool bEnabled, bool bPrimary);
     uint64 MenuKey(EAction Action, int32 A) const;
     void Chip(FFrame R, const FString& Value, FLinearColor Color);
-    void DrawCardArt(int32 Card, FFrame R, bool bAnimated = false);
-    void CardFace(int32 Card, FFrame R, bool bSelected = false, bool bMinimal = false, bool bAnimated = false);
+    void DrawCardArt(int32 Card, FFrame R, bool bAnimated = false, bool bHandPortrait = false);
+    void CardFace(int32 Card, FFrame R, bool bSelected = false, bool bMinimal = false, bool bAnimated = false, bool bHandPortrait = false);
     void CardBack(FFrame R, FLinearColor Color);
     void DrawBackdrop();
     void DrawTop();

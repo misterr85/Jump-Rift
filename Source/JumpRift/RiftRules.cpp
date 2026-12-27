@@ -766,6 +766,7 @@ int32 FRiftDuel::DirectAttackers() const
 int32 FRiftDuel::TeamDirectAttack()
 {
     if (!DirectAttackers()) return 0;
+    ++ResolutionSerial;
     const int32 Enemy = 1 - Active;
     int64 Total = 0;
     for (int32 Slot = 0; Slot < 3; ++Slot)
@@ -823,7 +824,7 @@ FString FRiftDuel::Forecast(int32 Source, int32 Target, bool bSpread) const
         if (Source == INDEX_NONE || !HasSkill(Active, Source, 19))
             for (const FRiftUnit& Unit : Rival.Units)
                 if (Cards.IsValidIndex(Unit.Card))
-                    return FString::Printf(TEXT("Direct attack blocked by %s"), *Cards[Unit.Card].Name);
+                    return FString::Printf(TEXT("Direct needs an empty field / Blocked by %s"), *Cards[Unit.Card].Name);
 
         int32 Total = 0;
         for (int32 Lane = 0; Lane < 3; ++Lane)
@@ -831,7 +832,9 @@ FString FRiftDuel::Forecast(int32 Source, int32 Target, bool bSpread) const
                 Total += Atk(Active, Lane);
         if (!Total) return {};
         const int32 Loss = FMath::Min(Total, Rival.LP);
-        return FString::Printf(TEXT("Direct -%d LP  |  %d LP left"), Loss, Rival.LP - Loss);
+        if (Source != INDEX_NONE && Rival.CountUnits() && HasSkill(Active, Source, 19))
+            return FString::Printf(TEXT("Skill 19 / Bypass blockers / Direct -%d LP / %d LP left"), Loss, Rival.LP - Loss);
+        return FString::Printf(TEXT("Empty field / Direct -%d LP / %d LP left"), Loss, Rival.LP - Loss);
     }
 
     if (Source == INDEX_NONE || (Target != SpreadTarget &&
@@ -840,11 +843,11 @@ FString FRiftDuel::Forecast(int32 Source, int32 Target, bool bSpread) const
     {
         if (Hit.bEvaded) return FString(TEXT("Evade"));
         FString Hint = FString::Printf(TEXT("%d DEF"), Hit.After);
-        if (Hit.bPierced) Hint += TEXT(" | Ward pierced");
-        if (Hit.bWard) Hint += TEXT(" | Ward spent");
+        if (Hit.bPierced) Hint += TEXT(" / Ward pierced");
+        if (Hit.bWard) Hint += TEXT(" / Ward spent");
         else if (Hit.bRestored) Hint += TEXT(" | Restored");
         else if (Hit.bImmune) Hint += TEXT(" | Immune");
-        else if (Hit.bFallen) Hint += TEXT(" | Falls");
+        else if (Hit.bFallen) Hint += TEXT(" / Falls");
         return Hint;
     };
 
@@ -866,10 +869,10 @@ FString FRiftDuel::Forecast(int32 Source, int32 Target, bool bSpread) const
             if (Hit.bEvaded) { Summary += TEXT("Evade"); continue; }
             // Quote power separately from the remaining DEF after protection.
             Summary += FString::Printf(TEXT("%d ATK "), Full / 2);
-            if (Hit.bWard) Summary += TEXT("1 DEF Ward");
+            if (Hit.bWard) Summary += TEXT("1 DEF Ward spent");
             else if (Hit.bRestored) Summary += FString::Printf(TEXT("%d DEF restored"), Hit.After);
             else if (Hit.bImmune) Summary += TEXT("Immune");
-            else if (Hit.bFallen) Summary += Hit.bPierced ? TEXT("Pierce falls") : TEXT("Falls");
+            else if (Hit.bFallen) Summary += Hit.bPierced ? TEXT("0 DEF Pierce falls") : TEXT("0 DEF Falls");
             else Summary += FString::Printf(TEXT("%d DEF"), Hit.After);
         }
         return Summary;
@@ -925,6 +928,7 @@ FRiftBattle FRiftDuel::Attack(int32 Slot, int32 Target)
 
     FRiftUnit& Source = Seats[Active].Units[Slot];
     Source.bSpent = true;
+    Result.ResolutionId = ++ResolutionSerial;
     Result.bValid = true;
     Result.bSpread = bSpread;
     Result.Side = Active;
@@ -949,6 +953,9 @@ FRiftBattle FRiftDuel::Attack(int32 Slot, int32 Target)
             FRiftUnit& Guard = Seats[Enemy].Units[Lane];
             FRiftBattle::FLane& Outcome = Result.Lanes[Lane];
             Outcome.Card = Guard.Card;
+            Outcome.ResolutionId = Result.ResolutionId;
+            Outcome.PowerAtImpact = Power;
+            Outcome.MaxBefore = MaxDef(Enemy, Lane);
             if (Cards[Cards[Guard.Card].Base].Id == TEXT("crew-09") && !Guard.bEffectsNegated && !Guard.bEvadedThisTurn)
             {
                 Guard.bEvadedThisTurn = true;
@@ -963,6 +970,7 @@ FRiftBattle FRiftDuel::Attack(int32 Slot, int32 Target)
                 Guard.FlatDefense += Atk(Enemy, Lane);
                 Guard.bZeroAttack = true;
             }
+            Outcome.MaxBefore = MaxDef(Enemy, Lane);
             Hit.DefBefore = Def(Enemy, Lane);
             const bool bPierce = Cards[Result.Card].Effect == ERiftEffect::Pierce;
             const bool bLethal = Power >= Hit.DefBefore;
@@ -1007,7 +1015,9 @@ FRiftBattle FRiftDuel::Attack(int32 Slot, int32 Target)
                     }
             }
             Hit.Text = FString::Printf(TEXT("-%d DEF"), Hit.DefLoss);
-            if (Hit.Fallen != INDEX_NONE) Hit.Text += TEXT(" / DESTROYED");
+            if (Outcome.bFallen) Hit.Text += Outcome.bPierced ? TEXT(" / WARD PIERCED / DESTROYED") : TEXT(" / DESTROYED");
+            else if (Outcome.bRestored) Hit.Text += TEXT(" / RESTORED");
+            else if (Outcome.bImmune) Hit.Text += TEXT(" / IMMUNE");
             else if (Hit.bWardSaved) Hit.Text += TEXT(" / WARD SAVED");
             else if (Hit.bImmune) Hit.Text += TEXT(" / IMMUNE");
             if (Lane == Result.Target)
@@ -1016,7 +1026,7 @@ FRiftBattle FRiftDuel::Attack(int32 Slot, int32 Target)
                 Result.DefLoss = Hit.DefLoss;
                 Result.bWardSaved = Hit.bWardSaved;
                 Result.bImmune = Hit.bImmune;
-                Result.Fallen = Hit.Fallen;
+                Result.Fallen = Outcome.bFallen ? Hit.Fallen : INDEX_NONE;
             }
             if (bSpread) Result.Text += FString::Printf(TEXT(" Lane %d: %s."), Lane + 1, *Hit.Text);
             else Result.Text = Hit.Text;

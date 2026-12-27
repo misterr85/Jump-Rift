@@ -1,6 +1,6 @@
 # Jump Rift
 
-Private R520 integration baseline for Unreal Engine 5.6.1 on Windows. The native source matches R23. Later work through R519 requires a separate comparison before merging.
+R520 integration candidate for Unreal Engine 5.6.1 on Windows. Commit 91d0273 preserves R23. The current branch adds native practice, roster and combat changes. See [candidate validation](Documentation/R520-CANDIDATE.md) for scope and open checks.
 
 Open `JumpRift.uproject` from the repository root. The eight handoff packages are already extracted. Start with the [technical handoff](Documentation/R520-TECHNICAL-HANDOFF.md), [build instructions](Documentation/R520-BUILD-INSTRUCTIONS.md) and [integration notes](Documentation/R520-INTEGRATION-NOTES.md).
 

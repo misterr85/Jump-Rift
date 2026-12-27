@@ -3,7 +3,7 @@
 // This is a pure presentation pass: replay, slow frames and skip cannot apply damage.
 void ARiftHUD::FieldStrike(float T, FVector2D Start, FVector2D End, FLinearColor Accent)
 {
-    constexpr float Release = .16f, Contact = .42f, Finish = 1.14f;
+    constexpr float Release = .16f, Contact = RiftCombat25::Contact, Finish = 1.14f;
     const auto& Match = bFolio ? Folio : Duel;
     if (T < 0.f || T >= Finish || !LastBattle.bValid || !Match.Cards.IsValidIndex(LastBattle.Card)) return;
 
@@ -357,23 +357,27 @@ void ARiftHUD::FieldStrike(float T, FVector2D Start, FVector2D End, FLinearColor
                 Tri(P(0,-.68f),P(-.32f,-.28f),P(0,.12f),Pen);
                 Tri(P(0,-.68f),P(.32f,-.28f),P(0,.12f),Edge);
             }
-            else if (Result.bWard)
+            else if (Result.bWard || Result.bPierced)
             {
-                // Two square jaws close around a horizontal pin.
+                const float Phase25 = RiftCombat25::Fold(Since, bReducedMotion || bQuiet);
+                const bool Cut25 = Result.bPierced;
+                const float Gap25 = Cut25 ? .24f + Phase25*.22f : .34f*(1.f-Phase25);
+                const FLinearColor Teal25 = Alpha(Cyan, Opacity);
                 for (int32 S : {-1,1})
                 {
-                    StrokeMark(P(.22f*S,-.47f),P(.58f*S,-.47f));
-                    StrokeMark(P(.58f*S,-.54f),P(.58f*S,.54f));
-                    StrokeMark(P(.58f*S,.47f),P(.22f*S,.47f));
+                    const float Hinge = S*(.50f + Gap25);
+                    const float Toe = S*(.09f + Gap25);
+                    Line(P(Hinge,-.43f),P(Hinge,.43f),Teal25,R*.17f);
+                    StrokeMark(P(Hinge,-.43f),P(Toe,-.23f));
+                    StrokeMark(P(Hinge,.43f),P(Toe,.23f));
                 }
-                Line(P(-.39f,0),P(.39f,0),Edge,.23f*R);
-            }
-            else if (Result.bPierced)
-            {
-                // Diagonal needle and eye, independent of incoming direction.
-                const FVector2D Eye = P(-.39f,.39f);
-                Ring(Eye,R*.21f,R*.21f,Pen,R*.115f,1.f,0);
-                Tri(P(-.31f,.13f),P(-.13f,.31f),P(.76f,-.76f),Pen);
+                if (Cut25)
+                {
+                    const FVector2D Exit25 = Aim + Axis*(R*(.2f+Phase25));
+                    Line(Aim-Axis*R,Exit25,Edge,R*.16f);
+                    Wedge(Exit25-Axis*(.32f*R), Exit25, R*.19f, Pen);
+                }
+                else Line(P(-.32f,0),P(.32f,0),Teal25,R*.18f);
             }
             else if (Result.bImmune)
             {
