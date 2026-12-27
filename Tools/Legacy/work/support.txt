@@ -1,0 +1,160 @@
+@Trigun
+Cross Punisher|boost|650
+AGL Arms .45 Long Colt|boost|450
+Cybernetic Arm SMG|burn|450
+Twin Derringers|burn|300
+Milly's Stungun|stun|0
+Angel Arm Restraint|ward|0
+Plant Capsule|heal|850
+Project SEEDS Emergency Kit|heal|600
+Bernardelli Insurance Badge|draw|1
+Satellite Uplink|draw|2
+Crimson Nail Case|weaken|550
+Eye of Michael Serum|guard|650
+#July City
+#Augusta City
+#The Sandsteamer
+@Gundam
+RX-78-2 Beam Saber|boost|550
+Gundam Shield|guard|700
+Hyper Bazooka|burn|600
+Heat Hawk|boost|500
+Gouf Heat Rod|stun|0
+I-Field Generator|ward|0
+Minovsky Particles|weaken|450
+Haro|draw|1
+Psycho-Frame|boost|700
+GN Drive|draw|2
+Repair Hangar|heal|750
+Alaya-Vijnana Interface|boost|650
+#Side 7
+#A Baoa Qu
+#Jaburo
+@Dragon Ball Super
+Senzu Bean|heal|1000
+Dragon Radar|draw|2
+Power Pole|boost|500
+Flying Nimbus|ward|0
+Potara Earrings|boost|700
+Time Machine|draw|1
+Z Sword|boost|600
+Capsule Case|draw|1
+Scouter|weaken|500
+Mafuba Jar|stun|0
+Galactic Patrol Blaster|burn|500
+Saiyan Battle Armor|guard|750
+#World Martial Arts Tournament
+#Hyperbolic Time Chamber
+#Tournament of Power Arena
+@Naruto
+Kunai|boost|450
+Shuriken|burn|350
+Explosive Tag|burn|550
+Smoke Bomb|ward|0
+Summoning Scroll|draw|2
+Soldier Pill|heal|700
+Samehada|weaken|600
+Gunbai|guard|650
+Chakra Blade|boost|550
+Sealing Tag|stun|0
+Flying Raijin Kunai|ward|0
+Gourd of Sand|guard|750
+#Valley of the End
+#Hidden Leaf Village
+#Forest of Death
+@Bleach
+Tensa Zangetsu|boost|650
+Sode no Shirayuki|stun|0
+Benihime|ward|0
+Hōgyoku|heal|900
+Substitute Shinigami Badge|draw|1
+Tenshintai|draw|2
+Gikongan|guard|650
+Seele Schneider|boost|500
+Gintō|burn|500
+Soul Cutter|boost|550
+Reiatsu Concealing Cloak|ward|0
+Zabimaru|weaken|550
+#Seireitei
+#Las Noches
+#Karakura Town
+@One Piece
+Straw Hat|ward|0
+Enma|boost|700
+Wado Ichimonji|boost|550
+Yoru|boost|650
+Clima-Tact|burn|500
+Seastone Cuffs|stun|0
+Log Pose|draw|1
+Eternal Pose|draw|2
+Den Den Mushi|draw|1
+Rumble Ball|guard|750
+Sake Cup|heal|800
+Paw-Paw Bubble|weaken|550
+#Marineford
+#Wano Country
+#Enies Lobby
+@Inuyasha
+Tessaiga|boost|650
+Tenseiga|heal|950
+Bakusaiga|weaken|650
+Hiraikotsu|burn|550
+Sacred Arrow|burn|500
+Shikon Jewel Shard|boost|600
+Kotodama Beads|stun|0
+Kanna's Mirror|ward|0
+Demon Slayer Mask|guard|650
+Totosai's Forge Tools|draw|2
+Jinenji's Herbs|heal|600
+Tenseiga's Scabbard|ward|0
+#Sacred Tree Shrine
+#Mount Hakurei
+#Naraku's Castle
+@Yu Yu Hakusho
+Spirit Sword|boost|550
+Rose Whip|stun|0
+Jagan Bandage|ward|0
+Spirit Wave Orb|heal|850
+Mafūkan Pacifier|stun|0
+Spirit Detective Lens|draw|2
+Demon Compass|draw|1
+Death Seed|weaken|550
+Trace Eyes Bomb|burn|550
+Bui's Battle Axe|boost|650
+Ice Sword|guard|650
+Botan's Oar|ward|0
+#Dark Tournament Arena
+#Genkai's Temple
+#Demon World
+@Sailor Moon
+Moon Stick|heal|850
+Silver Crystal|heal|1050
+Cutie Moon Rod|boost|550
+Mercury Computer|draw|2
+Mars Ofuda|stun|0
+Jupiter's Lightning Rod|burn|550
+Venus Chain|weaken|550
+Tuxedo Mask's Rose|ward|0
+Space Sword|boost|650
+Deep Aqua Mirror|ward|0
+Garnet Rod|stun|0
+Silence Glaive|boost|700
+#Moon Kingdom
+#Hikawa Shrine
+#Crystal Tokyo
+@Yu-Gi-Oh!
+Millennium Puzzle|draw|2
+Millennium Eye|weaken|550
+Millennium Rod|stun|0
+Millennium Ring|boost|550
+Millennium Necklace|ward|0
+Duel Disk|boost|500
+Duel Runner|draw|1
+Mirror Force|ward|0
+Monster Reborn|heal|850
+Spellbinding Circle|stun|0
+Mystical Space Typhoon|burn|550
+Magical Hats|guard|700
+#Duelist Kingdom
+#Battle City
+#Duel Academy

@@ -1,0 +1,1065 @@
+Group,Key,FirstDirectPathUnderArt,Expected,PresentOnPC,Delivered
+Sequence,video/arena,video/arena/000,61,61,0
+Sequence,video/attacks/00-c00,video/attacks/00-c00/000,49,49,0
+Sequence,video/attacks/00-c01,video/attacks/00-c01/000,49,49,0
+Sequence,video/attacks/00-c02,video/attacks/00-c02/000,49,49,0
+Sequence,video/attacks/00-c03,video/attacks/00-c03/000,49,49,0
+Sequence,video/attacks/00-c04,video/attacks/00-c04/000,49,49,0
+Sequence,video/attacks/00-c05,video/attacks/00-c05/000,49,49,0
+Sequence,video/attacks/00-c06,video/attacks/00-c06/000,49,49,0
+Sequence,video/attacks/00-c07,video/attacks/00-c07/000,49,49,0
+Sequence,video/attacks/00-c08,video/attacks/00-c08/000,49,49,0
+Sequence,video/attacks/00-c09,video/attacks/00-c09/000,49,49,0
+Sequence,video/attacks/00-c10,video/attacks/00-c10/000,49,49,0
+Sequence,video/attacks/00-c11,video/attacks/00-c11/000,49,49,0
+Sequence,video/attacks/00-c12,video/attacks/00-c12/000,49,49,0
+Sequence,video/attacks/00-c13,video/attacks/00-c13/000,49,49,0
+Sequence,video/attacks/00-c14,video/attacks/00-c14/000,49,49,0
+Sequence,video/attacks/00-c15,video/attacks/00-c15/000,49,49,0
+Sequence,video/attacks/00-c16,video/attacks/00-c16/000,49,49,0
+Sequence,video/attacks/00-c17,video/attacks/00-c17/000,62,62,0
+Sequence,video/attacks/00-c18,video/attacks/00-c18/000,49,49,0
+Sequence,video/attacks/00-c19,video/attacks/00-c19/000,62,62,0
+Sequence,video/attacks/00-c20,video/attacks/00-c20/000,62,62,0
+Sequence,video/attacks/00-c21,video/attacks/00-c21/000,62,62,0
+Sequence,video/attacks/00-c22,video/attacks/00-c22/000,62,62,0
+Sequence,video/attacks/00-c23,video/attacks/00-c23/000,62,62,0
+Sequence,video/attacks/00-c24,video/attacks/00-c24/000,62,62,0
+Sequence,video/attacks/01-c00,video/attacks/01-c00/000,49,49,0
+Sequence,video/attacks/01-c01,video/attacks/01-c01/000,49,49,0
+Sequence,video/attacks/01-c02,video/attacks/01-c02/000,49,49,0
+Sequence,video/attacks/01-c03,video/attacks/01-c03/000,49,49,0
+Sequence,video/attacks/01-c04,video/attacks/01-c04/000,49,49,0
+Sequence,video/attacks/01-c05,video/attacks/01-c05/000,49,49,0
+Sequence,video/attacks/01-c06,video/attacks/01-c06/000,62,62,0
+Sequence,video/attacks/01-c07,video/attacks/01-c07/000,62,62,0
+Sequence,video/attacks/01-c08,video/attacks/01-c08/000,62,62,0
+Sequence,video/attacks/01-c09,video/attacks/01-c09/000,62,62,0
+Sequence,video/attacks/01-c10,video/attacks/01-c10/000,49,49,0
+Sequence,video/attacks/01-c11,video/attacks/01-c11/000,49,49,0
+Sequence,video/attacks/01-c12,video/attacks/01-c12/000,49,49,0
+Sequence,video/attacks/01-c13,video/attacks/01-c13/000,62,62,0
+Sequence,video/attacks/01-c14,video/attacks/01-c14/000,49,49,0
+Sequence,video/attacks/01-c15,video/attacks/01-c15/000,49,49,0
+Sequence,video/attacks/01-c16,video/attacks/01-c16/000,62,62,0
+Sequence,video/attacks/01-c17,video/attacks/01-c17/000,62,62,0
+Sequence,video/attacks/01-c18,video/attacks/01-c18/000,49,49,0
+Sequence,video/attacks/01-c19,video/attacks/01-c19/000,62,62,0
+Sequence,video/attacks/01-c20,video/attacks/01-c20/000,62,62,0
+Sequence,video/attacks/01-c21,video/attacks/01-c21/000,49,49,0
+Sequence,video/attacks/01-c22,video/attacks/01-c22/000,62,62,0
+Sequence,video/attacks/01-c23,video/attacks/01-c23/000,49,49,0
+Sequence,video/attacks/01-c24,video/attacks/01-c24/000,62,62,0
+Sequence,video/attacks/02-c00,video/attacks/02-c00/000,49,49,0
+Sequence,video/attacks/02-c01,video/attacks/02-c01/000,62,62,0
+Sequence,video/attacks/02-c02,video/attacks/02-c02/000,62,62,0
+Sequence,video/attacks/02-c03,video/attacks/02-c03/000,62,62,0
+Sequence,video/attacks/02-c04,video/attacks/02-c04/000,62,62,0
+Sequence,video/attacks/02-c05,video/attacks/02-c05/000,62,62,0
+Sequence,video/attacks/02-c06,video/attacks/02-c06/000,62,62,0
+Sequence,video/attacks/02-c07,video/attacks/02-c07/000,62,62,0
+Sequence,video/attacks/02-c08,video/attacks/02-c08/000,62,62,0
+Sequence,video/attacks/02-c09,video/attacks/02-c09/000,62,62,0
+Sequence,video/attacks/02-c10,video/attacks/02-c10/000,62,62,0
+Sequence,video/attacks/02-c11,video/attacks/02-c11/000,62,62,0
+Sequence,video/attacks/02-c12,video/attacks/02-c12/000,62,62,0
+Sequence,video/attacks/02-c13,video/attacks/02-c13/000,62,62,0
+Sequence,video/attacks/02-c14,video/attacks/02-c14/000,62,62,0
+Sequence,video/attacks/02-c15,video/attacks/02-c15/000,62,62,0
+Sequence,video/attacks/02-c16,video/attacks/02-c16/000,62,62,0
+Sequence,video/attacks/02-c17,video/attacks/02-c17/000,62,62,0
+Sequence,video/attacks/02-c18,video/attacks/02-c18/000,62,62,0
+Sequence,video/attacks/02-c19,video/attacks/02-c19/000,62,62,0
+Sequence,video/attacks/02-c20,video/attacks/02-c20/000,62,62,0
+Sequence,video/attacks/02-c21,video/attacks/02-c21/000,62,62,0
+Sequence,video/attacks/02-c22,video/attacks/02-c22/000,62,62,0
+Sequence,video/attacks/02-c23,video/attacks/02-c23/000,62,62,0
+Sequence,video/attacks/02-c24,video/attacks/02-c24/000,62,62,0
+Sequence,video/attacks/03-c00,video/attacks/03-c00/000,49,49,0
+Sequence,video/attacks/03-c01,video/attacks/03-c01/000,62,62,0
+Sequence,video/attacks/03-c02,video/attacks/03-c02/000,62,62,0
+Sequence,video/attacks/03-c03,video/attacks/03-c03/000,62,62,0
+Sequence,video/attacks/03-c04,video/attacks/03-c04/000,62,62,0
+Sequence,video/attacks/03-c05,video/attacks/03-c05/000,62,62,0
+Sequence,video/attacks/03-c06,video/attacks/03-c06/000,62,62,0
+Sequence,video/attacks/03-c07,video/attacks/03-c07/000,62,62,0
+Sequence,video/attacks/03-c08,video/attacks/03-c08/000,62,62,0
+Sequence,video/attacks/03-c09,video/attacks/03-c09/000,62,62,0
+Sequence,video/attacks/03-c10,video/attacks/03-c10/000,62,62,0
+Sequence,video/attacks/03-c11,video/attacks/03-c11/000,62,62,0
+Sequence,video/attacks/03-c12,video/attacks/03-c12/000,62,62,0
+Sequence,video/attacks/03-c13,video/attacks/03-c13/000,62,62,0
+Sequence,video/attacks/03-c14,video/attacks/03-c14/000,62,62,0
+Sequence,video/attacks/03-c15,video/attacks/03-c15/000,62,62,0
+Sequence,video/attacks/03-c16,video/attacks/03-c16/000,62,62,0
+Sequence,video/attacks/03-c17,video/attacks/03-c17/000,62,62,0
+Sequence,video/attacks/03-c18,video/attacks/03-c18/000,62,62,0
+Sequence,video/attacks/03-c19,video/attacks/03-c19/000,62,62,0
+Sequence,video/attacks/03-c20,video/attacks/03-c20/000,62,62,0
+Sequence,video/attacks/03-c21,video/attacks/03-c21/000,62,62,0
+Sequence,video/attacks/03-c22,video/attacks/03-c22/000,62,62,0
+Sequence,video/attacks/03-c23,video/attacks/03-c23/000,62,62,0
+Sequence,video/attacks/03-c24,video/attacks/03-c24/000,62,62,0
+Sequence,video/attacks/04-c00,video/attacks/04-c00/000,62,62,0
+Sequence,video/attacks/04-c01,video/attacks/04-c01/000,62,62,0
+Sequence,video/attacks/04-c02,video/attacks/04-c02/000,62,62,0
+Sequence,video/attacks/04-c03,video/attacks/04-c03/000,62,62,0
+Sequence,video/attacks/04-c04,video/attacks/04-c04/000,62,62,0
+Sequence,video/attacks/04-c05,video/attacks/04-c05/000,62,62,0
+Sequence,video/attacks/04-c06,video/attacks/04-c06/000,62,62,0
+Sequence,video/attacks/04-c07,video/attacks/04-c07/000,62,62,0
+Sequence,video/attacks/04-c08,video/attacks/04-c08/000,49,49,0
+Sequence,video/attacks/04-c09,video/attacks/04-c09/000,62,62,0
+Sequence,video/attacks/04-c10,video/attacks/04-c10/000,62,62,0
+Sequence,video/attacks/04-c11,video/attacks/04-c11/000,62,62,0
+Sequence,video/attacks/04-c12,video/attacks/04-c12/000,62,62,0
+Sequence,video/attacks/04-c13,video/attacks/04-c13/000,62,62,0
+Sequence,video/attacks/04-c14,video/attacks/04-c14/000,62,62,0
+Sequence,video/attacks/04-c15,video/attacks/04-c15/000,62,62,0
+Sequence,video/attacks/04-c16,video/attacks/04-c16/000,62,62,0
+Sequence,video/attacks/04-c17,video/attacks/04-c17/000,62,62,0
+Sequence,video/attacks/04-c18,video/attacks/04-c18/000,62,62,0
+Sequence,video/attacks/04-c19,video/attacks/04-c19/000,62,62,0
+Sequence,video/attacks/04-c20,video/attacks/04-c20/000,62,62,0
+Sequence,video/attacks/04-c21,video/attacks/04-c21/000,62,62,0
+Sequence,video/attacks/04-c22,video/attacks/04-c22/000,62,62,0
+Sequence,video/attacks/04-c23,video/attacks/04-c23/000,62,62,0
+Sequence,video/attacks/04-c24,video/attacks/04-c24/000,62,62,0
+Sequence,video/attacks/05-c00,video/attacks/05-c00/000,62,62,0
+Sequence,video/attacks/05-c01,video/attacks/05-c01/000,62,62,0
+Sequence,video/attacks/05-c02,video/attacks/05-c02/000,62,62,0
+Sequence,video/attacks/05-c03,video/attacks/05-c03/000,62,62,0
+Sequence,video/attacks/05-c04,video/attacks/05-c04/000,62,62,0
+Sequence,video/attacks/05-c05,video/attacks/05-c05/000,62,62,0
+Sequence,video/attacks/05-c06,video/attacks/05-c06/000,62,62,0
+Sequence,video/attacks/05-c07,video/attacks/05-c07/000,62,62,0
+Sequence,video/attacks/05-c08,video/attacks/05-c08/000,62,62,0
+Sequence,video/attacks/05-c09,video/attacks/05-c09/000,62,62,0
+Sequence,video/attacks/05-c10,video/attacks/05-c10/000,62,62,0
+Sequence,video/attacks/05-c11,video/attacks/05-c11/000,62,62,0
+Sequence,video/attacks/05-c12,video/attacks/05-c12/000,62,62,0
+Sequence,video/attacks/05-c13,video/attacks/05-c13/000,62,62,0
+Sequence,video/attacks/05-c14,video/attacks/05-c14/000,62,62,0
+Sequence,video/attacks/05-c15,video/attacks/05-c15/000,62,62,0
+Sequence,video/attacks/05-c16,video/attacks/05-c16/000,62,62,0
+Sequence,video/attacks/05-c17,video/attacks/05-c17/000,62,62,0
+Sequence,video/attacks/05-c18,video/attacks/05-c18/000,62,62,0
+Sequence,video/attacks/05-c19,video/attacks/05-c19/000,62,62,0
+Sequence,video/attacks/05-c20,video/attacks/05-c20/000,62,62,0
+Sequence,video/attacks/05-c21,video/attacks/05-c21/000,62,62,0
+Sequence,video/attacks/05-c22,video/attacks/05-c22/000,62,62,0
+Sequence,video/attacks/05-c23,video/attacks/05-c23/000,62,62,0
+Sequence,video/attacks/05-c24,video/attacks/05-c24/000,62,62,0
+Sequence,video/attacks/06-c00,video/attacks/06-c00/000,62,62,0
+Sequence,video/attacks/06-c01,video/attacks/06-c01/000,49,49,0
+Sequence,video/attacks/06-c02,video/attacks/06-c02/000,62,62,0
+Sequence,video/attacks/06-c03,video/attacks/06-c03/000,49,49,0
+Sequence,video/attacks/06-c04,video/attacks/06-c04/000,62,62,0
+Sequence,video/attacks/06-c05,video/attacks/06-c05/000,62,62,0
+Sequence,video/attacks/06-c06,video/attacks/06-c06/000,49,49,0
+Sequence,video/attacks/06-c07,video/attacks/06-c07/000,62,62,0
+Sequence,video/attacks/06-c08,video/attacks/06-c08/000,62,62,0
+Sequence,video/attacks/06-c09,video/attacks/06-c09/000,62,62,0
+Sequence,video/attacks/06-c10,video/attacks/06-c10/000,49,49,0
+Sequence,video/attacks/06-c11,video/attacks/06-c11/000,62,62,0
+Sequence,video/attacks/06-c12,video/attacks/06-c12/000,62,62,0
+Sequence,video/attacks/06-c13,video/attacks/06-c13/000,62,62,0
+Sequence,video/attacks/06-c14,video/attacks/06-c14/000,62,62,0
+Sequence,video/attacks/06-c15,video/attacks/06-c15/000,62,62,0
+Sequence,video/attacks/06-c16,video/attacks/06-c16/000,62,62,0
+Sequence,video/attacks/06-c17,video/attacks/06-c17/000,62,62,0
+Sequence,video/attacks/06-c18,video/attacks/06-c18/000,62,62,0
+Sequence,video/attacks/06-c19,video/attacks/06-c19/000,62,62,0
+Sequence,video/attacks/06-c20,video/attacks/06-c20/000,62,62,0
+Sequence,video/attacks/06-c21,video/attacks/06-c21/000,62,62,0
+Sequence,video/attacks/06-c22,video/attacks/06-c22/000,62,62,0
+Sequence,video/attacks/06-c23,video/attacks/06-c23/000,62,62,0
+Sequence,video/attacks/06-c24,video/attacks/06-c24/000,62,62,0
+Sequence,video/attacks/07-c00,video/attacks/07-c00/000,62,62,0
+Sequence,video/attacks/07-c01,video/attacks/07-c01/000,49,49,0
+Sequence,video/attacks/07-c02,video/attacks/07-c02/000,49,49,0
+Sequence,video/attacks/07-c03,video/attacks/07-c03/000,49,49,0
+Sequence,video/attacks/07-c04,video/attacks/07-c04/000,49,49,0
+Sequence,video/attacks/07-c05,video/attacks/07-c05/000,62,62,0
+Sequence,video/attacks/07-c06,video/attacks/07-c06/000,62,62,0
+Sequence,video/attacks/07-c07,video/attacks/07-c07/000,62,62,0
+Sequence,video/attacks/07-c08,video/attacks/07-c08/000,62,62,0
+Sequence,video/attacks/07-c09,video/attacks/07-c09/000,62,62,0
+Sequence,video/attacks/07-c10,video/attacks/07-c10/000,62,62,0
+Sequence,video/attacks/07-c11,video/attacks/07-c11/000,62,62,0
+Sequence,video/attacks/07-c12,video/attacks/07-c12/000,62,62,0
+Sequence,video/attacks/07-c13,video/attacks/07-c13/000,62,62,0
+Sequence,video/attacks/07-c14,video/attacks/07-c14/000,62,62,0
+Sequence,video/attacks/07-c15,video/attacks/07-c15/000,62,62,0
+Sequence,video/attacks/07-c16,video/attacks/07-c16/000,62,62,0
+Sequence,video/attacks/07-c17,video/attacks/07-c17/000,62,62,0
+Sequence,video/attacks/07-c18,video/attacks/07-c18/000,62,62,0
+Sequence,video/attacks/07-c19,video/attacks/07-c19/000,62,62,0
+Sequence,video/attacks/07-c20,video/attacks/07-c20/000,62,62,0
+Sequence,video/attacks/07-c21,video/attacks/07-c21/000,62,62,0
+Sequence,video/attacks/07-c22,video/attacks/07-c22/000,62,62,0
+Sequence,video/attacks/07-c23,video/attacks/07-c23/000,62,62,0
+Sequence,video/attacks/07-c24,video/attacks/07-c24/000,62,62,0
+Sequence,video/attacks/08-c00,video/attacks/08-c00/000,62,62,0
+Sequence,video/attacks/08-c01,video/attacks/08-c01/000,62,62,0
+Sequence,video/attacks/08-c02,video/attacks/08-c02/000,62,62,0
+Sequence,video/attacks/08-c03,video/attacks/08-c03/000,62,62,0
+Sequence,video/attacks/08-c04,video/attacks/08-c04/000,62,62,0
+Sequence,video/attacks/08-c05,video/attacks/08-c05/000,62,62,0
+Sequence,video/attacks/08-c06,video/attacks/08-c06/000,62,62,0
+Sequence,video/attacks/08-c07,video/attacks/08-c07/000,62,62,0
+Sequence,video/attacks/08-c08,video/attacks/08-c08/000,62,62,0
+Sequence,video/attacks/08-c09,video/attacks/08-c09/000,62,62,0
+Sequence,video/attacks/08-c10,video/attacks/08-c10/000,62,62,0
+Sequence,video/attacks/08-c11,video/attacks/08-c11/000,62,62,0
+Sequence,video/attacks/08-c12,video/attacks/08-c12/000,62,62,0
+Sequence,video/attacks/08-c13,video/attacks/08-c13/000,62,62,0
+Sequence,video/attacks/08-c14,video/attacks/08-c14/000,62,62,0
+Sequence,video/attacks/08-c15,video/attacks/08-c15/000,62,62,0
+Sequence,video/attacks/08-c16,video/attacks/08-c16/000,62,62,0
+Sequence,video/attacks/08-c17,video/attacks/08-c17/000,62,62,0
+Sequence,video/attacks/08-c18,video/attacks/08-c18/000,62,62,0
+Sequence,video/attacks/08-c19,video/attacks/08-c19/000,62,62,0
+Sequence,video/attacks/08-c20,video/attacks/08-c20/000,62,62,0
+Sequence,video/attacks/08-c21,video/attacks/08-c21/000,62,62,0
+Sequence,video/attacks/08-c22,video/attacks/08-c22/000,62,62,0
+Sequence,video/attacks/08-c23,video/attacks/08-c23/000,62,62,0
+Sequence,video/attacks/08-c24,video/attacks/08-c24/000,62,62,0
+Sequence,video/attacks/09-c00,video/attacks/09-c00/000,49,49,0
+Sequence,video/attacks/09-c01,video/attacks/09-c01/000,62,62,0
+Sequence,video/attacks/09-c02,video/attacks/09-c02/000,49,49,0
+Sequence,video/attacks/09-c03,video/attacks/09-c03/000,49,49,0
+Sequence,video/attacks/09-c04,video/attacks/09-c04/000,62,62,0
+Sequence,video/attacks/09-c05,video/attacks/09-c05/000,62,62,0
+Sequence,video/attacks/09-c06,video/attacks/09-c06/000,62,62,0
+Sequence,video/attacks/09-c07,video/attacks/09-c07/000,62,62,0
+Sequence,video/attacks/09-c08,video/attacks/09-c08/000,62,62,0
+Sequence,video/attacks/09-c09,video/attacks/09-c09/000,49,49,0
+Sequence,video/attacks/09-c10,video/attacks/09-c10/000,62,62,0
+Sequence,video/attacks/09-c11,video/attacks/09-c11/000,62,62,0
+Sequence,video/attacks/09-c12,video/attacks/09-c12/000,62,62,0
+Sequence,video/attacks/09-c13,video/attacks/09-c13/000,62,62,0
+Sequence,video/attacks/09-c14,video/attacks/09-c14/000,62,62,0
+Sequence,video/attacks/09-c15,video/attacks/09-c15/000,62,62,0
+Sequence,video/attacks/09-c16,video/attacks/09-c16/000,62,62,0
+Sequence,video/attacks/09-c17,video/attacks/09-c17/000,62,62,0
+Sequence,video/attacks/09-c18,video/attacks/09-c18/000,62,62,0
+Sequence,video/attacks/09-c19,video/attacks/09-c19/000,62,62,0
+Sequence,video/attacks/09-c20,video/attacks/09-c20/000,62,62,0
+Sequence,video/attacks/09-c21,video/attacks/09-c21/000,62,62,0
+Sequence,video/attacks/09-c22,video/attacks/09-c22/000,62,62,0
+Sequence,video/attacks/09-c23,video/attacks/09-c23/000,62,62,0
+Sequence,video/attacks/09-c24,video/attacks/09-c24/000,62,62,0
+Sequence,video/attacks/bungusly-lurking-fisherman,video/attacks/bungusly-lurking-fisherman/000,62,62,0
+Sequence,video/attacks/crew-01,video/attacks/crew-01/000,62,62,0
+Sequence,video/attacks/crew-02,video/attacks/crew-02/000,62,62,0
+Sequence,video/attacks/crew-03-character,video/attacks/crew-03-character/000,61,61,0
+Sequence,video/attacks/crew-04,video/attacks/crew-04/000,62,62,0
+Sequence,video/attacks/crew-05,video/attacks/crew-05/000,62,62,0
+Sequence,video/attacks/crew-05-bel,video/attacks/crew-05-bel/000,62,62,0
+Sequence,video/attacks/crew-05-shim,video/attacks/crew-05-shim/000,62,62,0
+Sequence,video/attacks/crew-05-twin-embrace,video/attacks/crew-05-twin-embrace/000,62,62,0
+Sequence,video/attacks/crew-06,video/attacks/crew-06/000,62,62,0
+Sequence,video/attacks/crew-07,video/attacks/crew-07/000,62,62,0
+Sequence,video/attacks/crew-08,video/attacks/crew-08/000,62,62,0
+Sequence,video/attacks/crew-09,video/attacks/crew-09/000,62,62,0
+Sequence,video/attacks/crew-10,video/attacks/crew-10/000,62,62,0
+Sequence,video/attacks/crew-11,video/attacks/crew-11/000,62,62,0
+Sequence,video/attacks/crew-12,video/attacks/crew-12/000,62,62,0
+Sequence,video/attacks/crew-13,video/attacks/crew-13/000,62,62,0
+Sequence,video/attacks/crew-14,video/attacks/crew-14/000,62,62,0
+Sequence,video/attacks/crew-15,video/attacks/crew-15/000,62,62,0
+Sequence,video/attacks/crew-16,video/attacks/crew-16/000,62,62,0
+Sequence,video/attacks/crew-17,video/attacks/crew-17/000,62,62,0
+Sequence,video/attacks/crew-18,video/attacks/crew-18/000,62,62,0
+Sequence,video/attacks/crew-19,video/attacks/crew-19/000,62,62,0
+Sequence,video/attacks/crew-20,video/attacks/crew-20/000,62,62,0
+Sequence,video/attacks/crew-21,video/attacks/crew-21/000,62,62,0
+Sequence,video/attacks/crew-lp,video/attacks/crew-lp/000,62,62,0
+Sequence,video/attacks/crew-scooby,video/attacks/crew-scooby/000,62,62,0
+Sequence,video/attacks/rvs-8509,video/attacks/rvs-8509/000,62,62,0
+Sequence,video/card-previews/00-c00,video/card-previews/00-c00/000,12,12,0
+Sequence,video/card-previews/00-m00,video/card-previews/00-m00/000,16,16,0
+Sequence,video/card-previews/00-m01,video/card-previews/00-m01/000,15,15,0
+Sequence,video/card-previews/00-m02,video/card-previews/00-m02/000,13,13,0
+Sequence,video/card-previews/00-m03,video/card-previews/00-m03/000,15,15,0
+Sequence,video/card-previews/00-m04,video/card-previews/00-m04/000,14,14,0
+Sequence,video/card-previews/00-m05,video/card-previews/00-m05/000,17,17,0
+Sequence,video/card-previews/00-m06,video/card-previews/00-m06/000,16,16,0
+Sequence,video/card-previews/00-m07,video/card-previews/00-m07/000,17,17,0
+Sequence,video/card-previews/00-m08,video/card-previews/00-m08/000,15,15,0
+Sequence,video/card-previews/00-m09,video/card-previews/00-m09/000,15,15,0
+Sequence,video/card-previews/00-m10,video/card-previews/00-m10/000,17,17,0
+Sequence,video/card-previews/00-m11,video/card-previews/00-m11/000,15,15,0
+Sequence,video/card-previews/01-m00,video/card-previews/01-m00/000,15,15,0
+Sequence,video/card-previews/01-m01,video/card-previews/01-m01/000,15,15,0
+Sequence,video/card-previews/01-m02,video/card-previews/01-m02/000,15,15,0
+Sequence,video/card-previews/01-m03,video/card-previews/01-m03/000,15,15,0
+Sequence,video/card-previews/01-m04,video/card-previews/01-m04/000,15,15,0
+Sequence,video/card-previews/01-m05,video/card-previews/01-m05/000,15,15,0
+Sequence,video/card-previews/01-m06,video/card-previews/01-m06/000,15,15,0
+Sequence,video/card-previews/01-m07,video/card-previews/01-m07/000,15,15,0
+Sequence,video/card-previews/01-m08,video/card-previews/01-m08/000,15,15,0
+Sequence,video/card-previews/01-m09,video/card-previews/01-m09/000,15,15,0
+Sequence,video/card-previews/01-m10,video/card-previews/01-m10/000,15,15,0
+Sequence,video/card-previews/01-m11,video/card-previews/01-m11/000,15,15,0
+Sequence,video/card-previews/02-m00,video/card-previews/02-m00/000,17,17,0
+Sequence,video/card-previews/02-m01,video/card-previews/02-m01/000,17,17,0
+Sequence,video/card-previews/02-m02,video/card-previews/02-m02/000,15,15,0
+Sequence,video/card-previews/02-m03,video/card-previews/02-m03/000,16,16,0
+Sequence,video/card-previews/02-m04,video/card-previews/02-m04/000,16,16,0
+Sequence,video/card-previews/02-m05,video/card-previews/02-m05/000,16,16,0
+Sequence,video/card-previews/02-m06,video/card-previews/02-m06/000,16,16,0
+Sequence,video/card-previews/02-m07,video/card-previews/02-m07/000,15,15,0
+Sequence,video/card-previews/02-m08,video/card-previews/02-m08/000,15,15,0
+Sequence,video/card-previews/02-m09,video/card-previews/02-m09/000,17,17,0
+Sequence,video/card-previews/02-m10,video/card-previews/02-m10/000,15,15,0
+Sequence,video/card-previews/02-m11,video/card-previews/02-m11/000,16,16,0
+Sequence,video/card-previews/03-m00,video/card-previews/03-m00/000,15,15,0
+Sequence,video/card-previews/03-m01,video/card-previews/03-m01/000,13,13,0
+Sequence,video/card-previews/03-m02,video/card-previews/03-m02/000,16,16,0
+Sequence,video/card-previews/03-m03,video/card-previews/03-m03/000,16,16,0
+Sequence,video/card-previews/03-m04,video/card-previews/03-m04/000,17,17,0
+Sequence,video/card-previews/03-m05,video/card-previews/03-m05/000,17,17,0
+Sequence,video/card-previews/03-m06,video/card-previews/03-m06/000,15,15,0
+Sequence,video/card-previews/03-m07,video/card-previews/03-m07/000,16,16,0
+Sequence,video/card-previews/03-m08,video/card-previews/03-m08/000,13,13,0
+Sequence,video/card-previews/03-m09,video/card-previews/03-m09/000,15,15,0
+Sequence,video/card-previews/03-m10,video/card-previews/03-m10/000,14,14,0
+Sequence,video/card-previews/03-m11,video/card-previews/03-m11/000,16,16,0
+Sequence,video/card-previews/04-m00,video/card-previews/04-m00/000,14,14,0
+Sequence,video/card-previews/04-m01,video/card-previews/04-m01/000,15,15,0
+Sequence,video/card-previews/04-m02,video/card-previews/04-m02/000,15,15,0
+Sequence,video/card-previews/04-m03,video/card-previews/04-m03/000,15,15,0
+Sequence,video/card-previews/04-m04,video/card-previews/04-m04/000,16,16,0
+Sequence,video/card-previews/04-m05,video/card-previews/04-m05/000,17,17,0
+Sequence,video/card-previews/04-m06,video/card-previews/04-m06/000,17,17,0
+Sequence,video/card-previews/04-m07,video/card-previews/04-m07/000,15,15,0
+Sequence,video/card-previews/04-m08,video/card-previews/04-m08/000,17,17,0
+Sequence,video/card-previews/04-m09,video/card-previews/04-m09/000,15,15,0
+Sequence,video/card-previews/04-m10,video/card-previews/04-m10/000,15,15,0
+Sequence,video/card-previews/04-m11,video/card-previews/04-m11/000,13,13,0
+Sequence,video/card-previews/05-m00,video/card-previews/05-m00/000,15,15,0
+Sequence,video/card-previews/05-m01,video/card-previews/05-m01/000,15,15,0
+Sequence,video/card-previews/05-m02,video/card-previews/05-m02/000,15,15,0
+Sequence,video/card-previews/05-m03,video/card-previews/05-m03/000,15,15,0
+Sequence,video/card-previews/05-m04,video/card-previews/05-m04/000,15,15,0
+Sequence,video/card-previews/05-m05,video/card-previews/05-m05/000,15,15,0
+Sequence,video/card-previews/05-m06,video/card-previews/05-m06/000,15,15,0
+Sequence,video/card-previews/05-m07,video/card-previews/05-m07/000,15,15,0
+Sequence,video/card-previews/05-m08,video/card-previews/05-m08/000,16,16,0
+Sequence,video/card-previews/05-m09,video/card-previews/05-m09/000,15,15,0
+Sequence,video/card-previews/05-m10,video/card-previews/05-m10/000,16,16,0
+Sequence,video/card-previews/05-m11,video/card-previews/05-m11/000,15,15,0
+Sequence,video/card-previews/06-m00,video/card-previews/06-m00/000,15,15,0
+Sequence,video/card-previews/06-m01,video/card-previews/06-m01/000,15,15,0
+Sequence,video/card-previews/06-m02,video/card-previews/06-m02/000,15,15,0
+Sequence,video/card-previews/06-m03,video/card-previews/06-m03/000,15,15,0
+Sequence,video/card-previews/06-m04,video/card-previews/06-m04/000,15,15,0
+Sequence,video/card-previews/06-m05,video/card-previews/06-m05/000,15,15,0
+Sequence,video/card-previews/06-m06,video/card-previews/06-m06/000,15,15,0
+Sequence,video/card-previews/06-m07,video/card-previews/06-m07/000,17,17,0
+Sequence,video/card-previews/06-m08,video/card-previews/06-m08/000,17,17,0
+Sequence,video/card-previews/06-m09,video/card-previews/06-m09/000,17,17,0
+Sequence,video/card-previews/06-m10,video/card-previews/06-m10/000,17,17,0
+Sequence,video/card-previews/06-m11,video/card-previews/06-m11/000,16,16,0
+Sequence,video/card-previews/07-m00,video/card-previews/07-m00/000,14,14,0
+Sequence,video/card-previews/07-m01,video/card-previews/07-m01/000,15,15,0
+Sequence,video/card-previews/07-m02,video/card-previews/07-m02/000,16,16,0
+Sequence,video/card-previews/07-m03,video/card-previews/07-m03/000,13,13,0
+Sequence,video/card-previews/07-m04,video/card-previews/07-m04/000,14,14,0
+Sequence,video/card-previews/07-m05,video/card-previews/07-m05/000,15,15,0
+Sequence,video/card-previews/07-m06,video/card-previews/07-m06/000,15,15,0
+Sequence,video/card-previews/07-m07,video/card-previews/07-m07/000,17,17,0
+Sequence,video/card-previews/07-m08,video/card-previews/07-m08/000,17,17,0
+Sequence,video/card-previews/07-m09,video/card-previews/07-m09/000,13,13,0
+Sequence,video/card-previews/07-m10,video/card-previews/07-m10/000,14,14,0
+Sequence,video/card-previews/07-m11,video/card-previews/07-m11/000,15,15,0
+Sequence,video/card-previews/08-m00,video/card-previews/08-m00/000,15,15,0
+Sequence,video/card-previews/08-m01,video/card-previews/08-m01/000,15,15,0
+Sequence,video/card-previews/08-m02,video/card-previews/08-m02/000,15,15,0
+Sequence,video/card-previews/08-m03,video/card-previews/08-m03/000,15,15,0
+Sequence,video/card-previews/08-m04,video/card-previews/08-m04/000,14,14,0
+Sequence,video/card-previews/08-m05,video/card-previews/08-m05/000,13,13,0
+Sequence,video/card-previews/08-m06,video/card-previews/08-m06/000,14,14,0
+Sequence,video/card-previews/08-m07,video/card-previews/08-m07/000,16,16,0
+Sequence,video/card-previews/08-m08,video/card-previews/08-m08/000,14,14,0
+Sequence,video/card-previews/08-m09,video/card-previews/08-m09/000,15,15,0
+Sequence,video/card-previews/08-m10,video/card-previews/08-m10/000,15,15,0
+Sequence,video/card-previews/08-m11,video/card-previews/08-m11/000,14,14,0
+Sequence,video/card-previews/09-m00,video/card-previews/09-m00/000,16,16,0
+Sequence,video/card-previews/09-m01,video/card-previews/09-m01/000,16,16,0
+Sequence,video/card-previews/09-m02,video/card-previews/09-m02/000,15,15,0
+Sequence,video/card-previews/09-m03,video/card-previews/09-m03/000,16,16,0
+Sequence,video/card-previews/09-m04,video/card-previews/09-m04/000,16,16,0
+Sequence,video/card-previews/09-m05,video/card-previews/09-m05/000,16,16,0
+Sequence,video/card-previews/09-m06,video/card-previews/09-m06/000,15,15,0
+Sequence,video/card-previews/09-m07,video/card-previews/09-m07/000,14,14,0
+Sequence,video/card-previews/09-m08,video/card-previews/09-m08/000,16,16,0
+Sequence,video/card-previews/09-m09,video/card-previews/09-m09/000,15,15,0
+Sequence,video/card-previews/09-m10,video/card-previews/09-m10/000,13,13,0
+Sequence,video/card-previews/09-m11,video/card-previews/09-m11/000,16,16,0
+Sequence,video/card-previews/bungusly-lurking-fisherman,video/card-previews/bungusly-lurking-fisherman/000,15,15,0
+Sequence,video/card-previews/crew-01,video/card-previews/crew-01/000,22,22,0
+Sequence,video/card-previews/crew-02,video/card-previews/crew-02/000,13,13,0
+Sequence,video/card-previews/crew-03,video/card-previews/crew-03/000,17,17,0
+Sequence,video/card-previews/crew-04,video/card-previews/crew-04/000,17,17,0
+Sequence,video/card-previews/crew-05,video/card-previews/crew-05/000,12,12,0
+Sequence,video/card-previews/crew-05-bel,video/card-previews/crew-05-bel/000,12,12,0
+Sequence,video/card-previews/crew-05-shim,video/card-previews/crew-05-shim/000,12,12,0
+Sequence,video/card-previews/crew-05-twin-embrace,video/card-previews/crew-05-twin-embrace/000,12,12,0
+Sequence,video/card-previews/crew-06,video/card-previews/crew-06/000,15,15,0
+Sequence,video/card-previews/crew-07,video/card-previews/crew-07/000,22,22,0
+Sequence,video/card-previews/crew-08,video/card-previews/crew-08/000,17,17,0
+Sequence,video/card-previews/crew-09,video/card-previews/crew-09/000,19,19,0
+Sequence,video/card-previews/crew-10,video/card-previews/crew-10/000,20,20,0
+Sequence,video/card-previews/crew-11,video/card-previews/crew-11/000,22,22,0
+Sequence,video/card-previews/crew-12,video/card-previews/crew-12/000,19,19,0
+Sequence,video/card-previews/crew-13,video/card-previews/crew-13/000,19,19,0
+Sequence,video/card-previews/crew-14,video/card-previews/crew-14/000,19,19,0
+Sequence,video/card-previews/crew-15,video/card-previews/crew-15/000,16,16,0
+Sequence,video/card-previews/crew-16,video/card-previews/crew-16/000,16,16,0
+Sequence,video/card-previews/crew-17,video/card-previews/crew-17/000,19,19,0
+Sequence,video/card-previews/crew-18,video/card-previews/crew-18/000,14,14,0
+Sequence,video/card-previews/crew-19,video/card-previews/crew-19/000,19,19,0
+Sequence,video/card-previews/crew-20,video/card-previews/crew-20/000,19,19,0
+Sequence,video/card-previews/crew-21,video/card-previews/crew-21/000,15,15,0
+Sequence,video/card-previews/crew-lp,video/card-previews/crew-lp/000,15,15,0
+Sequence,video/card-previews/crew-scooby,video/card-previews/crew-scooby/000,15,15,0
+Sequence,video/card-previews/rvs-8509,video/card-previews/rvs-8509/000,20,20,0
+Sequence,video/intro/01,video/intro/01/000,120,120,0
+Sequence,video/intro/02,video/intro/02/000,120,120,0
+Sequence,video/intro/03,video/intro/03/000,120,120,0
+Sequence,video/intro/04,video/intro/04/000,120,120,0
+Sequence,video/intro/05,video/intro/05/000,120,120,0
+Sequence,video/intro/06,video/intro/06/000,120,120,0
+Sequence,video/overworld/10_10,video/overworld/10_10/000,61,61,0
+Sequence,video/overworld/10_11,video/overworld/10_11/000,61,61,0
+Sequence,video/overworld/10_12,video/overworld/10_12/000,61,61,0
+Sequence,video/overworld/10_13,video/overworld/10_13/000,61,61,0
+Sequence,video/overworld/10_14,video/overworld/10_14/000,61,61,0
+Sequence,video/overworld/10_15,video/overworld/10_15/000,61,61,0
+Sequence,video/overworld/10_4,video/overworld/10_4/000,61,61,0
+Sequence,video/overworld/10_5,video/overworld/10_5/000,61,61,0
+Sequence,video/overworld/10_6,video/overworld/10_6/000,61,61,0
+Sequence,video/overworld/10_7,video/overworld/10_7/000,61,61,0
+Sequence,video/overworld/10_8,video/overworld/10_8/000,61,61,0
+Sequence,video/overworld/10_9,video/overworld/10_9/000,61,61,0
+Sequence,video/overworld/gridiron,video/overworld/gridiron/000,181,181,0
+Sequence,video/rvs-crew,video/rvs-crew/000,181,181,0
+Sequence,video/storyfilm/finale/00,video/storyfilm/finale/00/000,90,90,0
+Sequence,video/storyfilm/finale/01,video/storyfilm/finale/01/000,90,90,0
+Sequence,video/storyfilm/finale/02,video/storyfilm/finale/02/000,90,90,0
+Sequence,video/storyfilm/finale/03,video/storyfilm/finale/03/000,90,90,0
+Sequence,video/storyfilm/finale/04,video/storyfilm/finale/04/000,90,90,0
+Sequence,video/storyfilm/finale/05,video/storyfilm/finale/05/000,90,90,0
+Sequence,video/storyfilm/finale/06,video/storyfilm/finale/06/000,90,90,0
+Sequence,video/storyfilm/finale/07,video/storyfilm/finale/07/000,90,90,0
+Sequence,video/storyfilm/rvs_entrance/00,video/storyfilm/rvs_entrance/00/000,90,90,0
+Sequence,video/storyfilm/rvs_entrance/01,video/storyfilm/rvs_entrance/01/000,90,90,0
+Sequence,video/storyfilm/rvs_entrance/02,video/storyfilm/rvs_entrance/02/000,90,90,0
+Sequence,video/storyfilm/rvs_entrance/03,video/storyfilm/rvs_entrance/03/000,90,90,0
+Sequence,video/storyfilm/rvs_victory/00,video/storyfilm/rvs_victory/00/000,90,90,0
+Sequence,video/storyfilm/rvs_victory/01,video/storyfilm/rvs_victory/01/000,90,90,0
+Sequence,video/storyfilm/world00/00,video/storyfilm/world00/00/000,90,90,0
+Sequence,video/storyfilm/world00/01,video/storyfilm/world00/01/000,90,90,0
+Sequence,video/storyfilm/world00/02,video/storyfilm/world00/02/000,90,90,0
+Sequence,video/storyfilm/world00/03,video/storyfilm/world00/03/000,90,90,0
+Sequence,video/storyfilm/world01/00,video/storyfilm/world01/00/000,90,90,0
+Sequence,video/storyfilm/world01/01,video/storyfilm/world01/01/000,90,90,0
+Sequence,video/storyfilm/world02/00,video/storyfilm/world02/00/000,90,90,0
+Sequence,video/storyfilm/world02/01,video/storyfilm/world02/01/000,90,90,0
+Sequence,video/storyfilm/world03/00,video/storyfilm/world03/00/000,90,90,0
+Sequence,video/storyfilm/world03/01,video/storyfilm/world03/01/000,90,90,0
+Sequence,video/storyfilm/world04/00,video/storyfilm/world04/00/000,90,90,0
+Sequence,video/storyfilm/world04/01,video/storyfilm/world04/01/000,90,90,0
+Sequence,video/storyfilm/world05/00,video/storyfilm/world05/00/000,90,90,0
+Sequence,video/storyfilm/world05/01,video/storyfilm/world05/01/000,90,90,0
+Sequence,video/storyfilm/world06/00,video/storyfilm/world06/00/000,90,90,0
+Sequence,video/storyfilm/world06/01,video/storyfilm/world06/01/000,90,90,0
+Sequence,video/storyfilm/world07/00,video/storyfilm/world07/00/000,90,90,0
+Sequence,video/storyfilm/world07/01,video/storyfilm/world07/01/000,90,90,0
+Sequence,video/storyfilm/world08/00,video/storyfilm/world08/00/000,90,90,0
+Sequence,video/storyfilm/world08/01,video/storyfilm/world08/01/000,90,90,0
+Sequence,video/storyfilm/world09/00,video/storyfilm/world09/00/000,90,90,0
+Sequence,video/storyfilm/world09/01,video/storyfilm/world09/01/000,90,90,0
+Sequence,video/storyfilm/world10/00,video/storyfilm/world10/00/000,90,90,0
+Sequence,video/storyfilm/world10/01,video/storyfilm/world10/01/000,90,90,0
+Sequence,video/title,video/title/000,61,61,0
+Sequence,video/warehouse-arrival,video/warehouse-arrival/000,181,181,0
+Sequence,video/world0_0,video/world0_0/000,61,61,0
+Sequence,video/world0_1,video/world0_1/000,61,61,0
+Sequence,video/world0_2,video/world0_2/000,61,61,0
+Sequence,video/world1_0,video/world1_0/000,61,61,0
+Sequence,video/world1_1,video/world1_1/000,61,61,0
+Sequence,video/world1_2,video/world1_2/000,61,61,0
+Sequence,video/world2_0,video/world2_0/000,61,61,0
+Sequence,video/world2_1,video/world2_1/000,61,61,0
+Sequence,video/world2_2,video/world2_2/000,61,61,0
+Sequence,video/world3_0,video/world3_0/000,61,61,0
+Sequence,video/world3_1,video/world3_1/000,61,61,0
+Sequence,video/world3_2,video/world3_2/000,61,61,0
+Sequence,video/world4_0,video/world4_0/000,61,61,0
+Sequence,video/world4_1,video/world4_1/000,61,61,0
+Sequence,video/world4_2,video/world4_2/000,61,61,0
+Sequence,video/world5_0,video/world5_0/000,61,61,0
+Sequence,video/world5_1,video/world5_1/000,61,61,0
+Sequence,video/world5_2,video/world5_2/000,61,61,0
+Sequence,video/world6_0,video/world6_0/000,61,61,0
+Sequence,video/world6_1,video/world6_1/000,61,61,0
+Sequence,video/world6_2,video/world6_2/000,61,61,0
+Sequence,video/world7_0,video/world7_0/000,61,61,0
+Sequence,video/world7_1,video/world7_1/000,61,61,0
+Sequence,video/world7_2,video/world7_2/000,61,61,0
+Sequence,video/world8_0,video/world8_0/000,61,61,0
+Sequence,video/world8_1,video/world8_1/000,61,61,0
+Sequence,video/world8_2,video/world8_2/000,61,61,0
+Sequence,video/world9_0,video/world9_0/000,61,61,0
+Sequence,video/world9_1,video/world9_1/000,61,61,0
+Sequence,video/world9_2,video/world9_2/000,61,61,0
+StoryBuildings,0/0,overworld/large/00/outside,1,1,0
+StoryBuildings,0/1,overworld/large/00/landmark0,1,1,0
+StoryBuildings,0/2,overworld/large/00/room2,1,1,0
+StoryBuildings,0/3,overworld/large/00/room3,1,1,0
+StoryBuildings,0/4,overworld/large/00/landmark1,1,1,0
+StoryBuildings,0/5,overworld/large/00/room4,1,1,0
+StoryBuildings,0/6,overworld/large/00/room5,1,1,0
+StoryBuildings,0/7,overworld/large/00/room6,1,1,0
+StoryBuildings,0/8,overworld/large/00/room7,1,1,0
+StoryBuildings,0/9,overworld/large/00/room5,1,1,0
+StoryBuildings,0/10,overworld/large/00/room6,1,1,0
+StoryBuildings,0/11,overworld/large/00/room7,1,1,0
+StoryBuildings,0/12,overworld/large/00/room5,1,1,0
+StoryBuildings,0/13,overworld/large/00/room6,1,1,0
+StoryBuildings,0/14,overworld/large/00/room7,1,1,0
+StoryBuildings,0/15,overworld/large/00/room5,1,1,0
+StoryBuildings,0/16,overworld/large/00/room6,1,1,0
+StoryBuildings,0/17,overworld/large/00/room7,1,1,0
+StoryBuildings,0/18,overworld/large/00/room5,1,1,0
+StoryBuildings,0/19,overworld/large/00/room6,1,1,0
+StoryBuildings,0/20,overworld/large/00/room7,1,1,0
+StoryBuildings,0/21,overworld/large/00/room5,1,1,0
+StoryBuildings,0/22,overworld/large/00/room6,1,1,0
+StoryBuildings,0/23,overworld/large/00/room7,1,1,0
+StoryBuildings,0/24,overworld/large/00/room5,1,1,0
+StoryBuildings,0/25,overworld/large/00/room0,1,1,0
+StoryBuildings,0/26,overworld/large/00/room1,1,1,0
+StoryBuildings,1/0,overworld/large/01/outside,1,1,0
+StoryBuildings,1/1,overworld/large/01/landmark0,1,1,0
+StoryBuildings,1/2,overworld/large/01/room2,1,1,0
+StoryBuildings,1/3,overworld/large/01/landmark1,1,1,0
+StoryBuildings,1/4,overworld/large/01/room4,1,1,0
+StoryBuildings,1/5,overworld/large/01/room5,1,1,0
+StoryBuildings,1/6,overworld/large/01/room6,1,1,0
+StoryBuildings,1/7,overworld/large/01/room3,1,1,0
+StoryBuildings,1/8,overworld/large/01/room7,1,1,0
+StoryBuildings,1/9,overworld/large/01/room5,1,1,0
+StoryBuildings,1/10,overworld/large/01/room6,1,1,0
+StoryBuildings,1/11,overworld/large/01/room7,1,1,0
+StoryBuildings,1/12,overworld/large/01/room5,1,1,0
+StoryBuildings,1/13,overworld/large/01/room6,1,1,0
+StoryBuildings,1/14,overworld/large/01/room7,1,1,0
+StoryBuildings,1/15,overworld/large/01/room5,1,1,0
+StoryBuildings,1/16,overworld/large/01/room6,1,1,0
+StoryBuildings,1/17,overworld/large/01/room0,1,1,0
+StoryBuildings,1/18,overworld/large/01/room1,1,1,0
+StoryBuildings,2/0,overworld/large/02/outside,1,1,0
+StoryBuildings,2/1,overworld/large/02/landmark0,1,1,0
+StoryBuildings,2/2,overworld/large/02/room2,1,1,0
+StoryBuildings,2/3,overworld/large/02/landmark1,1,1,0
+StoryBuildings,2/4,overworld/large/02/room4,1,1,0
+StoryBuildings,2/5,overworld/large/02/room5,1,1,0
+StoryBuildings,2/6,overworld/large/02/room6,1,1,0
+StoryBuildings,2/7,overworld/large/02/room3,1,1,0
+StoryBuildings,2/8,overworld/large/02/room7,1,1,0
+StoryBuildings,2/9,overworld/large/02/room5,1,1,0
+StoryBuildings,2/10,overworld/large/02/room6,1,1,0
+StoryBuildings,2/11,overworld/large/02/room7,1,1,0
+StoryBuildings,2/12,overworld/large/02/room5,1,1,0
+StoryBuildings,2/13,overworld/large/02/room6,1,1,0
+StoryBuildings,2/14,overworld/large/02/room7,1,1,0
+StoryBuildings,2/15,overworld/large/02/room5,1,1,0
+StoryBuildings,2/16,overworld/large/02/room6,1,1,0
+StoryBuildings,2/17,overworld/large/02/room0,1,1,0
+StoryBuildings,2/18,overworld/large/02/room1,1,1,0
+StoryBuildings,3/0,overworld/large/03/outside,1,1,0
+StoryBuildings,3/1,overworld/large/03/landmark0,1,1,0
+StoryBuildings,3/2,overworld/large/03/room2,1,1,0
+StoryBuildings,3/3,overworld/large/03/landmark1,1,1,0
+StoryBuildings,3/4,overworld/large/03/room4,1,1,0
+StoryBuildings,3/5,overworld/large/03/room5,1,1,0
+StoryBuildings,3/6,overworld/large/03/room6,1,1,0
+StoryBuildings,3/7,overworld/large/03/room3,1,1,0
+StoryBuildings,3/8,overworld/large/03/room7,1,1,0
+StoryBuildings,3/9,overworld/large/03/room5,1,1,0
+StoryBuildings,3/10,overworld/large/03/room6,1,1,0
+StoryBuildings,3/11,overworld/large/03/room7,1,1,0
+StoryBuildings,3/12,overworld/large/03/room5,1,1,0
+StoryBuildings,3/13,overworld/large/03/room6,1,1,0
+StoryBuildings,3/14,overworld/large/03/room7,1,1,0
+StoryBuildings,3/15,overworld/large/03/room5,1,1,0
+StoryBuildings,3/16,overworld/large/03/room0,1,1,0
+StoryBuildings,3/17,overworld/large/03/room1,1,1,0
+StoryBuildings,4/0,overworld/large/04/outside,1,1,0
+StoryBuildings,4/1,overworld/large/04/landmark0,1,1,0
+StoryBuildings,4/2,overworld/large/04/room2,1,1,0
+StoryBuildings,4/3,overworld/large/04/landmark1,1,1,0
+StoryBuildings,4/4,overworld/large/04/room4,1,1,0
+StoryBuildings,4/5,overworld/large/04/room5,1,1,0
+StoryBuildings,4/6,overworld/large/04/room6,1,1,0
+StoryBuildings,4/7,overworld/large/04/room3,1,1,0
+StoryBuildings,4/8,overworld/large/04/room7,1,1,0
+StoryBuildings,4/9,overworld/large/04/room5,1,1,0
+StoryBuildings,4/10,overworld/large/04/room6,1,1,0
+StoryBuildings,4/11,overworld/large/04/room7,1,1,0
+StoryBuildings,4/12,overworld/large/04/room5,1,1,0
+StoryBuildings,4/13,overworld/large/04/room6,1,1,0
+StoryBuildings,4/14,overworld/large/04/room7,1,1,0
+StoryBuildings,4/15,overworld/large/04/room5,1,1,0
+StoryBuildings,4/16,overworld/large/04/room6,1,1,0
+StoryBuildings,4/17,overworld/large/04/room7,1,1,0
+StoryBuildings,4/18,overworld/large/04/room5,1,1,0
+StoryBuildings,4/19,overworld/large/04/room6,1,1,0
+StoryBuildings,4/20,overworld/large/04/room7,1,1,0
+StoryBuildings,4/21,overworld/large/04/room5,1,1,0
+StoryBuildings,4/22,overworld/large/04/room6,1,1,0
+StoryBuildings,4/23,overworld/large/04/room0,1,1,0
+StoryBuildings,4/24,overworld/large/04/room1,1,1,0
+StoryBuildings,5/0,overworld/large/05/outside,1,1,0
+StoryBuildings,5/1,overworld/large/05/landmark0,1,1,0
+StoryBuildings,5/2,overworld/large/05/room2,1,1,0
+StoryBuildings,5/3,overworld/large/05/landmark1,1,1,0
+StoryBuildings,5/4,overworld/large/05/room4,1,1,0
+StoryBuildings,5/5,overworld/large/05/room5,1,1,0
+StoryBuildings,5/6,overworld/large/05/room6,1,1,0
+StoryBuildings,5/7,overworld/large/05/room3,1,1,0
+StoryBuildings,5/8,overworld/large/05/room7,1,1,0
+StoryBuildings,5/9,overworld/large/05/room5,1,1,0
+StoryBuildings,5/10,overworld/large/05/room6,1,1,0
+StoryBuildings,5/11,overworld/large/05/room7,1,1,0
+StoryBuildings,5/12,overworld/large/05/room5,1,1,0
+StoryBuildings,5/13,overworld/large/05/room6,1,1,0
+StoryBuildings,5/14,overworld/large/05/room7,1,1,0
+StoryBuildings,5/15,overworld/large/05/room5,1,1,0
+StoryBuildings,5/16,overworld/large/05/room6,1,1,0
+StoryBuildings,5/17,overworld/large/05/room7,1,1,0
+StoryBuildings,5/18,overworld/large/05/room5,1,1,0
+StoryBuildings,5/19,overworld/large/05/room6,1,1,0
+StoryBuildings,5/20,overworld/large/05/room7,1,1,0
+StoryBuildings,5/21,overworld/large/05/room0,1,1,0
+StoryBuildings,5/22,overworld/large/05/room1,1,1,0
+StoryBuildings,6/0,overworld/large/06/outside,1,1,0
+StoryBuildings,6/1,overworld/large/06/landmark0,1,1,0
+StoryBuildings,6/2,overworld/large/06/room2,1,1,0
+StoryBuildings,6/3,overworld/large/06/landmark1,1,1,0
+StoryBuildings,6/4,overworld/large/06/room4,1,1,0
+StoryBuildings,6/5,overworld/large/06/room5,1,1,0
+StoryBuildings,6/6,overworld/large/06/room6,1,1,0
+StoryBuildings,6/7,overworld/large/06/room3,1,1,0
+StoryBuildings,6/8,overworld/large/06/room7,1,1,0
+StoryBuildings,6/9,overworld/large/06/room5,1,1,0
+StoryBuildings,6/10,overworld/large/06/room6,1,1,0
+StoryBuildings,6/11,overworld/large/06/room7,1,1,0
+StoryBuildings,6/12,overworld/large/06/room5,1,1,0
+StoryBuildings,6/13,overworld/large/06/room6,1,1,0
+StoryBuildings,6/14,overworld/large/06/room7,1,1,0
+StoryBuildings,6/15,overworld/large/06/room5,1,1,0
+StoryBuildings,6/16,overworld/large/06/room6,1,1,0
+StoryBuildings,6/17,overworld/large/06/room0,1,1,0
+StoryBuildings,6/18,overworld/large/06/room1,1,1,0
+StoryBuildings,7/0,overworld/large/07/outside,1,1,0
+StoryBuildings,7/1,overworld/large/07/landmark0,1,1,0
+StoryBuildings,7/2,overworld/large/07/room2,1,1,0
+StoryBuildings,7/3,overworld/large/07/landmark1,1,1,0
+StoryBuildings,7/4,overworld/large/07/room4,1,1,0
+StoryBuildings,7/5,overworld/large/07/room5,1,1,0
+StoryBuildings,7/6,overworld/large/07/room6,1,1,0
+StoryBuildings,7/7,overworld/large/07/room3,1,1,0
+StoryBuildings,7/8,overworld/large/07/room7,1,1,0
+StoryBuildings,7/9,overworld/large/07/room5,1,1,0
+StoryBuildings,7/10,overworld/large/07/room6,1,1,0
+StoryBuildings,7/11,overworld/large/07/room7,1,1,0
+StoryBuildings,7/12,overworld/large/07/room5,1,1,0
+StoryBuildings,7/13,overworld/large/07/room6,1,1,0
+StoryBuildings,7/14,overworld/large/07/room7,1,1,0
+StoryBuildings,7/15,overworld/large/07/room5,1,1,0
+StoryBuildings,7/16,overworld/large/07/room0,1,1,0
+StoryBuildings,7/17,overworld/large/07/room1,1,1,0
+StoryBuildings,8/0,overworld/large/08/outside,1,1,0
+StoryBuildings,8/1,overworld/large/08/landmark0,1,1,0
+StoryBuildings,8/2,overworld/large/08/room2,1,1,0
+StoryBuildings,8/3,overworld/large/08/landmark1,1,1,0
+StoryBuildings,8/4,overworld/large/08/room4,1,1,0
+StoryBuildings,8/5,overworld/large/08/room5,1,1,0
+StoryBuildings,8/6,overworld/large/08/room6,1,1,0
+StoryBuildings,8/7,overworld/large/08/room3,1,1,0
+StoryBuildings,8/8,overworld/large/08/room7,1,1,0
+StoryBuildings,8/9,overworld/large/08/room5,1,1,0
+StoryBuildings,8/10,overworld/large/08/room6,1,1,0
+StoryBuildings,8/11,overworld/large/08/room7,1,1,0
+StoryBuildings,8/12,overworld/large/08/room5,1,1,0
+StoryBuildings,8/13,overworld/large/08/room6,1,1,0
+StoryBuildings,8/14,overworld/large/08/room7,1,1,0
+StoryBuildings,8/15,overworld/large/08/room5,1,1,0
+StoryBuildings,8/16,overworld/large/08/room6,1,1,0
+StoryBuildings,8/17,overworld/large/08/room0,1,1,0
+StoryBuildings,8/18,overworld/large/08/room1,1,1,0
+StoryBuildings,9/0,overworld/large/09/outside,1,1,0
+StoryBuildings,9/1,overworld/large/09/landmark0,1,1,0
+StoryBuildings,9/2,overworld/large/09/room2,1,1,0
+StoryBuildings,9/3,overworld/large/09/landmark1,1,1,0
+StoryBuildings,9/4,overworld/large/09/room4,1,1,0
+StoryBuildings,9/5,overworld/large/09/room5,1,1,0
+StoryBuildings,9/6,overworld/large/09/room6,1,1,0
+StoryBuildings,9/7,overworld/large/09/room3,1,1,0
+StoryBuildings,9/8,overworld/large/09/room7,1,1,0
+StoryBuildings,9/9,overworld/large/09/room5,1,1,0
+StoryBuildings,9/10,overworld/large/09/room6,1,1,0
+StoryBuildings,9/11,overworld/large/09/room7,1,1,0
+StoryBuildings,9/12,overworld/large/09/room5,1,1,0
+StoryBuildings,9/13,overworld/large/09/room6,1,1,0
+StoryBuildings,9/14,overworld/large/09/room7,1,1,0
+StoryBuildings,9/15,overworld/large/09/room5,1,1,0
+StoryBuildings,9/16,overworld/large/09/room6,1,1,0
+StoryBuildings,9/17,overworld/large/09/room7,1,1,0
+StoryBuildings,9/18,overworld/large/09/room5,1,1,0
+StoryBuildings,9/19,overworld/large/09/room0,1,1,0
+StoryBuildings,9/20,overworld/large/09/room1,1,1,0
+StoryBuildings,10/0,overworld/large/10/outside,1,1,0
+StoryBuildings,10/1,overworld/large/10/room2,1,1,0
+StoryBuildings,10/2,overworld/large/10/room2,1,1,0
+StoryBuildings,10/3,overworld/large/10/room4,1,1,0
+StoryBuildings,10/4,overworld/large/10/room2,1,1,0
+StoryBuildings,10/5,overworld/large/10/room2,1,1,0
+StoryBuildings,10/6,overworld/large/10/room4,1,1,0
+StoryBuildings,10/7,overworld/large/10/room2,1,1,0
+StoryBuildings,10/8,overworld/large/10/room2,1,1,0
+StoryBuildings,10/9,overworld/large/10/room4,1,1,0
+StoryBuildings,10/10,overworld/large/10/room2,1,1,0
+StoryBuildings,10/11,overworld/large/10/room2,1,1,0
+StoryBuildings,10/12,overworld/large/10/landmark0,1,1,0
+StoryBuildings,10/13,overworld/large/10/landmark1,1,1,0
+StoryBuildings,10/14,overworld/large/10/room2,1,1,0
+StoryBuildings,10/15,overworld/large/10/room3,1,1,0
+StoryBuildings,10/16,overworld/large/10/room4,1,1,0
+StoryBuildings,10/17,overworld/large/10/room5,1,1,0
+StoryBuildings,10/18,overworld/large/10/room6,1,1,0
+StoryBuildings,10/19,overworld/large/10/room7,1,1,0
+StoryBuildings,10/20,overworld/large/10/room5,1,1,0
+StoryBuildings,10/21,overworld/large/10/room6,1,1,0
+StoryBuildings,10/22,overworld/large/10/room7,1,1,0
+StoryBuildings,10/23,overworld/large/10/room5,1,1,0
+StoryBuildings,10/24,overworld/large/10/room6,1,1,0
+StoryBuildings,10/25,overworld/large/10/room7,1,1,0
+StoryBuildings,10/26,overworld/large/10/room0,1,1,0
+StoryBuildings,10/27,overworld/large/10/room1,1,1,0
+StoryWorlds,0/0,overworld/00_0,1,1,1
+StoryWorlds,0/1,overworld/00_1,1,1,1
+StoryWorlds,0/2,overworld/00_2,1,1,1
+StoryWorlds,0/3,overworld/00_3,1,1,1
+StoryWorlds,1/0,overworld/01_0,1,1,1
+StoryWorlds,1/1,overworld/01_1,1,1,1
+StoryWorlds,1/2,overworld/01_2,1,1,1
+StoryWorlds,2/0,overworld/02_0,1,1,1
+StoryWorlds,2/1,overworld/02_1,1,1,1
+StoryWorlds,2/2,overworld/02_2,1,1,1
+StoryWorlds,3/0,overworld/03_0,1,1,1
+StoryWorlds,3/1,overworld/03_1,1,1,1
+StoryWorlds,3/2,overworld/03_2,1,1,1
+StoryWorlds,4/0,overworld/04_0,1,1,1
+StoryWorlds,4/1,overworld/04_1,1,1,1
+StoryWorlds,4/2,overworld/04_2,1,1,1
+StoryWorlds,5/0,overworld/05_0,1,1,1
+StoryWorlds,5/1,overworld/05_1,1,1,1
+StoryWorlds,5/2,overworld/05_2,1,1,1
+StoryWorlds,6/0,overworld/06_0,1,1,1
+StoryWorlds,6/1,overworld/06_1,1,1,1
+StoryWorlds,6/2,overworld/06_2,1,1,1
+StoryWorlds,7/0,overworld/07_0,1,1,1
+StoryWorlds,7/1,overworld/07_1,1,1,1
+StoryWorlds,7/2,overworld/07_2,1,1,1
+StoryWorlds,8/0,overworld/08_0,1,1,1
+StoryWorlds,8/1,overworld/08_1,1,1,1
+StoryWorlds,8/2,overworld/08_2,1,1,1
+StoryWorlds,9/0,overworld/09_0,1,1,1
+StoryWorlds,9/1,overworld/09_1,1,1,1
+StoryWorlds,9/2,overworld/09_2,1,1,1
+StoryWorlds,10/0,overworld/10_4,1,1,1
+StoryWorlds,10/1,overworld/10_5,1,1,1
+StoryWorlds,10/2,overworld/10_6,1,1,1
+StoryWorlds,10/3,overworld/10_7,1,1,1
+StoryWorlds,10/4,overworld/10_8,1,1,1
+StoryWorlds,10/5,overworld/10_9,1,1,1
+StoryWorlds,10/6,overworld/10_10,1,1,1
+StoryWorlds,10/7,overworld/10_11,1,1,1
+StoryWorlds,10/8,overworld/10_12,1,1,1
+StoryWorlds,10/9,overworld/10_13,1,1,1
+StoryWorlds,10/10,overworld/10_14,1,1,1
+StoryWorlds,10/11,overworld/10_15,1,1,1
+Card art,00-c00,vash,1,1,0
+Sprite,00-c00,vash_sprite,1,1,0
+Card art,00-c01,meryl,1,1,0
+Sprite,00-c01,meryl_sprite,1,1,0
+Card art,00-c02,milly,1,1,0
+Card art,00-c03,wolfwood,1,1,0
+Sprite,00-c03,wolfwood_sprite,1,1,0
+Card art,00-c04,knives,1,1,0
+Sprite,00-c04,knives_sprite,1,1,0
+Card art,00-c05,legato,1,1,0
+Card art,00-c06,trigun_06,1,1,0
+Card art,00-c07,trigun_07,1,1,0
+Card art,00-c08,trigun_08,1,1,0
+Card art,00-c09,trigun_09,1,1,0
+Card art,00-c10,trigun_10,1,1,0
+Card art,00-c11,trigun_11,1,1,0
+Card art,00-c12,trigun_12,1,1,0
+Card art,00-c13,trigun_13,1,1,0
+Card art,00-c14,trigun_14,1,1,0
+Card art,00-c15,trigun_15,1,1,0
+Card art,00-c16,trigun_16,1,1,0
+Card art,00-c18,trigun_18,1,1,0
+Card art,01-c00,amuro,1,1,0
+Sprite,01-c00,amuro_sprite,1,1,0
+Card art,01-c01,char,1,1,0
+Sprite,01-c01,char_sprite,1,1,0
+Card art,01-c02,character_01-c02,1,1,0
+Card art,01-c03,character_01-c03,1,1,0
+Card art,01-c04,character_01-c04,1,1,0
+Card art,01-c05,character_01-c05,1,1,0
+Card art,01-c10,character_01-c10,1,1,0
+Card art,01-c11,character_01-c11,1,1,0
+Card art,01-c12,character_01-c12,1,1,0
+Card art,01-c14,character_01-c14,1,1,0
+Card art,01-c15,character_01-c15,1,1,0
+Card art,01-c18,character_01-c18,1,1,0
+Card art,01-c21,character_01-c21,1,1,0
+Card art,01-c23,character_01-c23,1,1,0
+Card art,02-c00,goku,1,1,0
+Sprite,02-c00,goku_sprite,1,1,0
+Card art,02-c01,vegeta,1,1,0
+Sprite,02-c01,vegeta_sprite,1,1,0
+Card art,02-c02,character_02-c02,1,1,0
+Card art,02-c03,character_02-c03,1,1,0
+Card art,02-c04,character_02-c04,1,1,0
+Card art,02-c05,character_02-c05,1,1,0
+Card art,02-c06,character_02-c06,1,1,0
+Card art,02-c07,character_02-c07,1,1,0
+Card art,02-c08,character_02-c08,1,1,0
+Card art,02-c09,character_02-c09,1,1,0
+Card art,03-c00,character_03-c00,1,1,0
+Card art,03-c01,character_03-c01,1,1,0
+Card art,03-c02,naruto,1,1,0
+Sprite,03-c02,naruto_sprite,1,1,0
+Card art,03-c03,character_03-c03,1,1,0
+Card art,03-c24,character_03-c24,1,1,0
+Card art,04-c00,ichigo,1,1,0
+Sprite,04-c00,ichigo_sprite,1,1,0
+Card art,04-c01,character_04-c01,1,1,0
+Card art,04-c02,character_04-c02,1,1,0
+Card art,04-c03,character_04-c03,1,1,0
+Card art,04-c08,character_04-c08,1,1,0
+Card art,05-c01,character_05-c01,1,1,0
+Card art,05-c02,character_05-c02,1,1,0
+Card art,05-c06,character_05-c06,1,1,0
+Sprite,05-c08,luffy_sprite,1,1,0
+Card art,05-c23,character_05-c23,1,1,0
+Sprite,06-c00,inuyasha_sprite,1,1,0
+Card art,06-c01,character_06-c01,1,1,0
+Card art,06-c03,character_06-c03,1,1,0
+Card art,06-c06,character_06-c06,1,1,0
+Card art,06-c10,character_06-c10,1,1,0
+Sprite,07-c00,yusuke_sprite,1,1,0
+Card art,07-c01,character_07-c01,1,1,0
+Card art,07-c02,character_07-c02,1,1,0
+Card art,07-c03,character_07-c03,1,1,0
+Card art,07-c04,character_07-c04,1,1,0
+Sprite,08-c00,sailor_sprite,1,1,0
+Card art,08-c01,character_08-c01,1,1,0
+Card art,08-c02,character_08-c02,1,1,0
+Card art,08-c03,character_08-c03,1,1,0
+Card art,08-c04,character_08-c04,1,1,0
+Card art,09-c00,character_09-c00,1,1,0
+Sprite,09-c01,yami_sprite,1,1,0
+Card art,09-c02,character_09-c02,1,1,0
+Card art,09-c03,character_09-c03,1,1,0
+Sprite,09-c08,kaiba_sprite,1,1,0
+Card art,09-c09,character_09-c09,1,1,0
+Card art,00-m00,item0,1,1,0
+Card art,00-m01,item1,1,1,0
+Card art,00-m02,item2,1,1,0
+Card art,00-m03,item3,1,1,0
+Card art,00-m04,item4,1,1,0
+Card art,00-m05,item5,1,1,0
+Card art,00-m06,item6,1,1,0
+Card art,00-m07,item7,1,1,0
+Card art,00-m08,magic/00-m08,1,1,0
+Card art,00-m09,magic/00-m09,1,1,0
+Card art,00-m10,magic/00-m10,1,1,0
+Card art,00-m11,magic/00-m11,1,1,0
+Card art,01-m00,item8,1,1,0
+Card art,01-m01,magic/01-m01,1,1,0
+Card art,01-m02,magic/01-m02,1,1,0
+Card art,01-m03,magic/01-m03,1,1,0
+Card art,01-m04,magic/01-m04,1,1,0
+Card art,01-m05,magic/01-m05,1,1,0
+Card art,01-m06,magic/01-m06,1,1,0
+Card art,01-m07,magic/01-m07,1,1,0
+Card art,01-m08,magic/01-m08,1,1,0
+Card art,01-m09,magic/01-m09,1,1,0
+Card art,01-m10,magic/01-m10,1,1,0
+Card art,01-m11,magic/01-m11,1,1,0
+Card art,02-m00,magic/02-m00,1,1,0
+Card art,02-m01,magic/02-m01,1,1,0
+Card art,02-m02,magic/02-m02,1,1,0
+Card art,02-m03,magic/02-m03,1,1,0
+Card art,02-m04,magic/02-m04,1,1,0
+Card art,02-m05,magic/02-m05,1,1,0
+Card art,02-m06,magic/02-m06,1,1,0
+Card art,02-m07,magic/02-m07,1,1,0
+Card art,02-m08,magic/02-m08,1,1,0
+Card art,02-m09,magic/02-m09,1,1,0
+Card art,02-m10,magic/02-m10,1,1,0
+Card art,02-m11,magic/02-m11,1,1,0
+Card art,03-m00,magic/03-m00,1,1,0
+Card art,03-m01,magic/03-m01,1,1,0
+Card art,03-m02,magic/03-m02,1,1,0
+Card art,03-m03,magic/03-m03,1,1,0
+Card art,03-m04,magic/03-m04,1,1,0
+Card art,03-m05,magic/03-m05,1,1,0
+Card art,03-m06,magic/03-m06,1,1,0
+Card art,03-m07,magic/03-m07,1,1,0
+Card art,03-m08,magic/03-m08,1,1,0
+Card art,03-m09,magic/03-m09,1,1,0
+Card art,03-m10,magic/03-m10,1,1,0
+Card art,03-m11,magic/03-m11,1,1,0
+Card art,04-m00,magic/04-m00,1,1,0
+Card art,04-m01,magic/04-m01,1,1,0
+Card art,04-m02,magic/04-m02,1,1,0
+Card art,04-m03,magic/04-m03,1,1,0
+Card art,04-m04,magic/04-m04,1,1,0
+Card art,04-m05,magic/04-m05,1,1,0
+Card art,04-m06,magic/04-m06,1,1,0
+Card art,04-m07,magic/04-m07,1,1,0
+Card art,04-m08,magic/04-m08,1,1,0
+Card art,04-m09,magic/04-m09,1,1,0
+Card art,04-m10,magic/04-m10,1,1,0
+Card art,04-m11,magic/04-m11,1,1,0
+Card art,05-m00,magic/05-m00,1,1,0
+Card art,05-m01,magic/05-m01,1,1,0
+Card art,05-m02,magic/05-m02,1,1,0
+Card art,05-m03,magic/05-m03,1,1,0
+Card art,05-m04,magic/05-m04,1,1,0
+Card art,05-m05,magic/05-m05,1,1,0
+Card art,05-m06,magic/05-m06,1,1,0
+Card art,05-m07,magic/05-m07,1,1,0
+Card art,05-m08,magic/05-m08,1,1,0
+Card art,05-m09,magic/05-m09,1,1,0
+Card art,05-m10,magic/05-m10,1,1,0
+Card art,05-m11,magic/05-m11,1,1,0
+Card art,06-m00,magic/06-m00,1,1,0
+Card art,06-m01,magic/06-m01,1,1,0
+Card art,06-m02,magic/06-m02,1,1,0
+Card art,06-m03,magic/06-m03,1,1,0
+Card art,06-m04,magic/06-m04,1,1,0
+Card art,06-m05,magic/06-m05,1,1,0
+Card art,06-m06,magic/06-m06,1,1,0
+Card art,06-m07,magic/06-m07,1,1,0
+Card art,06-m08,magic/06-m08,1,1,0
+Card art,06-m09,magic/06-m09,1,1,0
+Card art,06-m10,magic/06-m10,1,1,0
+Card art,06-m11,magic/06-m11,1,1,0
+Card art,07-m00,magic/07-m00,1,1,0
+Card art,07-m01,magic/07-m01,1,1,0
+Card art,07-m02,magic/07-m02,1,1,0
+Card art,07-m03,magic/07-m03,1,1,0
+Card art,07-m04,magic/07-m04,1,1,0
+Card art,07-m05,magic/07-m05,1,1,0
+Card art,07-m06,magic/07-m06,1,1,0
+Card art,07-m07,magic/07-m07,1,1,0
+Card art,07-m08,magic/07-m08,1,1,0
+Card art,07-m09,magic/07-m09,1,1,0
+Card art,07-m10,magic/07-m10,1,1,0
+Card art,07-m11,magic/07-m11,1,1,0
+Card art,08-m00,magic/08-m00,1,1,0
+Card art,08-m01,magic/08-m01,1,1,0
+Card art,08-m02,magic/08-m02,1,1,0
+Card art,08-m03,magic/08-m03,1,1,0
+Card art,08-m04,magic/08-m04,1,1,0
+Card art,08-m05,magic/08-m05,1,1,0
+Card art,08-m06,magic/08-m06,1,1,0
+Card art,08-m07,magic/08-m07,1,1,0
+Card art,08-m08,magic/08-m08,1,1,0
+Card art,08-m09,magic/08-m09,1,1,0
+Card art,08-m10,magic/08-m10,1,1,0
+Card art,08-m11,magic/08-m11,1,1,0
+Card art,09-m00,magic/09-m00,1,1,0
+Card art,09-m01,magic/09-m01,1,1,0
+Card art,09-m02,magic/09-m02,1,1,0
+Card art,09-m03,magic/09-m03,1,1,0
+Card art,09-m04,magic/09-m04,1,1,0
+Card art,09-m05,magic/09-m05,1,1,0
+Card art,09-m06,magic/09-m06,1,1,0
+Card art,09-m07,magic/09-m07,1,1,0
+Card art,09-m08,magic/09-m08,1,1,0
+Card art,09-m09,magic/09-m09,1,1,0
+Card art,09-m10,magic/09-m10,1,1,0
+Card art,09-m11,magic/09-m11,1,1,0
+Card art,crew-01,crew/crew_card01,1,1,0
+Sprite,crew-01,crew/crew01_00,12,12,0
+Card art,crew-02,crew/crew_card02,1,1,0
+Sprite,crew-02,crew/crew02_00,6,6,0
+Card art,crew-03,crew/crew_card03,1,1,0
+Sprite,crew-03,crew/crew03_00,8,8,0
+Card art,crew-04,crew/crew_card04,1,1,0
+Sprite,crew-04,crew/crew04_00,9,9,0
+Card art,crew-05,crew/crew_card05,1,1,0
+Sprite,crew-05,crew/crew05_00,6,6,0
+Card art,crew-06,crew/crew_card06,1,1,0
+Sprite,crew-06,crew/crew06_00,9,9,0
+Card art,crew-07,crew/crew_card07,1,1,0
+Sprite,crew-07,crew/crew07_00,12,12,0
+Card art,crew-08,crew/crew_card08,1,1,0
+Sprite,crew-08,crew/crew08_00,12,12,0
+Card art,crew-09,crew/crew_card09,1,1,0
+Sprite,crew-09,crew/crew09_00,12,12,0
+Card art,crew-10,crew/crew_card10,1,1,0
+Sprite,crew-10,crew/crew10_00,12,12,0
+Card art,crew-11,crew/crew_card11,1,1,0
+Sprite,crew-11,crew/crew11_00,12,12,0
+Card art,crew-12,crew/crew_card12,1,1,0
+Sprite,crew-12,crew/crew12_00,12,12,0
+Card art,crew-13,crew/crew_card13,1,1,0
+Sprite,crew-13,crew/crew13_00,12,12,0
+Card art,crew-14,crew/crew_card14,1,1,0
+Sprite,crew-14,crew/crew14_00,12,12,0
+Card art,crew-15,crew/crew_card15,1,1,0
+Sprite,crew-15,crew/crew15_00,12,12,0
+Card art,crew-16,crew/crew_card16,1,1,0
+Sprite,crew-16,crew/crew16_00,12,12,0
+Card art,crew-17,crew/crew_card17,1,1,0
+Sprite,crew-17,crew/crew17_00,12,12,0
+Card art,crew-18,crew/crew_card18,1,1,0
+Sprite,crew-18,crew/crew18_00,9,9,0
+Card art,crew-19,crew/crew_card19,1,1,0
+Sprite,crew-19,crew/crew19_00,12,12,0
+Card art,crew-20,crew/crew_card20,1,1,0
+Sprite,crew-20,crew/crew20_00,12,12,0
+Card art,crew-21,crew/crew_card21,1,1,0
+Sprite,crew-21,crew/crew21_00,9,9,0
+Card art,crew-05-shim,crew/crew_card05_shim,1,1,0
+Sprite,crew-05-shim,crew/crew05_sprite,1,0,0
+Card art,crew-05-bel,crew/crew_card05_bel,1,1,0
+Sprite,crew-05-bel,crew/crew05_sprite,1,0,0
+Card art,crew-lp,crew/crew_card24,1,1,0
+Sprite,crew-lp,crew/crew24_00,9,9,0
+Card art,crew-scooby,crew/crew_card25,1,1,0
+Sprite,crew-scooby,crew/crew25_00,9,9,0
+Card art,crew-05-twin-embrace,crew/crew_card05,1,1,0
+Sprite,crew-05-twin-embrace,crew/crew05_00,6,6,0
+Card art,bungusly-lurking-fisherman,crew/crew_card21,1,1,0
+Sprite,bungusly-lurking-fisherman,crew/crew21_00,9,9,0
+Card art,crew-03-character,crew/crew_card03,1,1,0
+Sprite,crew-03-character,crew/crew03_sprite,1,0,0
+Idle fallback,crew-05-shim,idle/crew-05-shim,1,1,0
+Idle fallback,crew-05-bel,idle/crew-05-bel,1,1,0
+Idle fallback,crew-03-character,idle/crew-03-character,1,1,0

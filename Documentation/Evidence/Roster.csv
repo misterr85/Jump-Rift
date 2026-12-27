@@ -1,0 +1,279 @@
+Base ID,Family,Portrait key,Portrait exists,Standee key,Standee exists,Idle exists,Post frames,Attack frames declared,Launch texture,X %,Y %,Fallback check
+00-c00,Lance,vash,1,vash_sprite,1,1,0,49,idle/00-c00,87,1,
+00-c01,Volley,meryl,1,meryl_sprite,1,1,0,49,idle/00-c01,97,59,
+00-c02,Spark,milly,1,(none),0,1,0,49,idle/00-c02,89,21,Idle replaces missing standee
+00-c03,Volley,wolfwood,1,wolfwood_sprite,1,1,0,49,idle/00-c03,92,45,
+00-c04,Blade,knives,1,knives_sprite,1,1,0,49,idle/00-c04,75,54,
+00-c05,Shock,legato,1,(none),0,1,0,49,idle/00-c05,72,41,Idle replaces missing standee
+00-c06,Volley,trigun_06,1,(none),0,1,0,49,idle/00-c06,91,51,Idle replaces missing standee
+00-c07,Orbit,trigun_07,1,(none),0,1,0,49,idle/00-c07,72,51,Idle replaces missing standee
+00-c08,Volley,trigun_08,1,(none),0,1,0,49,idle/00-c08,76,43,Idle replaces missing standee
+00-c09,Blade,trigun_09,1,(none),0,1,0,49,idle/00-c09,97,21,Idle replaces missing standee
+00-c10,Orbit,trigun_10,1,(none),0,1,0,49,idle/00-c10,85,22,Idle replaces missing standee
+00-c11,Volley,trigun_11,1,(none),0,1,0,49,idle/00-c11,85,60,Idle replaces missing standee
+00-c12,Spark,trigun_12,1,(none),0,1,0,49,idle/00-c12,89,59,Idle replaces missing standee
+00-c13,Volley,trigun_13,1,(none),0,1,0,49,idle/00-c13,78,57,Idle replaces missing standee
+00-c14,Shock,trigun_14,1,(none),0,1,0,49,idle/00-c14,70,28,Idle replaces missing standee
+00-c15,Lance,trigun_15,1,(none),0,1,0,49,idle/00-c15,98,22,Idle replaces missing standee
+00-c16,Volley,trigun_16,1,(none),0,1,0,49,idle/00-c16,41,46,Idle replaces missing standee
+00-c17,Volley,character_00-c17,1,(none),0,1,0,62,idle/00-c17,84,15,Idle replaces missing standee
+00-c18,Volley,trigun_18,1,(none),0,1,0,49,idle/00-c18,97,15,Idle replaces missing standee
+00-c19,Shock,character_00-c19,1,(none),0,1,0,62,idle/00-c19,72,41,Idle replaces missing standee
+00-c20,Rush,character_00-c20,1,(none),0,1,0,62,idle/00-c20,73,63,Idle replaces missing standee
+00-c21,Orbit,character_00-c21,1,(none),0,1,0,62,idle/00-c21,64,31,Idle replaces missing standee
+00-c22,Volley,character_00-c22,1,(none),0,1,0,62,idle/00-c22,71,40,Idle replaces missing standee
+00-c23,Rush,character_00-c23,1,(none),0,1,0,62,idle/00-c23,31,44,Idle replaces missing standee
+00-c24,Rush,character_00-c24,1,(none),0,1,0,62,idle/00-c24,35,44,Idle replaces missing standee
+01-c00,Lance,amuro,1,amuro_sprite,1,1,0,49,idle/01-c00,98,41,
+01-c01,Blade,char,1,char_sprite,1,1,0,49,idle/01-c01,94,34,
+01-c02,Volley,character_01-c02,1,(none),0,1,0,49,idle/01-c02,37,31,Idle replaces missing standee
+01-c03,Volley,character_01-c03,1,(none),0,1,0,49,idle/01-c03,82,46,Idle replaces missing standee
+01-c04,Orbit,character_01-c04,1,(none),0,1,0,49,idle/01-c04,88,48,Idle replaces missing standee
+01-c05,Spark,character_01-c05,1,(none),0,1,0,49,idle/01-c05,94,53,Idle replaces missing standee
+01-c06,Volley,character_01-c06,1,(none),0,1,0,62,idle/01-c06,93,50,Idle replaces missing standee
+01-c07,Lance,character_01-c07,1,(none),0,1,0,62,idle/01-c07,92,50,Idle replaces missing standee
+01-c08,Volley,character_01-c08,1,(none),0,1,0,62,idle/01-c08,97,8,Idle replaces missing standee
+01-c09,Volley,character_01-c09,1,(none),0,1,0,62,idle/01-c09,87,52,Idle replaces missing standee
+01-c10,Lance,character_01-c10,1,(none),0,1,0,49,idle/01-c10,90,47,Idle replaces missing standee
+01-c11,Volley,character_01-c11,1,(none),0,1,0,49,idle/01-c11,87,45,Idle replaces missing standee
+01-c12,Blade,character_01-c12,1,(none),0,1,0,49,idle/01-c12,90,48,Idle replaces missing standee
+01-c13,Blade,character_01-c13,1,(none),0,1,0,62,idle/01-c13,77,65,Idle replaces missing standee
+01-c14,Volley,character_01-c14,1,(none),0,1,0,49,idle/01-c14,82,45,Idle replaces missing standee
+01-c15,Orbit,character_01-c15,1,(none),0,1,0,49,idle/01-c15,85,49,Idle replaces missing standee
+01-c16,Volley,character_01-c16,1,(none),0,1,0,62,idle/01-c16,88,46,Idle replaces missing standee
+01-c17,Blade,character_01-c17,1,(none),0,1,0,62,idle/01-c17,88,47,Idle replaces missing standee
+01-c18,Blade,character_01-c18,1,(none),0,1,0,49,idle/01-c18,83,47,Idle replaces missing standee
+01-c19,Lance,character_01-c19,1,(none),0,1,0,62,idle/01-c19,86,45,Idle replaces missing standee
+01-c20,Volley,character_01-c20,1,(none),0,1,0,62,idle/01-c20,86,50,Idle replaces missing standee
+01-c21,Lance,character_01-c21,1,(none),0,1,0,49,idle/01-c21,90,53,Idle replaces missing standee
+01-c22,Shock,character_01-c22,1,(none),0,1,0,62,idle/01-c22,86,45,Idle replaces missing standee
+01-c23,Rush,character_01-c23,1,(none),0,1,0,49,idle/01-c23,90,54,Idle replaces missing standee
+01-c24,Rush,character_01-c24,1,(none),0,1,0,62,idle/01-c24,90,54,Idle replaces missing standee
+02-c00,Lance,goku,1,goku_sprite,1,1,0,49,idle/02-c00,89,42,
+02-c01,Lance,vegeta,1,vegeta_sprite,1,1,0,62,idle/02-c01,95,31,
+02-c02,Orbit,character_02-c02,1,(none),0,1,0,62,idle/02-c02,77,29,Idle replaces missing standee
+02-c03,Lance,character_02-c03,1,(none),0,1,0,62,idle/02-c03,79,53,Idle replaces missing standee
+02-c04,Volley,character_02-c04,1,(none),0,1,0,62,idle/02-c04,70,20,Idle replaces missing standee
+02-c05,Blade,character_02-c05,1,(none),0,1,0,62,idle/02-c05,79,45,Idle replaces missing standee
+02-c06,Lance,character_02-c06,1,(none),0,1,0,62,idle/02-c06,87,32,Idle replaces missing standee
+02-c07,Spark,character_02-c07,1,(none),0,1,0,62,idle/02-c07,96,14,Idle replaces missing standee
+02-c08,Meteor,character_02-c08,1,(none),0,1,0,62,idle/02-c08,82,51,Idle replaces missing standee
+02-c09,Lance,character_02-c09,1,(none),0,1,0,62,idle/02-c09,84,53,Idle replaces missing standee
+02-c10,Lance,character_02-c10,1,(none),0,1,0,62,idle/02-c10,82,33,Idle replaces missing standee
+02-c11,Spark,character_02-c11,1,(none),0,1,0,62,idle/02-c11,88,45,Idle replaces missing standee
+02-c12,Volley,character_02-c12,1,(none),0,1,0,62,idle/02-c12,94,30,Idle replaces missing standee
+02-c13,Lance,character_02-c13,1,(none),0,1,0,62,idle/02-c13,69,24,Idle replaces missing standee
+02-c14,Rush,character_02-c14,1,(none),0,1,0,62,idle/02-c14,93,32,Idle replaces missing standee
+02-c15,Lance,character_02-c15,1,(none),0,1,0,62,idle/02-c15,73,40,Idle replaces missing standee
+02-c16,Lance,character_02-c16,1,(none),0,1,0,62,idle/02-c16,91,39,Idle replaces missing standee
+02-c17,Orbit,character_02-c17,1,(none),0,1,0,62,idle/02-c17,95,24,Idle replaces missing standee
+02-c18,Rush,character_02-c18,1,(none),0,1,0,62,idle/02-c18,91,25,Idle replaces missing standee
+02-c19,Shock,character_02-c19,1,(none),0,1,0,62,idle/02-c19,91,43,Idle replaces missing standee
+02-c20,Rush,character_02-c20,1,(none),0,1,0,62,idle/02-c20,94,18,Idle replaces missing standee
+02-c21,Blade,character_02-c21,1,(none),0,1,0,62,idle/02-c21,90,26,Idle replaces missing standee
+02-c22,Lance,character_02-c22,1,(none),0,1,0,62,idle/02-c22,90,31,Idle replaces missing standee
+02-c23,Shock,character_02-c23,1,(none),0,1,0,62,idle/02-c23,89,24,Idle replaces missing standee
+02-c24,Lance,character_02-c24,1,(none),0,1,0,62,idle/02-c24,92,19,Idle replaces missing standee
+03-c00,Orbit,character_03-c00,1,(none),0,1,0,49,idle/03-c00,91,22,Idle replaces missing standee
+03-c01,Shock,character_03-c01,1,(none),0,1,0,62,idle/03-c01,84,53,Idle replaces missing standee
+03-c02,Orbit,naruto,1,naruto_sprite,1,1,0,62,idle/03-c02,82,35,
+03-c03,Spark,character_03-c03,1,(none),0,1,0,62,idle/03-c03,85,34,Idle replaces missing standee
+03-c04,Volley,character_03-c04,1,(none),0,1,0,62,idle/03-c04,82,51,Idle replaces missing standee
+03-c05,Blade,character_03-c05,1,(none),0,1,0,62,idle/03-c05,92,48,Idle replaces missing standee
+03-c06,Rush,character_03-c06,1,(none),0,1,0,62,idle/03-c06,90,49,Idle replaces missing standee
+03-c07,Volley,character_03-c07,1,(none),0,1,0,62,idle/03-c07,90,50,Idle replaces missing standee
+03-c08,Orbit,character_03-c08,1,(none),0,1,0,62,idle/03-c08,30,40,Idle replaces missing standee
+03-c09,Meteor,character_03-c09,1,(none),0,1,0,62,idle/03-c09,83,23,Idle replaces missing standee
+03-c10,Volley,character_03-c10,1,(none),0,1,0,62,idle/03-c10,38,38,Idle replaces missing standee
+03-c11,Blade,character_03-c11,1,(none),0,1,0,62,idle/03-c11,95,51,Idle replaces missing standee
+03-c12,Shock,character_03-c12,1,(none),0,1,0,62,idle/03-c12,71,40,Idle replaces missing standee
+03-c13,Rush,character_03-c13,1,(none),0,1,0,62,idle/03-c13,86,44,Idle replaces missing standee
+03-c14,Lance,character_03-c14,1,(none),0,1,0,62,idle/03-c14,85,33,Idle replaces missing standee
+03-c15,Shock,character_03-c15,1,(none),0,1,0,62,idle/03-c15,91,39,Idle replaces missing standee
+03-c16,Lance,character_03-c16,1,(none),0,1,0,62,idle/03-c16,88,45,Idle replaces missing standee
+03-c17,Volley,character_03-c17,1,(none),0,1,0,62,idle/03-c17,91,39,Idle replaces missing standee
+03-c18,Meteor,character_03-c18,1,(none),0,1,0,62,idle/03-c18,93,40,Idle replaces missing standee
+03-c19,Rush,character_03-c19,1,(none),0,1,0,62,idle/03-c19,84,50,Idle replaces missing standee
+03-c20,Orbit,character_03-c20,1,(none),0,1,0,62,idle/03-c20,65,47,Idle replaces missing standee
+03-c21,Volley,character_03-c21,1,(none),0,1,0,62,idle/03-c21,94,37,Idle replaces missing standee
+03-c22,Shock,character_03-c22,1,(none),0,1,0,62,idle/03-c22,61,44,Idle replaces missing standee
+03-c23,Meteor,character_03-c23,1,(none),0,1,0,62,idle/03-c23,49,45,Idle replaces missing standee
+03-c24,Shock,character_03-c24,1,(none),0,1,0,62,idle/03-c24,54,44,Idle replaces missing standee
+04-c00,Blade,ichigo,1,ichigo_sprite,1,1,0,62,idle/04-c00,98,25,
+04-c01,Shock,character_04-c01,1,(none),0,1,0,62,idle/04-c01,92,43,Idle replaces missing standee
+04-c02,Blade,character_04-c02,1,(none),0,1,0,62,idle/04-c02,81,36,Idle replaces missing standee
+04-c03,Volley,character_04-c03,1,(none),0,1,0,62,idle/04-c03,96,27,Idle replaces missing standee
+04-c04,Blade,character_04-c04,1,(none),0,1,0,62,idle/04-c04,95,77,Idle replaces missing standee
+04-c05,Rush,character_04-c05,1,(none),0,1,0,62,idle/04-c05,85,62,Idle replaces missing standee
+04-c06,Blade,character_04-c06,1,(none),0,1,0,62,idle/04-c06,96,63,Idle replaces missing standee
+04-c07,Spark,character_04-c07,1,(none),0,1,0,62,idle/04-c07,91,59,Idle replaces missing standee
+04-c08,Shock,character_04-c08,1,(none),0,1,0,49,idle/04-c08,79,67,Idle replaces missing standee
+04-c09,Volley,character_04-c09,1,(none),0,1,0,62,idle/04-c09,96,77,Idle replaces missing standee
+04-c10,Shock,character_04-c10,1,(none),0,1,0,62,idle/04-c10,84,75,Idle replaces missing standee
+04-c11,Blade,character_04-c11,1,(none),0,1,0,62,idle/04-c11,94,80,Idle replaces missing standee
+04-c12,Orbit,character_04-c12,1,(none),0,1,0,62,idle/04-c12,92,14,Idle replaces missing standee
+04-c13,Shock,character_04-c13,1,(none),0,1,0,62,idle/04-c13,98,61,Idle replaces missing standee
+04-c14,Blade,character_04-c14,1,(none),0,1,0,62,idle/04-c14,95,76,Idle replaces missing standee
+04-c15,Blade,character_04-c15,1,(none),0,1,0,62,idle/04-c15,96,77,Idle replaces missing standee
+04-c16,Spark,character_04-c16,1,(none),0,1,0,62,idle/04-c16,51,34,Idle replaces missing standee
+04-c17,Blade,character_04-c17,1,(none),0,1,0,62,idle/04-c17,97,50,Idle replaces missing standee
+04-c18,Lance,character_04-c18,1,(none),0,1,0,62,idle/04-c18,44,52,Idle replaces missing standee
+04-c19,Shock,character_04-c19,1,(none),0,1,0,62,idle/04-c19,68,45,Idle replaces missing standee
+04-c20,Blade,character_04-c20,1,(none),0,1,0,62,idle/04-c20,96,55,Idle replaces missing standee
+04-c21,Blade,character_04-c21,1,(none),0,1,0,62,idle/04-c21,88,51,Idle replaces missing standee
+04-c22,Rush,character_04-c22,1,(none),0,1,0,62,idle/04-c22,96,75,Idle replaces missing standee
+04-c23,Orbit,character_04-c23,1,(none),0,1,0,62,idle/04-c23,97,70,Idle replaces missing standee
+04-c24,Blade,character_04-c24,1,(none),0,1,0,62,idle/04-c24,98,41,Idle replaces missing standee
+05-c00,Rush,character_05-c00,1,(none),0,1,0,62,idle/05-c00,92,77,Idle replaces missing standee
+05-c01,Blade,character_05-c01,1,(none),0,1,0,62,idle/05-c01,90,55,Idle replaces missing standee
+05-c02,Shock,character_05-c02,1,(none),0,1,0,62,idle/05-c02,72,55,Idle replaces missing standee
+05-c03,Volley,character_05-c03,1,(none),0,1,0,62,idle/05-c03,77,41,Idle replaces missing standee
+05-c04,Rush,character_05-c04,1,(none),0,1,0,62,idle/05-c04,84,45,Idle replaces missing standee
+05-c05,Spark,character_05-c05,1,(none),0,1,0,62,idle/05-c05,81,57,Idle replaces missing standee
+05-c06,Blade,character_05-c06,1,(none),0,1,0,62,idle/05-c06,60,37,Idle replaces missing standee
+05-c07,Orbit,character_05-c07,1,(none),0,1,0,62,idle/05-c07,93,50,Idle replaces missing standee
+05-c08,Rush,dialogue/05-c08,1,luffy_sprite,1,1,0,62,idle/05-c08,80,26,Custom dialogue crop
+05-c09,Blade,character_05-c09,1,(none),0,1,0,62,idle/05-c09,96,61,Idle replaces missing standee
+05-c10,Shock,character_05-c10,1,(none),0,1,0,62,idle/05-c10,93,31,Idle replaces missing standee
+05-c11,Blade,character_05-c11,1,(none),0,1,0,62,idle/05-c11,97,77,Idle replaces missing standee
+05-c12,Blade,character_05-c12,1,(none),0,1,0,62,idle/05-c12,97,52,Idle replaces missing standee
+05-c13,Meteor,character_05-c13,1,(none),0,1,0,62,idle/05-c13,87,52,Idle replaces missing standee
+05-c14,Shock,character_05-c14,1,(none),0,1,0,62,idle/05-c14,58,49,Idle replaces missing standee
+05-c15,Volley,character_05-c15,1,(none),0,1,0,62,idle/05-c15,72,22,Idle replaces missing standee
+05-c16,Blade,character_05-c16,1,(none),0,1,0,62,idle/05-c16,96,73,Idle replaces missing standee
+05-c17,Shock,character_05-c17,1,(none),0,1,0,62,idle/05-c17,74,47,Idle replaces missing standee
+05-c18,Rush,character_05-c18,1,(none),0,1,0,62,idle/05-c18,84,52,Idle replaces missing standee
+05-c19,Meteor,character_05-c19,1,(none),0,1,0,62,idle/05-c19,88,54,Idle replaces missing standee
+05-c20,Orbit,character_05-c20,1,(none),0,1,0,62,idle/05-c20,94,52,Idle replaces missing standee
+05-c21,Volley,character_05-c21,1,(none),0,1,0,62,idle/05-c21,97,10,Idle replaces missing standee
+05-c22,Rush,character_05-c22,1,(none),0,1,0,62,idle/05-c22,48,34,Idle replaces missing standee
+05-c23,Blade,character_05-c23,1,(none),0,1,0,62,idle/05-c23,77,30,Idle replaces missing standee
+05-c24,Lance,character_05-c24,1,(none),0,1,0,62,idle/05-c24,92,34,Idle replaces missing standee
+06-c00,Blade,dialogue/06-c00,1,inuyasha_sprite,1,1,0,62,idle/06-c00,98,14,Custom dialogue crop
+06-c01,Volley,character_06-c01,1,(none),0,1,0,49,idle/06-c01,94,21,Idle replaces missing standee
+06-c02,Orbit,character_06-c02,1,(none),0,1,0,62,idle/06-c02,83,33,Idle replaces missing standee
+06-c03,Blade,character_06-c03,1,(none),0,1,0,49,idle/06-c03,95,34,Idle replaces missing standee
+06-c04,Spark,character_06-c04,1,(none),0,1,0,62,idle/06-c04,88,51,Idle replaces missing standee
+06-c05,Rush,character_06-c05,1,(none),0,1,0,62,idle/06-c05,94,60,Idle replaces missing standee
+06-c06,Blade,character_06-c06,1,(none),0,1,0,49,idle/06-c06,96,64,Idle replaces missing standee
+06-c07,Lance,character_06-c07,1,(none),0,1,0,62,idle/06-c07,95,17,Idle replaces missing standee
+06-c08,Shock,character_06-c08,1,(none),0,1,0,62,idle/06-c08,92,44,Idle replaces missing standee
+06-c09,Volley,character_06-c09,1,(none),0,1,0,62,idle/06-c09,82,24,Idle replaces missing standee
+06-c10,Orbit,character_06-c10,1,(none),0,1,0,49,idle/06-c10,55,30,Idle replaces missing standee
+06-c11,Blade,character_06-c11,1,(none),0,1,0,62,idle/06-c11,94,43,Idle replaces missing standee
+06-c12,Shock,character_06-c12,1,(none),0,1,0,62,idle/06-c12,73,32,Idle replaces missing standee
+06-c13,Blade,character_06-c13,1,(none),0,1,0,62,idle/06-c13,82,26,Idle replaces missing standee
+06-c14,Spark,character_06-c14,1,(none),0,1,0,62,idle/06-c14,96,55,Idle replaces missing standee
+06-c15,Volley,character_06-c15,1,(none),0,1,0,62,idle/06-c15,80,25,Idle replaces missing standee
+06-c16,Rush,character_06-c16,1,(none),0,1,0,62,idle/06-c16,73,48,Idle replaces missing standee
+06-c17,Lance,character_06-c17,1,(none),0,1,0,62,idle/06-c17,62,46,Idle replaces missing standee
+06-c18,Blade,character_06-c18,1,(none),0,1,0,62,idle/06-c18,95,49,Idle replaces missing standee
+06-c19,Blade,character_06-c19,1,(none),0,1,0,62,idle/06-c19,98,64,Idle replaces missing standee
+06-c20,Rush,character_06-c20,1,(none),0,1,0,62,idle/06-c20,66,27,Idle replaces missing standee
+06-c21,Rush,character_06-c21,1,(none),0,1,0,62,idle/06-c21,96,57,Idle replaces missing standee
+06-c22,Rush,character_06-c22,1,(none),0,1,0,62,idle/06-c22,85,39,Idle replaces missing standee
+06-c23,Shock,character_06-c23,1,(none),0,1,0,62,idle/06-c23,89,47,Idle replaces missing standee
+06-c24,Orbit,character_06-c24,1,(none),0,1,0,62,idle/06-c24,96,68,Idle replaces missing standee
+07-c00,Lance,dialogue/07-c00,1,yusuke_sprite,1,0,0,62,yusuke_sprite,81,29,Custom dialogue crop / standalone sprite
+07-c01,Blade,character_07-c01,1,(none),0,1,0,49,idle/07-c01,95,4,Idle replaces missing standee
+07-c02,Blade,character_07-c02,1,(none),0,1,0,49,idle/07-c02,83,26,Idle replaces missing standee
+07-c03,Orbit,character_07-c03,1,(none),0,1,0,49,idle/07-c03,38,52,Idle replaces missing standee
+07-c04,Shock,character_07-c04,1,(none),0,1,0,49,idle/07-c04,78,30,Idle replaces missing standee
+07-c05,Shock,character_07-c05,1,(none),0,1,0,62,idle/07-c05,77,29,Idle replaces missing standee
+07-c06,Blade,character_07-c06,1,(none),0,1,0,62,idle/07-c06,47,43,Idle replaces missing standee
+07-c07,Rush,character_07-c07,1,(none),0,1,0,62,idle/07-c07,86,50,Idle replaces missing standee
+07-c08,Shock,character_07-c08,1,(none),0,1,0,62,idle/07-c08,84,51,Idle replaces missing standee
+07-c09,Shock,character_07-c09,1,(none),0,1,0,62,idle/07-c09,98,12,Idle replaces missing standee
+07-c10,Rush,character_07-c10,1,(none),0,1,0,62,idle/07-c10,91,48,Idle replaces missing standee
+07-c11,Blade,character_07-c11,1,(none),0,1,0,62,idle/07-c11,84,38,Idle replaces missing standee
+07-c12,Orbit,character_07-c12,1,(none),0,1,0,62,idle/07-c12,95,85,Idle replaces missing standee
+07-c13,Rush,character_07-c13,1,(none),0,1,0,62,idle/07-c13,78,26,Idle replaces missing standee
+07-c14,Meteor,character_07-c14,1,(none),0,1,0,62,idle/07-c14,43,34,Idle replaces missing standee
+07-c15,Blade,character_07-c15,1,(none),0,1,0,62,idle/07-c15,93,39,Idle replaces missing standee
+07-c16,Orbit,character_07-c16,1,(none),0,1,0,62,idle/07-c16,53,32,Idle replaces missing standee
+07-c17,Rush,character_07-c17,1,(none),0,1,0,62,idle/07-c17,88,45,Idle replaces missing standee
+07-c18,Orbit,character_07-c18,1,(none),0,1,0,62,idle/07-c18,84,19,Idle replaces missing standee
+07-c19,Volley,character_07-c19,1,(none),0,1,0,62,idle/07-c19,96,78,Idle replaces missing standee
+07-c20,Blade,character_07-c20,1,(none),0,1,0,62,idle/07-c20,96,74,Idle replaces missing standee
+07-c21,Spark,character_07-c21,1,(none),0,1,0,62,idle/07-c21,96,67,Idle replaces missing standee
+07-c22,Rush,character_07-c22,1,(none),0,1,0,62,idle/07-c22,75,49,Idle replaces missing standee
+07-c23,Lance,character_07-c23,1,(none),0,1,0,62,idle/07-c23,78,35,Idle replaces missing standee
+07-c24,Blade,character_07-c24,1,(none),0,1,0,62,idle/07-c24,96,45,Idle replaces missing standee
+08-c00,Orbit,dialogue/08-c00,1,sailor_sprite,1,1,0,62,idle/08-c00,92,13,Custom dialogue crop
+08-c01,Shock,character_08-c01,1,(none),0,1,0,62,idle/08-c01,90,47,Idle replaces missing standee
+08-c02,Volley,character_08-c02,1,(none),0,1,0,62,idle/08-c02,21,16,Idle replaces missing standee
+08-c03,Spark,character_08-c03,1,(none),0,1,0,62,idle/08-c03,68,45,Idle replaces missing standee
+08-c04,Orbit,character_08-c04,1,(none),0,1,0,62,idle/08-c04,40,44,Idle replaces missing standee
+08-c05,Meteor,character_08-c05,1,(none),0,1,0,62,idle/08-c05,87,39,Idle replaces missing standee
+08-c06,Orbit,character_08-c06,1,(none),0,1,0,62,idle/08-c06,92,30,Idle replaces missing standee
+08-c07,Shock,character_08-c07,1,(none),0,1,0,62,idle/08-c07,95,68,Idle replaces missing standee
+08-c08,Orbit,character_08-c08,1,(none),0,1,0,62,idle/08-c08,91,7,Idle replaces missing standee
+08-c09,Shock,character_08-c09,1,(none),0,1,0,62,idle/08-c09,90,8,Idle replaces missing standee
+08-c10,Orbit,character_08-c10,1,(none),0,1,0,62,idle/08-c10,91,3,Idle replaces missing standee
+08-c11,Blade,character_08-c11,1,(none),0,1,0,62,idle/08-c11,89,65,Idle replaces missing standee
+08-c12,Rush,character_08-c12,1,(none),0,1,0,62,idle/08-c12,92,48,Idle replaces missing standee
+08-c13,Rush,character_08-c13,1,(none),0,1,0,62,idle/08-c13,95,49,Idle replaces missing standee
+08-c14,Lance,character_08-c14,1,(none),0,1,0,62,idle/08-c14,82,32,Idle replaces missing standee
+08-c15,Orbit,character_08-c15,1,(none),0,1,0,62,idle/08-c15,78,30,Idle replaces missing standee
+08-c16,Meteor,character_08-c16,1,(none),0,1,0,62,idle/08-c16,86,18,Idle replaces missing standee
+08-c17,Lance,character_08-c17,1,(none),0,1,0,62,idle/08-c17,83,8,Idle replaces missing standee
+08-c18,Shock,character_08-c18,1,(none),0,1,0,62,idle/08-c18,87,19,Idle replaces missing standee
+08-c19,Orbit,character_08-c19,1,(none),0,1,0,62,idle/08-c19,93,6,Idle replaces missing standee
+08-c20,Spark,character_08-c20,1,(none),0,1,0,62,idle/08-c20,91,27,Idle replaces missing standee
+08-c21,Volley,character_08-c21,1,(none),0,1,0,62,idle/08-c21,94,29,Idle replaces missing standee
+08-c22,Shock,character_08-c22,1,(none),0,1,0,62,idle/08-c22,96,7,Idle replaces missing standee
+08-c23,Lance,character_08-c23,1,(none),0,1,0,62,idle/08-c23,86,7,Idle replaces missing standee
+08-c24,Orbit,character_08-c24,1,(none),0,1,0,62,idle/08-c24,93,10,Idle replaces missing standee
+09-c00,Lance,character_09-c00,1,(none),0,1,0,49,idle/09-c00,87,31,Idle replaces missing standee
+09-c01,Orbit,dialogue/09-c01,1,yami_sprite,1,1,0,62,idle/09-c01,87,31,Custom dialogue crop
+09-c02,Rush,character_09-c02,1,(none),0,1,0,49,idle/09-c02,96,33,Idle replaces missing standee
+09-c03,Shock,character_09-c03,1,(none),0,1,0,49,idle/09-c03,87,55,Idle replaces missing standee
+09-c04,Blade,character_09-c04,1,(none),0,1,0,62,idle/09-c04,96,40,Idle replaces missing standee
+09-c05,Orbit,character_09-c05,1,(none),0,1,0,62,idle/09-c05,70,49,Idle replaces missing standee
+09-c06,Blade,character_09-c06,1,(none),0,1,0,62,idle/09-c06,84,9,Idle replaces missing standee
+09-c07,Shock,character_09-c07,1,(none),0,1,0,62,idle/09-c07,84,9,Idle replaces missing standee
+09-c08,Lance,dialogue/09-c08,1,kaiba_sprite,1,1,0,62,idle/09-c08,84,43,Custom dialogue crop
+09-c09,Lance,character_09-c09,1,(none),0,1,0,49,idle/09-c09,89,35,Idle replaces missing standee
+09-c10,Spark,character_09-c10,1,(none),0,1,0,62,idle/09-c10,94,41,Idle replaces missing standee
+09-c11,Volley,character_09-c11,1,(none),0,1,0,62,idle/09-c11,86,51,Idle replaces missing standee
+09-c12,Spark,character_09-c12,1,(none),0,1,0,62,idle/09-c12,23,33,Idle replaces missing standee
+09-c13,Volley,character_09-c13,1,(none),0,1,0,62,idle/09-c13,90,52,Idle replaces missing standee
+09-c14,Lance,character_09-c14,1,(none),0,1,0,62,idle/09-c14,90,52,Idle replaces missing standee
+09-c15,Rush,character_09-c15,1,(none),0,1,0,62,idle/09-c15,79,36,Idle replaces missing standee
+09-c16,Meteor,character_09-c16,1,(none),0,1,0,62,idle/09-c16,78,40,Idle replaces missing standee
+09-c17,Blade,character_09-c17,1,(none),0,1,0,62,idle/09-c17,91,35,Idle replaces missing standee
+09-c18,Meteor,character_09-c18,1,(none),0,1,0,62,idle/09-c18,77,41,Idle replaces missing standee
+09-c19,Blade,character_09-c19,1,(none),0,1,0,62,idle/09-c19,91,62,Idle replaces missing standee
+09-c20,Orbit,character_09-c20,1,(none),0,1,0,62,idle/09-c20,95,40,Idle replaces missing standee
+09-c21,Lance,character_09-c21,1,(none),0,1,0,62,idle/09-c21,74,17,Idle replaces missing standee
+09-c22,Rush,character_09-c22,1,(none),0,1,0,62,idle/09-c22,94,32,Idle replaces missing standee
+09-c23,Volley,character_09-c23,1,(none),0,1,0,62,idle/09-c23,95,46,Idle replaces missing standee
+09-c24,Rush,character_09-c24,1,(none),0,1,0,62,idle/09-c24,90,32,Idle replaces missing standee
+crew-01,Meteor,crew/crew_card01,1,crew/crew01_00,1,1,0,62,idle/crew-01,83,44,
+crew-02,Volley,crew/crew_card02,1,crew/crew02_00,1,1,22,62,post/crew-02_001,59,52,
+crew-04,Orbit,crew/crew_card04,1,crew/crew04_00,1,1,0,62,idle/crew-04,71,14,
+crew-05,Volley,crew/crew_card05,1,crew/crew05_00,1,1,22,62,post/crew-05_001,46,50,
+crew-06,Shock,crew/crew_card06,1,crew/crew06_00,1,1,22,62,post/crew-06_001,69,20,
+crew-07,Spark,crew/crew_card07,1,crew/crew07_00,1,1,22,62,post/crew-07_001,40,47,
+crew-08,Rush,crew/crew_card08,1,crew/crew08_00,1,1,22,62,post/crew-08_001,72,32,
+crew-09,Shock,crew/crew_card09,1,crew/crew09_00,1,1,22,62,post/crew-09_001,71,55,
+crew-10,Rush,crew/crew_card10,1,crew/crew10_00,1,1,0,62,idle/crew-10,80,50,
+crew-11,Rush,crew/crew_card11,1,crew/crew11_00,1,1,0,62,idle/crew-11,90,48,
+crew-12,Orbit,crew/crew_card12,1,crew/crew12_00,1,1,0,62,idle/crew-12,94,16,
+crew-13,Shock,crew/crew_card13,1,crew/crew13_00,1,1,22,62,post/crew-13_001,68,57,
+crew-14,Rush,crew/crew_card14,1,crew/crew14_00,1,1,0,62,idle/crew-14,90,50,
+crew-15,Rush,crew/crew_card15,1,crew/crew15_00,1,1,0,62,idle/crew-15,84,51,
+crew-16,Rush,crew/crew_card16,1,crew/crew16_00,1,1,0,62,idle/crew-16,87,33,
+crew-17,Volley,crew/crew_card17,1,crew/crew17_00,1,1,22,62,post/crew-17_001,64,42,
+crew-18,Shock,crew/crew_card18,1,crew/crew18_00,1,1,22,62,post/crew-18_001,64,55,
+crew-19,Shock,crew/crew_card19,1,crew/crew19_00,1,1,0,62,idle/crew-19,81,47,
+crew-20,Meteor,crew/crew_card20,1,crew/crew20_00,1,1,22,62,post/crew-20_001,75,30,
+crew-21,Meteor,crew/crew_card21,1,crew/crew21_00,1,1,22,62,post/crew-21_001,94,45,
+crew-05-shim,Blade,crew/crew_card05_shim,1,crew/crew05_sprite,0,1,0,62,idle/crew-05-shim,85,48,Idle replaces missing standee
+crew-05-bel,Volley,crew/crew_card05_bel,1,crew/crew05_sprite,0,1,0,62,idle/crew-05-bel,89,12,Idle replaces missing standee
+crew-lp,Volley,crew/crew_card24,1,crew/crew24_00,1,1,0,62,idle/crew-lp,81,43,
+crew-scooby,Rush,crew/crew_card25,1,crew/crew25_00,1,1,0,62,idle/crew-scooby,85,44,
+crew-05-twin-embrace,Orbit,crew/crew_card05,1,crew/crew05_00,1,1,22,62,post/crew-05-twin-embrace_001,46,50,
+bungusly-lurking-fisherman,Orbit,crew/crew_card21,1,crew/crew21_00,1,1,22,62,post/bungusly-lurking-fisherman_001,94,45,
+crew-03-character,Spark,crew/crew_card03,1,crew/crew03_sprite,0,1,0,61,idle/crew-03-character,84,43,Idle replaces missing standee
+rvs-8509,Lance,rvs,1,rvs0_sprite,1,0,0,62,rvs0_sprite,92,48,Boss sprite and rival mask

@@ -1,0 +1,5 @@
+3072 backdrop paths passed
+552960 frame and Folio checks passed
+278 base attackers, 8 families, 15,012 lane and mode scenarios, 105,084 field drawing calls. No premature hit labels or empty active frames.
+22500 attack cue tests passed.
+50 distinct clips reached across 250 regular fighter IDs. Other card, boss and special cues: boss, depth, horror, land, lock, move, pickup, water

@@ -1,0 +1,259 @@
+Vash the Stampede|2000|1950|Angel Arm|Ward|Plant Reflexes
+Meryl Stryfe|1100|1550|Twin Derringer Volley|Draw|Investigative Instinct
+Milly Thompson|1750|1600|Stungun Burst|Stun|Nonlethal Impact
+Nicholas D. Wolfwood|2950|2400|Cross Punisher Barrage|Pierce|The Punisher
+Millions Knives|4250|3600|Blade Tendril Storm|Weaken|Plant Supremacy
+Legato Bluesummers|3100|2650|Psychokinetic Crush|Stun|Puppet Strings
+Monev the Gale|2500|2350|Rotary Gun Sweep|Burn|Suppressing Fire
+Dominique the Cyclops|1700|1500|Demon Eye Ambush|Stun|Demon Eye
+E.G. Mine|1500|1450|Needle Volley|Burn|Spiked Armor
+Rai-Dei the Blade|1950|1700|Gunblade Shockwave|Pierce|Sword Draw
+Leonof the Puppet-Master|1700|1800|Marionette Ambush|Weaken|Invisible Wires
+Gray the Ninelives|2800|3150|Built-in Arsenal|Ward|Armored Frame
+Hoppered the Gauntlet|1900|2000|Ricochet Charge|Ward|Gauntlet Shell
+Zazie the Beast|1600|2000|Sandworm Swarm|Weaken|Hive Mind
+Midvalley the Hornfreak|2050|1700|Sonic Saxophone|Stun|Sonic Interference
+Caine the Longshot|1950|950|Longshot Snipe|Pierce|Extreme Range
+Elendira the Crimsonnail|3600|2800|Crimson Nail Salvo|Pierce|Nail Arsenal
+Chapel the Evergreen|2200|1950|Twin Punisher Crossfire|Boost|Eye of Michael
+Livio the Double Fang|3200|3000|Double Fang Crossfire|Heal|Regenerative Body
+Rem Saverem|500|1450|SEEDS Emergency Maneuver|Heal|Value of Life
+Kuroneko-sama|500|750|Feline Pounce|Draw|Unexpected Visitor
+William Conrad|650|1250|Laboratory Countermeasure|Heal|Plant Research
+Roberto De Niro|650|1050|Derringer Shot|Draw|Veteran Reporter
+Father Nebraska|1200|1050|Gofsef's Flying Fist|Burn|Family Bounty
+Gasback|1850|1500|Powered Gauntlet Strike|Boost|Power Arm
+@Gundam
+Amuro Ray|2000|1950|RX-78-2 Beam Rifle|Ward|Newtype Awareness
+Char Aznable|2000|1750|MS-06S Zaku II Heat Hawk|Boost|Red Comet
+Bright Noa|1450|1900|White Base Main Guns|Draw|Fleet Command
+Sayla Mass|1500|1500|G-Fighter Strafing Run|Ward|Evasive Maneuver
+Lalah Sune|2050|2700|Elmeth Remote Bits|Stun|Newtype Resonance
+Ramba Ral|1800|1850|Gouf Heat Rod|Stun|Blue Giant
+Kycilia Zabi|1250|1450|Zeon Fleet Fire|Weaken|Intelligence Network
+Gihren Zabi|1700|1000|Solar Ray|Burn|Strategic Superweapon
+Kai Shiden|1600|1400|Guncannon Twin Cannons|Burn|Artillery Support
+Hayato Kobayashi|1450|1750|Guntank Long-Range Cannon|Pierce|Fire Support
+Heero Yuy|3800|3250|Wing Gundam Twin Buster Rifle|Pierce|Mission Accepted
+Zechs Merquise|3250|3000|Tallgeese Dober Gun|Boost|Tallgeese Acceleration
+Duo Maxwell|2700|2200|Deathscythe Beam Scythe|Ward|Hyper Jammer
+Treize Khushrenada|2900|2650|Tallgeese II Beam Saber|Boost|Dueling Doctrine
+Kira Yamato|3900|3700|Freedom Full Burst|Pierce|SEED Mode
+Athrun Zala|3250|2900|Justice Beam Boomerang|Ward|Fatum-00
+Lacus Clyne|650|1750|Eternal Support Fire|Heal|Eternal Resupply
+Shinn Asuka|3200|2500|Destiny Arondight Slash|Boost|Wings of Light
+Setsuna F. Seiei|4200|3650|00 Raiser Trans-Am Slash|Boost|Trans-Am
+Lockon Stratos|2650|1900|Dynames GN Sniper Rifle|Pierce|Precision Sniper
+Allelujah Haptism|2500|2050|Kyrios GN Beam Submachine Gun|Stun|Super Soldier Reflexes
+Banagher Links|4400|3950|Unicorn Beam Magnum|Ward|Psycho-Frame
+Mineva Lao Zabi|600|1500|Garencieres Support Call|Draw|Political Resolve
+Mikazuki Augus|3500|2950|Barbatos Mace Smash|Pierce|Alaya-Vijnana
+Orga Itsuka|900|1400|Tekkadan Coordinated Charge|Draw|Tekkadan Orders
+@Dragon Ball Super
+Son Goku (Kakarot)|4550|4100|Kamehameha|Ward|Ultra Instinct
+Vegeta|4200|3900|Final Flash|Boost|Saiyan Pride
+Piccolo|3350|3300|Special Beam Cannon|Pierce|Focused Ki
+Son Gohan|4450|3500|Father-Son Kamehameha|Boost|Hidden Potential
+Bulma Briefs|500|1650|Capsule Gadget Deployment|Draw|Capsule Engineering
+Krillin|1750|1400|Destructo Disc|Pierce|Kienzan
+Master Roshi|1900|1950|Max Power Kamehameha|Stun|Evil Containment Wave
+Future Trunks|3100|2400|Burning Attack|Boost|Super Saiyan Rage
+Frieza|4650|3600|Death Ball|Burn|Galactic Tyrant
+Cell|3500|3150|Solar Kamehameha|Heal|Cellular Regeneration
+Majin Buu|3550|3400|Candy Beam|Weaken|Transfiguration
+Android 17|2000|2000|Super Electric Strike|Ward|Android Barrier
+Android 18|1950|1900|Infinity Bullet|Burn|Infinite Energy
+Tien Shinhan|1950|1450|Neo Tri-Beam|Stun|Tri-Beam Lockdown
+Yamcha|1500|1250|Wolf Fang Fist|Boost|Wolf Fang Style
+Chiaotzu|1100|1450|Dodon Ray|Stun|Telekinesis
+Son Goten|2000|1750|Kamekameha|Boost|Young Super Saiyan
+Beerus|4950|4400|Hakai|Pierce|Destruction Energy
+Whis|5000|4900|Angel Staff Counter|Ward|Autonomous Ultra Instinct
+Broly|4650|4150|Gigantic Roar|Boost|Legendary Growth
+Mr. Satan (Hercule)|550|900|Dynamite Kick|Draw|World Champion Bluff
+Chi-Chi|1100|1200|Helmet Blade Throw|Boost|Ox-King Training
+Bardock|1950|1850|Final Spirit Cannon|Burn|Last Stand
+Dende|500|1250|Namekian Healing Light|Heal|Dragon Clan Healing
+Jaco|1200|950|Galactic Patrol Ray Gun|Draw|Galactic Patrol Intel
+@Naruto
+Kaguya|5000|4600|Expansive Truth-Seeking Ball|Ward|Dimension Shift
+Ten Tails Madara|4750|4500|Limbo: Border Jail|Weaken|Limbo Clones
+Naruto|4450|4100|Rasengan|Heal|Kurama Chakra
+Sasuke|4400|4000|Chidori|Pierce|Amenotejikara
+Ten Tails Obito|4350|4050|Truth-Seeking Orb Barrage|Ward|Six Paths Senjutsu
+DMS Kakashi|4050|3850|Kamui Shuriken|Ward|Kamui Phase
+8 Gates Guy|4200|2200|Night Guy|Pierce|Gate of Death
+Hashirama|4000|3900|True Several Thousand Hands|Heal|Sage Regeneration
+KCM Edo Minato|3850|3400|Flying Raijin Rasengan|Ward|Flying Thunder God
+Edo Nagato|3700|3200|Planetary Devastation|Stun|Deva Path
+Edo Tobirama|3350|2750|Tandem Paper Bombs|Burn|Flying Raijin
+Edo Itachi|3500|3500|Totsuka Blade|Stun|Tsukuyomi
+Sage Kabuto|3150|3100|White Rage Technique|Heal|Sage Regeneration
+Third Raikage|3400|3500|Hell Stab|Ward|Lightning Armor
+Second Tsuchikage|3250|2600|Particle Style Dismantling|Ward|Dustless Bewildering Cover
+Second Mizukage|3050|2800|Steaming Danger Tyranny|Weaken|Giant Clam Mirage
+Ohnoki|3200|2350|Particle Style Atomic Dismantling|Pierce|Lightened Boulder
+Kisame with Samehada|3000|2900|Great Shark Bullet|Weaken|Chakra Absorption
+Killer Bee|3000|2700|Tailed Beast Bomb|Boost|Eight-Tails Partnership
+Fourth Raikage|2700|2400|Liger Bomb|Boost|Lightning Chakra Mode
+Sage Mode Jiraiya|2950|2600|Sage Art: Massive Rasengan|Stun|Frog Song
+Orochimaru|2600|2850|Formation of Ten Thousand Snakes|Ward|Body Replacement
+Sasori|2000|1900|Iron Sand World Method|Weaken|Poisoned Weapons
+Deidara|2000|1600|C3 Explosion|Burn|Explosive Clay
+Gaara|1900|2000|Sand Burial|Ward|Automatic Sand Shield
+@Bleach
+Ichigo Kurosaki|4500|3900|Getsuga Tenshō|Boost|Hollowfication
+Rukia Kuchiki|1950|1950|Hakka no Togame|Stun|Absolute Zero
+Orihime Inoue|900|2000|Koten Zanshun|Ward|Santen Kesshun
+Uryū Ishida|3150|2800|Licht Regen|Ward|Antithesis
+Renji Abarai|2750|2350|Sōō Zabimaru|Boost|True Bankai
+Yasutora Chad Sado|1950|1850|La Muerte|Ward|Right Arm of the Giant
+Kisuke Urahara|3500|3500|Benihime Crimson Slash|Heal|Bankai Restructuring
+Yoruichi Shihōin|3100|2450|Thunder Beast Shunkō|Boost|Flash Step
+Sōsuke Aizen|4700|4450|Hadō 90: Kurohitsugi|Stun|Kyōka Suigetsu
+Byakuya Kuchiki|3500|3200|Senbonzakura Kageyoshi|Ward|Petal Barrier
+Tōshirō Hitsugaya|3300|3350|Daiguren Hyōrinmaru|Stun|Ice Dragon
+Kenpachi Zaraki|4250|3250|Nozarashi Cleave|Pierce|Unsealed Reiatsu
+Mayuri Kurotsuchi|2000|2000|Konjiki Ashisogi Jizō|Weaken|Paralytic Poison
+Shunsui Kyōraku|3750|3450|Katen Kyōkotsu: Karamatsu Shinjū|Stun|Theatrical Rules
+Genryūsai Shigekuni Yamamoto|4600|4350|Zanka no Tachi: North|Burn|Residual Sun
+Retsu Unohana|3650|3400|Minazuki|Heal|Healing Kidō
+Ulquiorra Cifer|3450|3300|Lanza del Relámpago|Heal|High-Speed Regeneration
+Grimmjow Jaegerjaquez|2800|2200|Desgarrón|Boost|Pantera
+Nelliel Tu Odelschwanck|2750|2400|Lanzador Verde|Ward|Cero Doble
+Yhwach|5000|4800|Sankt Altar|Weaken|The Almighty
+Isshin Kurosaki|3050|2800|Engetsu Getsuga Tenshō|Burn|Flaming Reiatsu
+Rangiku Matsumoto|1850|1700|Haineko Ash Slash|Weaken|Ash Screen
+Sajin Komamura|2800|3050|Kokujō Tengen Myōō|Ward|Humanization Technique
+Jūshirō Ukitake|2500|3100|Sōgyo no Kotowari Return|Ward|Energy Reflection
+Shinji Hirako|2950|2550|Sakanade Reversal|Stun|Inverted World
+@One Piece
+Rocks D. Xebec|4850|4350|Rocks Pirate Onslaught|Boost|Rocks Command
+Gol D. Roger|4800|4400|Divine Departure|Pierce|Supreme Haki
+Edward Newgate (Whitebeard)|4700|4350|Seaquake|Burn|Tremor-Tremor Fruit
+Imu|5000|4600|Shadow Arrow|Ward|Hidden Sovereign
+Monkey D. Garp|4450|4100|Galaxy Impact|Burn|Iron Fist
+Kaido|4450|4400|Thunder Bagua|Ward|Dragon Scales
+Shanks|4500|4000|Divine Departure|Stun|Conqueror's Haki
+Marshall D. Teach (Blackbeard)|4250|3700|Black Vortex|Weaken|Darkness Absorption
+Monkey D. Luffy|4400|3850|Gum-Gum Bajrang Gun|Ward|Gear Five
+Charlotte Linlin (Big Mom)|4250|4150|Ikoku Sovereignty|Heal|Soul-Soul Fruit
+Sengoku the Buddha|4000|3800|Buddha Shockwave|Burn|Golden Buddha
+Dracule Mihawk|4300|3600|Black Blade Slash|Pierce|Black Blade Yoru
+Silvers Rayleigh|3800|3350|Armament Haki Slash|Stun|Dark King Haki
+Sakazuki (Akainu)|4200|3800|Great Eruption|Burn|Magma-Magma Fruit
+Kuzan (Aokiji)|3950|3800|Ice Age|Stun|Ice-Ice Fruit
+Borsalino (Kizaru)|3900|3550|Yasakani Sacred Jewel|Ward|Light-Speed Movement
+Kozuki Oden|3700|3100|Paradise Totsuka|Pierce|Ryuo
+Shiki the Golden Lion|3500|3150|Lion Threat: Imperial Earth Bind|Stun|Float-Float Fruit
+Monkey D. Dragon|3400|3000|Revolutionary Advance|Draw|Revolutionary Command
+Fujitora (Issho)|3500|3450|Gravity Meteor|Stun|Gravity Bind
+Aramaki (Ryokugyu)|3400|3450|Forest Tendril Drain|Heal|Nutrient Absorption
+Benn Beckman|1950|1950|Haki-Infused Rifle Shot|Stun|Armed Deterrence
+Sabo|2000|1900|Fire Fist|Burn|Flame-Flame Fruit
+Roronoa Zoro|3200|2750|King of Hell: Three-Sword Serpent|Pierce|Enma Control
+Trafalgar D. Water Law|3100|2700|Puncture Wille|Weaken|ROOM
+@Inuyasha
+Inuyasha|3300|2650|Wind Scar|Pierce|Tessaiga Barrier Breaker
+Kagome Higurashi|1750|1700|Sacred Arrow|Weaken|Purifying Power
+Miroku|2000|1500|Wind Tunnel|Weaken|Kazaana
+Sango|1800|1550|Hiraikotsu Throw|Pierce|Demon Slayer Training
+Shippo|900|1100|Fox Fire|Ward|Kitsune Illusion
+Kirara|1500|1800|Fire Cat Pounce|Ward|Demon Transformation
+Sesshomaru|4300|3500|Bakusaiga|Pierce|Corrosive Demonic Energy
+Jaken|950|1000|Staff of Two Heads|Burn|Fire Staff
+Rin|500|900|Companion's Rally|Heal|Rescued Companion
+Kikyo|2250|2500|Purification Arrow|Weaken|Sacred Power
+Naraku|4450|4350|Miasma Tendrils|Ward|Demonic Barrier
+Kagura|2200|1950|Dance of Blades|Burn|Wind Sorcery
+Kanna|1450|2300|Mirror of Souls|Ward|Attack Reflection
+Kohaku|1650|1450|Chain Sickle Strike|Boost|Demon Slayer Training
+Koga|1950|1600|Goraishi Strike|Boost|Shikon-Enhanced Speed
+Kaede|800|1400|Sacred Arrow Volley|Heal|Village Herbalism
+Myoga|500|750|Flea Bite|Draw|Demon Lore
+Totosai|1100|1650|Flame Breath|Draw|Master Swordsmith
+Bankotsu|2650|2400|Banryū Swing|Boost|Shikon Shards
+Jakotsu|1850|1350|Jakotsutō Sweep|Pierce|Segmented Blade
+Ayame|1400|1350|Wolf-Demon Rush|Boost|Wolf Tribe Agility
+Hachiemon|800|1350|Tanuki Dive|Ward|Shapeshifting
+Jinenji|850|1700|Half-Demon Shove|Heal|Medicinal Garden
+Souta Higurashi|500|550|Family Rally|Draw|Higurashi Support
+Tōga the Great Dog-Demon|4600|4150|Sō'unga: Dragon Twister|Pierce|Great Dog-Demon
+@Yu Yu Hakusho
+Yusuke Urameshi|3900|3200|Spirit Gun|Boost|Mazoku Awakening
+Kazuma Kuwabara|2300|2000|Dimension Sword|Pierce|Spirit Awareness
+Kurama|3200|2750|Rose Whip|Stun|Demon Plants
+Hiei|3650|2900|Dragon of the Darkness Flame|Burn|Jagan Eye
+Genkai|2400|2600|Spirit Wave|Heal|Spirit Wave Mastery
+Koenma|700|1900|Mafūkan Seal|Stun|Spirit Energy Seal
+Botan|700|1200|Oar Sweep|Draw|Spirit Guide
+Keiko Yukimura|500|850|Keiko's Slap|Heal|Steadfast Support
+Yukina|600|1500|Ice Apparition Aura|Heal|Healing Touch
+Shizuru Kuwabara|750|950|Spirit Warning|Draw|Spiritual Sensitivity
+Younger Toguro|3500|3400|One Hundred Percent Power|Boost|Muscle Control
+Elder Toguro|1900|2400|Finger Blades|Heal|Regenerative Body
+Sakyo|550|900|Tournament Gambit|Draw|High-Stakes Bet
+Shinobu Sensui|3850|3500|Reshūken|Ward|Sacred Energy Armor
+Karasu|2050|1750|Trace Eyes Bomb|Burn|Explosive Aura
+Bui|2150|2500|Battle Aura Axe|Ward|Heavy Armor
+Jin|1850|1700|Tornado Fist|Boost|Wind Mastery
+Chu|1900|1500|Drunken Fist|Boost|Drunken Brawler
+Rinku|1550|1450|Demon Yo-Yos|Stun|Serpent Yo-Yo
+Shishiwakamaru|1900|1700|Chorus of a Thousand Skulls|Burn|Banshee Shriek
+Toya|1800|1700|Ice Sword|Stun|Ice Bind
+Suzaku|1950|1750|Storm of Torment|Ward|Seven Clones
+Raizen|5000|4450|Mazoku Power Strike|Pierce|Demon King Aura
+Yomi|4650|4450|Demon Energy Blast|Ward|Energy Absorption Wall
+Mukuro|4700|4200|Dimensional Slash|Pierce|Space-Cutting Strike
+@Sailor Moon
+Usagi Tsukino (Sailor Moon)|4650|4450|Moon Spiral Heart Attack|Heal|Silver Crystal Light
+Ami Mizuno (Sailor Mercury)|1750|1900|Shine Aqua Illusion|Stun|Mercury Mist
+Rei Hino (Sailor Mars)|1950|1600|Mars Flame Sniper|Burn|Sacred Flame
+Makoto Kino (Sailor Jupiter)|2000|1950|Supreme Thunder|Burn|Lightning Rod
+Minako Aino (Sailor Venus)|1900|1800|Venus Love-Me Chain|Stun|Love Chain
+Mamoru Chiba (Tuxedo Mask)|1550|1750|Tuxedo La Smoking Bomber|Ward|Rose Intercept
+Chibiusa (Sailor Chibi Moon)|1350|1600|Pink Sugar Heart Attack|Heal|Pink Moon Crystal
+Haruka Tenoh (Sailor Uranus)|2700|2300|World Shaking|Pierce|Space Sword
+Michiru Kaioh (Sailor Neptune)|2600|2300|Deep Submerge|Weaken|Deep Aqua Mirror
+Setsuna Meioh (Sailor Pluto)|3100|3250|Dead Scream|Stun|Time Stop
+Hotaru Tomoe (Sailor Saturn)|4800|4000|Death Reborn Revolution|Ward|Silence Wall
+Luna|500|1000|Lunar Claw|Draw|Guardian Guidance
+Artemis|500|1000|Guardian Pounce|Draw|Sailor V Guidance
+Diana|500|750|Kitten Pounce|Ward|Time Door Watch
+Seiya Kou (Sailor Star Fighter)|2700|2200|Star Serious Laser|Pierce|Starlight Resolve
+Taiki Kou (Sailor Star Maker)|2500|2250|Star Gentle Uterus|Boost|Star Maker
+Yaten Kou (Sailor Star Healer)|2350|2250|Star Sensitive Inferno|Heal|Starlight Support
+Queen Beryl|3300|3100|Dark Kingdom Energy Blast|Weaken|Dark Energy
+Queen Metalia|4550|4250|Dark Energy Surge|Weaken|Energy Absorption
+Jadeite|1650|1600|Energy Drain|Weaken|Yōma Command
+Nephrite|1800|1650|Starlight Energy Strike|Draw|Astrological Divination
+Zoisite|1850|1700|Crystal Strike|Stun|Dark Crystal
+Kunzite|2000|1950|Dark Energy Barrier|Ward|Reflecting Dome
+Prince Demande|2950|2600|Evil Eye|Stun|Hypnotic Eye
+Queen Nehellenia|4100|3750|Black Mirror Assault|Ward|Dark Mirror
+@Yu-Gi-Oh!
+Yugi Muto|2000|1950|Gandora Destruction Blast|Draw|Puzzle Strategy
+Yami Yugi|4200|3900|Dark Magic Attack|Draw|Heart of the Cards
+Jaden Yuki|2950|2600|Elemental HERO Neos: Wrath of Neos|Boost|HERO Fusion
+Yusei Fudo|3150|3000|Stardust Dragon: Shooting Sonic|Ward|Victim Sanctuary
+Yuma Tsukumo|2750|2400|Utopia: Rising Sun Slash|Ward|Utopia's Shield
+Yuya Sakaki|2900|2450|Odd-Eyes Pendulum Dragon: Spiral Flame Strike|Burn|Pendulum Swing
+Yusaku Fujiki|3200|2800|Decode Talker: Decode Destruction|Ward|Link Protection
+Yuga Ohdo|1950|1550|Sevens Road Magician: Elemental Road|Boost|Rush Innovation
+Seto Kaiba|4000|3350|Blue-Eyes White Dragon: Burst Stream of Destruction|Pierce|Dragon Arsenal
+Joey Wheeler|1950|1700|Red-Eyes Black Dragon: Inferno Fire Blast|Burn|Fighting Spirit
+Téa Gardner|750|1450|Shining Friendship: Angelic Flash|Heal|Friendship
+Tristan Taylor|900|1050|Cyber Commander: Blaster Shot|Ward|Protective Instinct
+Mai Valentine|1950|1700|Harpie Lady: Triangle Ecstasy Spark|Boost|Harpie Formation
+Mokuba Kaiba|650|1100|KaibaCorp Security Dispatch|Draw|KaibaCorp Access
+Solomon Muto|950|1600|Exodia: Obliterate|Draw|Game Shop Mentor
+Duke Devlin|1650|1450|Orgoth the Relentless: Dice Impact|Boost|Dungeon Dice
+Ishizu Ishtar|1700|2000|Blast Held by a Tribute|Ward|Millennium Necklace
+Alexis Rhodes|1950|1900|Cyber Blader: Blade Skater Strike|Ward|Cyber Ritual
+Akiza Izinski|2750|2350|Black Rose Dragon: Black Rose Flare|Burn|Psychic Duelist
+Astral|2950|2700|Utopia Ray: Rising Sun Chaos Slash|Draw|Astral Guidance
+Maximillion Pegasus|2950|2800|Toon World Ambush|Stun|Millennium Eye
+Marik Ishtar|3300|2850|Winged Dragon of Ra: Blaze Cannon|Burn|Millennium Rod
+Yami Bakura|3250|3000|Dark Necrofear: Dark Ruler Strike|Weaken|Millennium Ring
+Bandit Keith|1850|1650|Barrel Dragon: Triple Cannon|Burn|Machine Arsenal
+Dartz|3900|3500|Divine Serpent Geh: Infinite Strike|Ward|Seal of Orichalcos

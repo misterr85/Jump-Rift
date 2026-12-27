@@ -1,0 +1,1368 @@
+{
+  "rivals": {
+    "00-c00": {
+      "name": "Vash the Stampede",
+      "before": "Meryl says RVS turned the pumps back on. Fine. But did he have to put a counter on every family drawing water?",
+      "won": "Tell Amuro about those counters. If his machines see the same thing, we'll have a witness nobody can call a rumor."
+    },
+    "00-c01": {
+      "name": "Meryl Stryfe",
+      "before": "I checked the pumps, the invoices, and the person on the other end of the line. Only Bulma ever asked for the raw readings.",
+      "won": "I'll send Bulma the raw readings myself. Get me one more independent witness and I'll put my name on the story."
+    },
+    "00-c02": {
+      "name": "Milly Thompson",
+      "before": "Miss Kagome sent a picture of her well. Do you think a person could lower a bucket into it and draw up water from July?",
+      "won": "I put a bottle down our well with a note for Kagome. Next time she hears a splash, she should read it before she drinks."
+    },
+    "00-c03": {
+      "name": "Nicholas D. Wolfwood",
+      "before": "A rescue with a receipt is still a rescue. I just want to know why the receipts have the names of children on them.",
+      "won": "Find that priest of yours, Miroku. Tell him the man who built this machine expects someone else to pick up the bodies."
+    },
+    "00-c04": {
+      "name": "Millions Knives",
+      "before": "Amuro trusts the numbers his machine gives him. Interesting. I wonder what he does when the numbers say he should die.",
+      "won": "Tell the pilot the emergency switch is a vote. The machine records the hand that throws it. Ask him who gets to count the hands."
+    },
+    "00-c05": {
+      "name": "Legato Bluesummers",
+      "before": "A voice crosses your mind and insists it is your own. Have you asked Aizen how long it takes to stop questioning it?",
+      "won": "You'll find the channel behind my signal under a heading marked Mercy. I suggest you remember the heading when Aizen reads it."
+    },
+    "00-c06": {
+      "name": "Monev the Gale",
+      "before": "I watched a man called Broly tear free of a harness. RVS said that made the harness a success.",
+      "won": "There are more harnesses in the cave. Send Broly a sketch. I want him to know who keeps ordering new ones."
+    },
+    "00-c07": {
+      "name": "Dominique the Cyclops",
+      "before": "Rukia tells me a body can be standing right in front of you while its soul is somewhere else. Would you like a demonstration?",
+      "won": "When the station clock strikes, close your eyes. You'll hear two July Cities. Rukia can tell you which one is still alive."
+    },
+    "00-c08": {
+      "name": "E.G. Mine",
+      "before": "That green-haired swordsman asked how many blades I'd lost. I told Zoro I count the ones I keep.",
+      "won": "Tell Zoro somebody bought a blade from me that cuts across worlds. I never received the last payment."
+    },
+    "00-c09": {
+      "name": "Rai-Dei the Blade",
+      "before": "Zoro and I disagree about what makes a clean cut. RVS asked both of us what a clean division would cost.",
+      "won": "My answer is still the same. He'd have to ask the people on either side. Make sure Zoro hears that too."
+    },
+    "00-c10": {
+      "name": "Leonof the Puppet-Master",
+      "before": "Kankuro would know a good puppet cord when he saw one. The wires RVS brought me leave marks on the puppeteer.",
+      "won": "If a man named Kankuro isn't on your list, show Sasori. Either of them can follow a wire all the way back to a hand."
+    },
+    "00-c11": {
+      "name": "Gray the Ninelives",
+      "before": "An iron giant called a Gundam spoke through my teeth. RVS told me it was the wind.",
+      "won": "You want the truth? Ask Banagher what his cockpit heard when my armor started to ring."
+    },
+    "00-c12": {
+      "name": "Hoppered the Gauntlet",
+      "before": "I tried burying the list. The paper was back in my shelter before nightfall with two extra names. One was Sesshomaru.",
+      "won": "Read the names before you burn the paper. Then ask Sesshomaru whether the second copy was sent to his father."
+    },
+    "00-c13": {
+      "name": "Zazie the Beast",
+      "before": "You humans keep asking what the insects saw. Kurama asked which of us were missing. That's a much better question.",
+      "won": "The missing ones always came from the same side of a nest. Find Kurama and show him that this has happened before."
+    },
+    "00-c14": {
+      "name": "Midvalley the Hornfreak",
+      "before": "I heard a girl called Ami tune a broken radio by ear. I'd pay to hear her play with a proper band.",
+      "won": "Your next note goes to Ami. Tell her the gaps in the music follow the clock, even if I play a different song."
+    },
+    "00-c15": {
+      "name": "Caine the Longshot",
+      "before": "That white-haired boy, Hiei, tracked a shot by the dust behind it. RVS seems to think nobody watches the air.",
+      "won": "Have Hiei stand above the relay. He'll see its shadow point toward the wrong sun."
+    },
+    "00-c16": {
+      "name": "Elendira the Crimsonnail",
+      "before": "Tell Byakuya if he's coming through July, to bring something finer than a family name. I like a good entrance.",
+      "won": "Byakuya can save the formalities. Whoever put all our names in a ledger forgot that names are also how people find each other."
+    },
+    "00-c17": {
+      "name": "Chapel the Evergreen",
+      "before": "A man called Genkai's student asked me for a shortcut through the chapel. I offered Yusuke a lesson instead.",
+      "won": "Send Yusuke through the south passage. He'll recognize the smell from the day the gates opened."
+    },
+    "00-c18": {
+      "name": "Livio the Double Fang",
+      "before": "Shippo asked if the other side of the glass could see him. I've been asking myself that since I broke it.",
+      "won": "Take this scrap to Shippo. Tell him he can write his own name on it. Nobody else gets that privilege."
+    },
+    "00-c19": {
+      "name": "Rem Saverem",
+      "before": "You can tell RVS I appreciate the working lights. You can also tell him I went back for every person he said wasn't on the manifest.",
+      "won": "Show Captain Bright the names I added. He'll know how many empty seats a ship can hide from its own captain."
+    },
+    "00-c20": {
+      "name": "Kuroneko-sama",
+      "before": "Mrrp. The cat bats a silver charm marked Luna away from a black terminal.",
+      "won": "Kuroneko drags the charm toward your boot and sits on the wire. The terminal goes dark."
+    },
+    "00-c21": {
+      "name": "William Conrad",
+      "before": "Urahara called my repairs clever. He was careful to stop short of calling them safe.",
+      "won": "Give Urahara the maintenance key. RVS asked for one alarm threshold. I gave him a second, so somebody could catch him changing it."
+    },
+    "00-c22": {
+      "name": "Roberto De Niro",
+      "before": "A pirate named Nami isn't in your records? Try asking Luffy how quickly a map starts lying when somebody pays the cartographer.",
+      "won": "Here's the old map. Tell Luffy I kept it because a coast should stay where it is when you turn out the lights."
+    },
+    "00-c23": {
+      "name": "Father Nebraska",
+      "before": "My boy and I took a lift up the mountain. Only one name came back on its passenger counter. Mr. Satan says that's impossible.",
+      "won": "Have Mr. Satan tell that story loud enough for everybody at the tournament to hear it. I've gone quiet about it long enough."
+    },
+    "00-c24": {
+      "name": "Gasback",
+      "before": "I'm told Joey Wheeler will bet on anything. Let's see if he's willing to put money on RVS keeping his word.",
+      "won": "My money's off the table. Tell Joey to put his on the person standing next to him, and ask where that person came from."
+    },
+    "01-c00": {
+      "name": "Amuro Ray",
+      "before": "Vash sent me a handwritten list. The simulator calls it noise. I ran it again without the automatic filter.",
+      "won": "The noise answers Vash by name. I'm sending it to him before somebody updates the filter."
+    },
+    "01-c01": {
+      "name": "Char Aznable",
+      "before": "A man with a red coat asked me whether a pilot should decide who gets to land. I rather enjoyed his answer.",
+      "won": "Tell Vash my answer has changed. Whoever wrote the landing order has removed their own name from the test."
+    },
+    "01-c02": {
+      "name": "Bright Noa",
+      "before": "Meryl's story stays on my desk until I can match it to a flight record. One good witness beats a thousand rumors.",
+      "won": "The flight record matches. Send Meryl my signature. She doesn't need permission to publish it."
+    },
+    "01-c03": {
+      "name": "Sayla Mass",
+      "before": "A girl called Kagome keeps asking whether we can open a corridor for families. Have you seen our fuel numbers?",
+      "won": "We'll make the corridor fit. Tell Kagome to keep the families together until she hears my voice over the landing speakers."
+    },
+    "01-c04": {
+      "name": "Lalah Sune",
+      "before": "Rukia's voice came through the cabin when I was alone. The silence after she stopped felt bigger than the sky.",
+      "won": "Ask Rukia to listen for the silence too. I think a second person is supposed to answer her."
+    },
+    "01-c05": {
+      "name": "Ramba Ral",
+      "before": "Wolfwood would have liked my crew. He'd have hated the man who told me how many of them to bring home.",
+      "won": "The head count is a limit he set, not one I agreed to. Tell Wolfwood he's welcome in my engine room."
+    },
+    "01-c06": {
+      "name": "Kycilia Zabi",
+      "before": "Aizen would applaud a ruler who managed to turn safety checks into theater. I'd rather see the receipts.",
+      "won": "Present my compliments to Aizen. I found an entire protected list marked administrative. RVS doesn't believe his own sermons."
+    },
+    "01-c07": {
+      "name": "Gihren Zabi",
+      "before": "Kaguya's followers reportedly call her salvation. The public is very fond of a word it cannot test.",
+      "won": "The public may see the full list. Deliver it to Kaguya before RVS can decide who is allowed to remember the word salvation."
+    },
+    "01-c08": {
+      "name": "Kai Shiden",
+      "before": "That guy Ichigo said if the gate looked wrong he'd just break it. I wish I had that sort of engineering budget.",
+      "won": "Tell Ichigo to keep a hammer handy. When I unplugged the relay, a name on the manifest changed back."
+    },
+    "01-c09": {
+      "name": "Hayato Kobayashi",
+      "before": "Krillin asked me what a rookie gets wrong first. I said we both trust the lights to tell us when to stop.",
+      "won": "The lights are on a timer. Tell Krillin to look at the people beside him instead."
+    },
+    "01-c10": {
+      "name": "Heero Yuy",
+      "before": "RVS gave me an evacuation order. Yusei looked at the timestamp and asked why it was signed tomorrow.",
+      "won": "Order rejected. Yusei can have the original. If they send another one, check who the order leaves behind."
+    },
+    "01-c11": {
+      "name": "Zechs Merquise",
+      "before": "Sesshomaru doesn't seem interested in an alliance. He was, however, interested in who sold us the same map.",
+      "won": "Take Sesshomaru both copies. He can judge the man who drew one line through two families' homes."
+    },
+    "01-c12": {
+      "name": "Duo Maxwell",
+      "before": "Yusuke says the dead don't like waiting. Come look at the boarding queue and tell me the living do.",
+      "won": "Send the Spirit Detective the scan. There's a second queue behind the wall and I don't think it's for luggage."
+    },
+    "01-c13": {
+      "name": "Treize Khushrenada",
+      "before": "Yami Yugi plays with the conviction that there must be a way through any set of rules. I find that fascinating.",
+      "won": "Show Yami Yugi the rule I found. It is possible to refuse the board itself."
+    },
+    "01-c14": {
+      "name": "Kira Yamato",
+      "before": "Naruto said the people in the next column aren't enemy units. The manual doesn't even call them people.",
+      "won": "Take Naruto my pilot's copy. I crossed out the manual's word and wrote every name I could fit."
+    },
+    "01-c15": {
+      "name": "Athrun Zala",
+      "before": "Sasuke asked whether a clean record makes a clean soldier. He ought to ask the person who certifies the record.",
+      "won": "I found the second set of orders. Sasuke can read what I couldn't see when I followed the first."
+    },
+    "01-c16": {
+      "name": "Lacus Clyne",
+      "before": "Sailor Mercury wants to synchronize our broadcast clocks. I want to know who told her she needed my permission.",
+      "won": "Tell Ami to go ahead. I'll sing the time signal live, so nobody can move it a second early."
+    },
+    "01-c17": {
+      "name": "Shinn Asuka",
+      "before": "Vegeta says losing a fight doesn't make you expendable. RVS's computer appears to disagree.",
+      "won": "If Vegeta asks, I'm keeping the marks from this duel. They are proof I'm still here."
+    },
+    "01-c18": {
+      "name": "Setsuna F. Seiei",
+      "before": "A spirit swordsman says he can hear metal grieving. Ichigo heard this unit before I even started it.",
+      "won": "Tell him the sound stops when both power feeds remain connected. It was a mistake to call the second feed spare."
+    },
+    "01-c19": {
+      "name": "Lockon Stratos",
+      "before": "Zoro said if the telescope points the wrong way, turn it round. For once a swordsman made an excellent engineer.",
+      "won": "Tell Zoro the other end shows a ship. RVS has been pointing every telescope away from it."
+    },
+    "01-c20": {
+      "name": "Allelujah Haptism",
+      "before": "I saw Shippo twice in the same transmission. The second time he was holding the first one's hand.",
+      "won": "Tell him I kept both images. If a system tells us there can only be one, the system is wrong."
+    },
+    "01-c21": {
+      "name": "Banagher Links",
+      "before": "Jaden wanted to know if a card could remember its owner. I think a machine can if you listen before you give it orders.",
+      "won": "Tell Jaden the cockpit still says the name of its last pilot. I hope he gets to hear it."
+    },
+    "01-c22": {
+      "name": "Mineva Lao Zabi",
+      "before": "Usagi asked for a passenger list instead of a speech. I understood immediately why people follow her.",
+      "won": "Have Usagi read these names on the Moon channel. Our usual channels can no longer be trusted to carry them."
+    },
+    "01-c23": {
+      "name": "Mikazuki Augus",
+      "before": "Inuyasha calls an order a challenge if it doesn't make sense to him. That's an efficient way to live.",
+      "won": "Give him the blade coordinates. Whoever sent me there expects the whole floor to come down."
+    },
+    "01-c24": {
+      "name": "Orga Itsuka",
+      "before": "Luffy asked who sits next to me on the ship. RVS asked how many people I'd be willing to leave at the dock.",
+      "won": "Tell Luffy to keep asking his question. Mine gets a different answer every time I hear it."
+    },
+    "02-c00": {
+      "name": "Son Goku (Kakarot)",
+      "before": "I told Vash we could spar after dinner. Then RVS asked if I'd still eat if only half the chairs were set.",
+      "won": "Vash can set as many chairs as he likes. I'll get the food. You find the guy who keeps taking the chairs away."
+    },
+    "02-c01": {
+      "name": "Vegeta",
+      "before": "Char has opinions about pride. At least he knows it belongs to the person who earned it.",
+      "won": "Tell Char whoever made that ledger thinks pride can be assigned by serial number. Let him know I object."
+    },
+    "02-c02": {
+      "name": "Piccolo",
+      "before": "Kikyo asked me what it meant that the shrine was cold. Something is taking its heat one breath at a time.",
+      "won": "Tell Kikyo I left a barrier over the shrine. If she feels the next breath, the barrier is working."
+    },
+    "02-c03": {
+      "name": "Son Gohan",
+      "before": "I compared Bulma's images with Ami's lunar readings. In both, the missing sample was always labeled valid.",
+      "won": "Ask Ami to print both images. The software is correcting something the cameras are still seeing."
+    },
+    "02-c04": {
+      "name": "Bulma Briefs",
+      "before": "Meryl keeps asking where the pulse went. I'm asking who on earth gave a rescue transmitter two power plugs.",
+      "won": "Tell Meryl the second plug goes to a clock outside our universe. I want that on the front page."
+    },
+    "02-c05": {
+      "name": "Krillin",
+      "before": "Hayato's a good guy. He was the only one who admitted he was scared when the red light came on.",
+      "won": "Tell Hayato the red light stays on even when it's safe. I tried it the hard way so he doesn't have to."
+    },
+    "02-c06": {
+      "name": "Master Roshi",
+      "before": "Genkai and I have a bet going about how much you can teach somebody before they learn to shut up.",
+      "won": "Tell Genkai she wins the bet. Some of these youngsters are listening closer than I did."
+    },
+    "02-c07": {
+      "name": "Future Trunks",
+      "before": "Yusei told me the next hour isn't written yet. I wanted to ask him how often he'd had to prove that.",
+      "won": "He can have my route through tomorrow. If he finds a turn I missed, tell him to take it."
+    },
+    "02-c08": {
+      "name": "Frieza",
+      "before": "Kaido spoke of a contest without rules. I explained that the first rule is to make sure I win.",
+      "won": "Give Kaido my invitation to watch. If he sees RVS try to change the count, I expect him to make it inconvenient."
+    },
+    "02-c09": {
+      "name": "Cell",
+      "before": "Mayuri admires an organism that survives a change of environment. RVS seems to have chosen a different experiment.",
+      "won": "Tell Mayuri I want the control group kept alive. RVS forgot that without it, his result means nothing."
+    },
+    "02-c10": {
+      "name": "Majin Buu",
+      "before": "Luffy asked if I wanted to share my pudding. RVS told me to make half of it vanish. Buu knows which is more fun.",
+      "won": "Take Luffy a spoon. Tell him I saved enough pudding for people who don't even have a bowl."
+    },
+    "02-c11": {
+      "name": "Android 17",
+      "before": "Rukia says some forests remember who walked there. This one knows when somebody's counting the animals.",
+      "won": "Give her the tracks. RVS called them extra samples. I call them something worth guarding."
+    },
+    "02-c12": {
+      "name": "Android 18",
+      "before": "Joey said he doesn't let his deck make up his mind. I could use more people like that around here.",
+      "won": "Tell Joey he can keep the card I just bet. I want to see him make the same decision without it."
+    },
+    "02-c13": {
+      "name": "Tien Shinhan",
+      "before": "Kuwabara said I'd have to try harder to make an impression. Ask him what RVS did that impressed him.",
+      "won": "Tell him I'll help him cut a hole in the wrong door. Nobody should get to number his friends."
+    },
+    "02-c14": {
+      "name": "Yamcha",
+      "before": "Usagi was the first person to say hello when she saw me warming up alone. Then she asked why the spectator stands went quiet.",
+      "won": "I counted the people under the stands. Give Usagi the number before anybody tells her the seats were always empty."
+    },
+    "02-c15": {
+      "name": "Chiaotzu",
+      "before": "Shippo can make two people out of one shadow. RVS said my shadow could be removed without anybody noticing.",
+      "won": "Ask Shippo to teach me that trick. I'd like the machine to have to count the shadows too."
+    },
+    "02-c16": {
+      "name": "Son Goten",
+      "before": "Chibiusa wants to see my best flying trick. I want her to tell me why the gate won't let her go home.",
+      "won": "I found the gate handle from the inside. If Chibiusa comes back, I can show her how to reach it."
+    },
+    "02-c17": {
+      "name": "Beerus",
+      "before": "Yomi asked whether I was a god who liked even numbers. I said I liked desserts in any quantity.",
+      "won": "Tell Yomi he was right to ask. Any god who starts with a fraction had better explain what gets divided."
+    },
+    "02-c18": {
+      "name": "Whis",
+      "before": "Genkai asked me to look one second beyond the count. I saw the people who had come to mourn it.",
+      "won": "Ask Genkai to keep her students out of the relay room. They have a future and I'd like them to get to it."
+    },
+    "02-c19": {
+      "name": "Broly",
+      "before": "Monev said he had seen the inside of the same cage. Do you know who gave him the key?",
+      "won": "Tell Monev my cage is open. I will hold it open if he wants the people in the next one to come out too."
+    },
+    "02-c20": {
+      "name": "Mr. Satan (Hercule)",
+      "before": "Father Nebraska tells a heck of a story! I was sure it had a nice ending until the part about the passenger list.",
+      "won": "I've got a microphone louder than that gate. Tell Father Nebraska I'm finally going to use it for something."
+    },
+    "02-c21": {
+      "name": "Chi-Chi",
+      "before": "Kagome and I agree that visitors deserve food. We disagree about letting them repair the roof without supervision.",
+      "won": "Send Kagome my tally of the missing roof tiles. They match the changes to the list of who gets shelter."
+    },
+    "02-c22": {
+      "name": "Bardock",
+      "before": "Shanks keeps his hand on the rail when he talks about what comes after a bad decision. RVS never had to look down.",
+      "won": "Tell Shanks the next wave is already moving. I'll stay at the rail until the last person is aboard."
+    },
+    "02-c23": {
+      "name": "Dende",
+      "before": "Orihime said she could put a wound back the way it was. I wondered if anybody had thought to ask the wound what it wanted.",
+      "won": "Tell her the relay is hurting a whole town. Even if we mend it, we have to tell them why it broke."
+    },
+    "02-c24": {
+      "name": "Jaco",
+      "before": "I am here to investigate a highly suspicious ship. Jaden was aboard, which increases suspicion by a great deal.",
+      "won": "You can tell Jaden I'm downgrading him to merely a person of interest. I found the actual suspect at the other end of the flight plan."
+    },
+    "03-c00": {
+      "name": "Kaguya",
+      "before": "RVS speaks of order the way Yhwach speaks of tomorrow. Both are surprisingly quiet about the people outside their sight.",
+      "won": "Tell Yhwach I will see the names he has erased from the edges of his future. I refuse to let RVS inherit them."
+    },
+    "03-c01": {
+      "name": "Ten Tails Madara",
+      "before": "Aizen thinks deception only ends when the victim wakes. I think some victims would rather stay asleep.",
+      "won": "Tell Aizen I found a vision his rival doesn't control. In it, even the victor loses his audience."
+    },
+    "03-c02": {
+      "name": "Naruto",
+      "before": "Vash doesn't seem to know when to give up on somebody. I like that about him. But RVS keeps telling me he's dangerous.",
+      "won": "If Vash still has his list, tell him to add our village. And tell him I'll say that in front of everybody."
+    },
+    "03-c03": {
+      "name": "Sasuke",
+      "before": "Hiei said he could spot a second blade hidden behind the first. I asked him whether he could spot a second promise.",
+      "won": "Show Hiei the seal behind the seal. A man who only means one promise doesn't need both."
+    },
+    "03-c04": {
+      "name": "Ten Tails Obito",
+      "before": "Banagher says the machine remembers its pilot. Mine remembers what I wanted to forget.",
+      "won": "Tell Banagher the memories RVS offered to remove are the ones I need to hear now."
+    },
+    "03-c05": {
+      "name": "DMS Kakashi",
+      "before": "Shunsui asked why I keep an eye on the exit in a room full of friends. I showed him the village gate plan.",
+      "won": "Have Shunsui keep the paper. If the southern exit disappears, he can tell them exactly what used to stand there."
+    },
+    "03-c06": {
+      "name": "8 Gates Guy",
+      "before": "Goku says the hardest part of a contest is getting everybody to stop afterwards. I say the best part is everybody still being there.",
+      "won": "Tell him there is a second opening bell. I intend to stand in the doorway until the crowd gets out."
+    },
+    "03-c07": {
+      "name": "Hashirama",
+      "before": "Inuyasha asked if the roots could feel the relay growing between them. The leaves have been turning at the wrong time.",
+      "won": "Bring Inuyasha a leaf. Tell him we don't have to dig the whole forest up to find the poison."
+    },
+    "03-c08": {
+      "name": "KCM Edo Minato",
+      "before": "Yusei measured a jump that was shorter than it should have been. I recognized the feeling from my own marks.",
+      "won": "Tell Yusei the jump still reaches both places. I think somebody wants us to stop using the longer route."
+    },
+    "03-c09": {
+      "name": "Edo Nagato",
+      "before": "Koenma thinks this place is already counting deaths that haven't happened. I have enough trouble with ones that have.",
+      "won": "Take the counter to Koenma. I want the tally stopped while it is still capable of being wrong."
+    },
+    "03-c10": {
+      "name": "Edo Tobirama",
+      "before": "Bulma called my sealed conduit crude. I called hers needlessly flashy. Then we noticed the same fault.",
+      "won": "The fault is deliberate. Ask Bulma how many people RVS told to leave their conduits on."
+    },
+    "03-c11": {
+      "name": "Edo Itachi",
+      "before": "Sesshomaru understands the usefulness of being misunderstood. I'm more interested in who benefits from this particular misunderstanding.",
+      "won": "Show Sesshomaru the list of intended witnesses. Every person on it was told a different thing to be afraid of."
+    },
+    "03-c12": {
+      "name": "Sage Kabuto",
+      "before": "Mayuri calls what I do vulgar. I call his handling of a contaminated sample an open invitation.",
+      "won": "Give him the sample before the lid cools. RVS set it up to replicate where the casualty count was high enough."
+    },
+    "03-c13": {
+      "name": "Third Raikage",
+      "before": "Vegeta is built like a man who would knock down a bridge to prove he could stand on its far side. What does RVS stand on?",
+      "won": "Tell Vegeta there's a backup bridge RVS kept for himself. Ask him whether he wants to test it."
+    },
+    "03-c14": {
+      "name": "Second Tsuchikage",
+      "before": "Mihawk asked what a man needs to hide his position from a swordsman. I said he needed the ground to lie.",
+      "won": "Tell him the ground will stop lying at dusk. That's when the overhead gate shows its real shadow."
+    },
+    "03-c15": {
+      "name": "Second Mizukage",
+      "before": "Yusuke was not impressed by my mirage. In fairness, RVS left a much more offensive one in the harbor.",
+      "won": "Send him a picture of both harbors. The empty one is supposed to convince us the real one has already sunk."
+    },
+    "03-c16": {
+      "name": "Ohnoki",
+      "before": "That old man Ramba Ral warned me about orders that only make sense from the ground. I can confirm his warning goes both ways.",
+      "won": "Take his crew the aerial view. The people marked safe are directly under the relay."
+    },
+    "03-c17": {
+      "name": "Kisame with Samehada",
+      "before": "Jin asked how my sword could enjoy a fight more than I do. He ought to hear it when a gate smells like prey.",
+      "won": "Tell Jin to feel the current before he steps in. The thing chasing it isn't part of the river."
+    },
+    "03-c18": {
+      "name": "Killer Bee",
+      "before": "Luffy said he'd rather hear me talk than see my list. Good. Lists don't tell you how the people on them sound.",
+      "won": "Send Luffy the recording. I want the next room full of people saying their names over the machine."
+    },
+    "03-c19": {
+      "name": "Fourth Raikage",
+      "before": "Kuwabara asked why I hit the wall when the relay stopped. I wanted to see if the prisoners could hear me.",
+      "won": "Tell him there's a hollow under the wall. I think his blade can get through without bringing the roof down."
+    },
+    "03-c20": {
+      "name": "Sage Mode Jiraiya",
+      "before": "A journalist from July City asked for my side of the story. Tell Meryl I charge extra if she cuts the funny parts.",
+      "won": "Tell her the last page is free. It's a list of people who thought the rescue came with no strings."
+    },
+    "03-c21": {
+      "name": "Orochimaru",
+      "before": "Frieza would recognize the look in RVS's eyes when he calls a new weapon a medical device.",
+      "won": "I won't leave my name on his permission slip. Show Frieza the signed original if he claims he never saw it."
+    },
+    "03-c22": {
+      "name": "Sasori",
+      "before": "Leonof thinks his strings end at his hands. I once thought the same thing about the materials I worked with.",
+      "won": "Tell Leonof there is a second set of fingers over his shoulder. The knot leaves a signature."
+    },
+    "03-c23": {
+      "name": "Deidara",
+      "before": "Deidara says the light from the relay would make a fine finale. Shanks asks whether he checked who was below it.",
+      "won": "Tell Shanks I checked. He can launch the boats while I go tell the tower how loud a warning can be."
+    },
+    "03-c24": {
+      "name": "Gaara",
+      "before": "Vash walked into the wind to ask whether sand could hold a footprint from a different world. I showed him.",
+      "won": "Tell him I watched the print until morning. Somebody else is coming, and their feet drag like they've been hurt."
+    },
+    "04-c00": {
+      "name": "Ichigo Kurosaki",
+      "before": "Vash wanted to know if I could feel every soul in a house from outside. I could. Until the relay came on.",
+      "won": "Tell Vash the quiet isn't peace. I can still hear one of them knocking."
+    },
+    "04-c01": {
+      "name": "Rukia Kuchiki",
+      "before": "Lalah heard me when she was alone in her cockpit. I was standing beside an empty coat in a room full of people.",
+      "won": "Tell Lalah the coat's owner answered back when I called her by name. We'll have to do a lot more calling."
+    },
+    "04-c02": {
+      "name": "Orihime Inoue",
+      "before": "Dende is good at making people feel that it is all right to need help. This machine makes them feel lucky to be picked.",
+      "won": "Tell him there's room for everybody in my shield. We can stop asking the machine which ones deserve it."
+    },
+    "04-c03": {
+      "name": "Uryū Ishida",
+      "before": "Ami found two pulses where I expected one. I started measuring in a unit that nobody here had used in a century.",
+      "won": "Ask Ami if the pulses are converging on her side too. If she says yes, we move people away from both towers."
+    },
+    "04-c04": {
+      "name": "Renji Abarai",
+      "before": "Wolfwood thinks carrying a big weapon makes it easier to hide what you're carrying inside. I understood him immediately.",
+      "won": "Tell him I found the names written inside the shield. We'll have to carry those people farther than we planned."
+    },
+    "04-c05": {
+      "name": "Yasutora Chad Sado",
+      "before": "Chad listened when Gaara said the sand looked empty. It sounded empty too. RVS told me that was an improvement.",
+      "won": "Tell Gaara he was right to leave a mark. Anyone who comes back ought to know their old path is still here."
+    },
+    "04-c06": {
+      "name": "Kisuke Urahara",
+      "before": "Conrad is a clever man. He installed a second alarm in a device that was never supposed to ring twice.",
+      "won": "Tell Conrad the second alarm rang before the first. Ask him whether the person who paid for it can hear us right now."
+    },
+    "04-c07": {
+      "name": "Yoruichi Shihōin",
+      "before": "Yoruichi doesn't usually take an exercise tip from a Saiyan. Vegeta told her to check the other end of the track.",
+      "won": "Tell Vegeta that every practice gate has a blind corner. This one has somebody standing behind it."
+    },
+    "04-c08": {
+      "name": "Sōsuke Aizen",
+      "before": "Char is very interested in what a mask allows a man to say. I prefer to watch what people do while the mask is on.",
+      "won": "Show Char the transmission without the public introduction. I wonder how long he will keep listening."
+    },
+    "04-c09": {
+      "name": "Byakuya Kuchiki",
+      "before": "Sesshomaru and I understand the cost of owing an explanation to one's household. He has paid it more often than he admits.",
+      "won": "Tell him I gave the household his warning. In return, I expect him to make sure everybody there hears it."
+    },
+    "04-c10": {
+      "name": "Tōshirō Hitsugaya",
+      "before": "Sailor Mercury's freezing point has shifted by two degrees. Somebody is warming the air behind the water.",
+      "won": "Tell her to keep a layer of ice between the relay and the waterline. I'll take responsibility if the fishermen complain."
+    },
+    "04-c11": {
+      "name": "Kenpachi Zaraki",
+      "before": "Broly fights like he wants to get out of a room. I know the feeling. I want to see who thinks he's entitled to lock the door.",
+      "won": "Point Broly toward the lock. I'm done wasting time on the people on this side of it."
+    },
+    "04-c12": {
+      "name": "Mayuri Kurotsuchi",
+      "before": "Cell asked whether I kept a control sample. I keep twelve. This organism was particularly rude to the first eleven.",
+      "won": "Tell Cell I need his best sample alive. The man who paid for my time only asked me to count the dead ones."
+    },
+    "04-c13": {
+      "name": "Shunsui Kyōraku",
+      "before": "Shanks says a captain ought to stop smiling before he asks somebody else to take a risk. We both know exceptions.",
+      "won": "Tell Shanks he will know my face when I ask. And tell him the evacuation must start before I do."
+    },
+    "04-c14": {
+      "name": "Genryūsai Shigekuni Yamamoto",
+      "before": "Hashirama planted his gate in living earth. RVS asked me to burn every root that touched it.",
+      "won": "Send Hashirama a seed from the roots we saved. We can put the gate somewhere else."
+    },
+    "04-c15": {
+      "name": "Retsu Unohana",
+      "before": "Kikyo speaks to injured people in the voice she wishes somebody had used on her. The relay speaks in its operator's voice.",
+      "won": "Show her who the operator selected for treatment. Then tell her where I keep the spare beds."
+    },
+    "04-c16": {
+      "name": "Ulquiorra Cifer",
+      "before": "Yomi asked whether the missing heart was a real one. Does a pulse make a person more real to him?",
+      "won": "Tell Yomi I can hear a pulse in the disconnected device. Its owner may have something to say about being a remainder."
+    },
+    "04-c17": {
+      "name": "Grimmjow Jaegerjaquez",
+      "before": "Renji talks like Kuwabara. They're both lucky they don't have to survive every promise they make.",
+      "won": "Tell Kuwabara I met somebody stubborn enough to keep his own promise. I think I'll have to meet his friend too."
+    },
+    "04-c18": {
+      "name": "Nelliel Tu Odelschwanck",
+      "before": "Botan showed me how to cross a river without drowning. She did not say what to do if the river loses its far shore.",
+      "won": "Ask her to light the far shore again. I can get the stragglers to her if they know where to look."
+    },
+    "04-c19": {
+      "name": "Yhwach",
+      "before": "RVS offered me a future with a fixed head count. A future with a fixed number of people is a room with the door shut.",
+      "won": "Give Yami Yugi the record I made. He's more accustomed than I am to waiting for somebody to draw the card that opens it."
+    },
+    "04-c20": {
+      "name": "Isshin Kurosaki",
+      "before": "Amuro asks better questions when he's off duty. He asked whether our emergency room is meant to empty in one direction.",
+      "won": "Tell him there's a second door in the plan. I want it built before they send more people through the first."
+    },
+    "04-c21": {
+      "name": "Rangiku Matsumoto",
+      "before": "Usagi said she could tell who needed company by how they held a glass. Most people put the glass down when the relay hums.",
+      "won": "Tell her I'll make the tea. If she can keep them talking, we may get them to the other side before they put it down."
+    },
+    "04-c22": {
+      "name": "Sajin Komamura",
+      "before": "Tōga is a difficult man to fit through a doorway, but he still waits for everyone else to get out first.",
+      "won": "Ask Tōga to stand beside me at the crossing. When the floor starts moving, people will want somebody to follow."
+    },
+    "04-c23": {
+      "name": "Jūshirō Ukitake",
+      "before": "Kagome says a message can go through the well and come back years earlier. I asked whether there was a way to send an apology first.",
+      "won": "Tell her a warning will do. We have the right to change our minds when we know what is at the bottom."
+    },
+    "04-c24": {
+      "name": "Shinji Hirako",
+      "before": "Yusei would probably call a square light flashing green a diagnostic. I call it a face trying too hard to smile.",
+      "won": "Tell Yusei to pull the board out and see which of its teeth are real."
+    },
+    "05-c00": {
+      "name": "Rocks D. Xebec",
+      "before": "I asked Madara what he wants after he has the world. RVS might do well to answer that question himself.",
+      "won": "Tell Madara the core has room for one chair. I'm taking it out before either of them gets comfortable."
+    },
+    "05-c01": {
+      "name": "Gol D. Roger",
+      "before": "Vash doesn't like to make promises he can't keep. I invited him aboard anyway.",
+      "won": "Send him my spare compass. Its needle points to a safe crossing because the passengers all chose it."
+    },
+    "05-c02": {
+      "name": "Edward Newgate (Whitebeard)",
+      "before": "Ramba Ral asked what I called a crew that wouldn't take an order. I told him I called it family.",
+      "won": "Give Ral our launch time. If RVS calls his crew expendable, we'll make room for them on mine."
+    },
+    "05-c03": {
+      "name": "Imu",
+      "before": "Yhwach looks ahead and sees a throne. He seems to have forgotten a throne needs witnesses.",
+      "won": "Let Yhwach see a world without witnesses. If the picture alarms him, he knows where the core is."
+    },
+    "05-c04": {
+      "name": "Monkey D. Garp",
+      "before": "Mr. Satan challenged me to arm wrestling. I accepted before he explained what kind of man made a tournament attendance list secret.",
+      "won": "Tell him next time I'll let him explain first. We're both going to need the loudest voice we have."
+    },
+    "05-c05": {
+      "name": "Kaido",
+      "before": "Frieza thinks there's honor in winning a rigged game. He won't find it on this island.",
+      "won": "Show him the rigging. The one who tied these knots didn't mean to stay on the ship."
+    },
+    "05-c06": {
+      "name": "Shanks",
+      "before": "Bright keeps asking if every boat has a radio. I'm asking why we all hear the same shipwreck in advance.",
+      "won": "Tell Bright I haven't put anyone aboard that ship. We can change its name on the dispatch and see who objects."
+    },
+    "05-c07": {
+      "name": "Marshall D. Teach (Blackbeard)",
+      "before": "Pegasus says a game is only good if the losing player comes back. RVS ought to hear his professional opinion.",
+      "won": "Send Pegasus the game manual RVS dropped. It only has rules for the winner."
+    },
+    "05-c08": {
+      "name": "Monkey D. Luffy",
+      "before": "Goku wanted to know who'd be the last one off my ship. Me, obviously. What kind of question is that?",
+      "won": "Tell Goku we're going to need more boats, not a smaller crew. He can lift one if he wants."
+    },
+    "05-c09": {
+      "name": "Charlotte Linlin (Big Mom)",
+      "before": "Queen Beryl promised me a table in her palace. I told her to invite everybody or stop showing me the menu.",
+      "won": "Tell her the boats are leaving. If she wants to keep a kingdom, she can start by getting its cooks aboard."
+    },
+    "05-c10": {
+      "name": "Sengoku the Buddha",
+      "before": "Captain Bright checks the passenger count by hand. That is why I agreed to give him our signal flags.",
+      "won": "Give Bright the flag that means turn back. Someone on the other side has been pretending it means all clear."
+    },
+    "05-c11": {
+      "name": "Dracule Mihawk",
+      "before": "Rai-Dei called a line on the map a duel. We stood on it until the man who drew it lost his nerve.",
+      "won": "Tell Rai-Dei to leave the line open. The blade I want to test isn't his."
+    },
+    "05-c12": {
+      "name": "Silvers Rayleigh",
+      "before": "I told Yami Yugi that someone who changes the rules at the end should lose his seat.",
+      "won": "Tell him we found two scores for every match. One is for the crowd. The other counts who vanishes."
+    },
+    "05-c13": {
+      "name": "Sakazuki (Akainu)",
+      "before": "Yamamoto speaks of duty. I want to know whether he can keep his oath while the man who wrote it watches.",
+      "won": "Show him my commission. I burned the page that said I could obey anything."
+    },
+    "05-c14": {
+      "name": "Kuzan (Aokiji)",
+      "before": "Ami says a frozen harbor still moves under the ice. I wonder who told RVS it was safe to walk across.",
+      "won": "Tell her the boats are back under sail. I'll break a lane if she tells me where they're waiting."
+    },
+    "05-c15": {
+      "name": "Borsalino (Kizaru)",
+      "before": "Minato travels very quickly for someone who asks this many questions. I like the question about whose clock we're using.",
+      "won": "Tell him the harbor bells keep different time on the far shore. He can get there before the last one rings."
+    },
+    "05-c16": {
+      "name": "Kozuki Oden",
+      "before": "Tōga asked what I would keep if someone offered me half my country's people. I said I'd keep my sword and fight the offer.",
+      "won": "Tell him I'm keeping the sword. He can keep the bridge if he'll make sure it stays standing."
+    },
+    "05-c17": {
+      "name": "Shiki the Golden Lion",
+      "before": "Zechs was kind enough to show me the flight path over the harbor. I wondered why it passed through no airports.",
+      "won": "Give him the coordinates from the ship's copy. A return trip should end where somebody is waiting."
+    },
+    "05-c18": {
+      "name": "Monkey D. Dragon",
+      "before": "Naruto is right that every village should have a voice. I want to know why that voice has to pass through a switch RVS owns.",
+      "won": "Tell him I installed a second switch. He can find people who will use it even if they disagree with me."
+    },
+    "05-c19": {
+      "name": "Fujitora (Issho)",
+      "before": "Genkai can see a great deal without looking at the map. We both counted the footsteps that stopped at the edge.",
+      "won": "Tell her I put my staff across the edge. Anybody who comes back will feel where the path begins."
+    },
+    "05-c20": {
+      "name": "Aramaki (Ryokugyu)",
+      "before": "Hashirama says he doesn't mind a few weeds. I offered to show him what the relay has been feeding underground.",
+      "won": "Send him a cutting. It grows toward sound, and it's been leaning toward the room that RVS keeps closed."
+    },
+    "05-c21": {
+      "name": "Benn Beckman",
+      "before": "Char called the view from the crow's nest an expensive luxury. I told him the view from the dock is more expensive.",
+      "won": "Send Char up the mast at low tide. Somebody left us a second harbor under the first."
+    },
+    "05-c22": {
+      "name": "Sabo",
+      "before": "Gohan told me about a brother who might disappear from a picture. I don't intend to wait until I see it happen.",
+      "won": "Tell Gohan I'll hold the ship at the dock. He has time to go find his brother."
+    },
+    "05-c23": {
+      "name": "Roronoa Zoro",
+      "before": "Hiei told me to take the shortest route. I followed it and somehow ended up at the same locked door.",
+      "won": "Tell him the door is the short route. Now I need someone with less patience than me to open it."
+    },
+    "05-c24": {
+      "name": "Trafalgar D. Water Law",
+      "before": "Urahara drew me a diagram with two chambers and one valve. I asked which chamber he expects to fill first.",
+      "won": "Tell Urahara the valve can be closed from inside either chamber. We'll need two people willing to trust the other."
+    },
+    "06-c00": {
+      "name": "Inuyasha",
+      "before": "Ichigo says he hears someone knocking on the other side of his gate. I can smell them from here.",
+      "won": "Tell Ichigo I found a way to the other side of the well. If he comes with me, he can ask the people there himself."
+    },
+    "06-c01": {
+      "name": "Kagome Higurashi",
+      "before": "Milly's bottle made it through the well. There are notes from two other worlds in it now, and one of them is dated tomorrow.",
+      "won": "Tell Milly I read the note. I'm leaving tomorrow's page blank so the next person has a choice."
+    },
+    "06-c02": {
+      "name": "Miroku",
+      "before": "Wolfwood offered to pray for the people on the manifest. I asked whether he'd mind accompanying me to fetch them.",
+      "won": "Tell Wolfwood I found a second door. He can bring his prayer along if he has a free hand to open it."
+    },
+    "06-c03": {
+      "name": "Sango",
+      "before": "Kuwabara thinks a strong blade is the best way to get his friends out. I asked him what he'd do if they were behind him.",
+      "won": "Tell him I'll guard his back. He should keep an eye on what happens to the people in front of him."
+    },
+    "06-c04": {
+      "name": "Shippo",
+      "before": "Chiaotzu says everybody has a shadow, even if they don't look like much. I made a second one to keep his company.",
+      "won": "Show him how the machine counts both. It doesn't get to decide which one he is."
+    },
+    "06-c05": {
+      "name": "Kirara",
+      "before": "Kirara paws at a scorched strip from Rukia's sleeve and growls at the well.",
+      "won": "Kirara carries the strip across the creek and waits on the far bank, where it begins to glow."
+    },
+    "06-c06": {
+      "name": "Sesshomaru",
+      "before": "Char understands why I dislike being told where I may travel. He has never met the person who designed this gate.",
+      "won": "Give him the builder's mark. In my father's time it would have meant the door was meant to stay closed."
+    },
+    "06-c07": {
+      "name": "Jaken",
+      "before": "Koenma says I need authorization to file a complaint. I have the authorization of Lord Sesshomaru, which is plainly better.",
+      "won": "Give Koenma my complaint. A person of rank has been turned away. For the first time, I think it matters who was behind me."
+    },
+    "06-c08": {
+      "name": "Rin",
+      "before": "Usagi asked if I was lost. I wasn't, but I walked with her in case she was.",
+      "won": "Tell Usagi I heard the people calling from the cave. I can show her where their voices get loudest."
+    },
+    "06-c09": {
+      "name": "Kikyo",
+      "before": "Piccolo offered a shield over the shrine. I wondered how he knew it needed one, until I felt its missing breath.",
+      "won": "Tell him I can hold the shield from inside. He should spend his strength on the ones coming home."
+    },
+    "06-c10": {
+      "name": "Naraku",
+      "before": "Aizen and I have a shared interest in how quickly a rescuer can become a thing people fear.",
+      "won": "Tell Aizen this is the point where they usually stop asking questions. I expect him to keep asking."
+    },
+    "06-c11": {
+      "name": "Kagura",
+      "before": "Jin flies like the wind belongs to him. He'd understand why I object to a man drawing a line across it.",
+      "won": "Tell him the wind goes underneath the gate. I haven't decided whether to meet him there or send the gate after him."
+    },
+    "06-c12": {
+      "name": "Kanna",
+      "before": "Lalah heard two voices in my mirror. I only let her see one. I think the other one knew.",
+      "won": "Tell Lalah I turned the mirror round. The people behind it are still making faces."
+    },
+    "06-c13": {
+      "name": "Kohaku",
+      "before": "Banagher told me a machine could remember a person. I keep wondering whether the same is true of a person who was used as one.",
+      "won": "Tell Banagher I kept the names. Mine is the last one on the paper because I wrote it there."
+    },
+    "06-c14": {
+      "name": "Koga",
+      "before": "Luffy says a crew stays together because everybody wants it. That's a better answer than any rule RVS gave me.",
+      "won": "Tell Luffy the trail to the boats is clear. If he leaves without my pack, I plan to complain loudly."
+    },
+    "06-c15": {
+      "name": "Kaede",
+      "before": "Rem knows the difference between a sick child and a number on an assessment. I wish the people who sent the relay knew it too.",
+      "won": "Give Rem my medicine pouch. Tell her I'll make enough for every child she sends back."
+    },
+    "06-c16": {
+      "name": "Myoga",
+      "before": "Yugi asked whether fleas counted as living souls. I certainly hope so. It would be a serious oversight otherwise.",
+      "won": "Tell Yugi a gap I can fit through is a gap the machine can miss. I found someone hiding in it."
+    },
+    "06-c17": {
+      "name": "Totosai",
+      "before": "Bulma sent me a wrench and a note asking me to be careful. I have agreed to one of those requests.",
+      "won": "Tell Bulma I took the power feed apart. I see how it can come apart again if she sends me a bigger wrench."
+    },
+    "06-c18": {
+      "name": "Bankotsu",
+      "before": "Broly isn't the only one here who knows how it feels to be valuable because somebody can use you.",
+      "won": "Tell him the chain at the mouth of the cave has the same maker's mark. If he leaves half of it standing, I'll take the rest."
+    },
+    "06-c19": {
+      "name": "Jakotsu",
+      "before": "Byakuya is an elegant man, I suppose. I wonder if he ever had to decide who could sit beside him.",
+      "won": "Tell him the place beside me is free. He should see who RVS has written out of the seating plan."
+    },
+    "06-c20": {
+      "name": "Ayame",
+      "before": "Makoto asked me how far someone should run for a friend. I told her I'd never counted.",
+      "won": "Tell Makoto I'll lead the runners to the far bank. They can stop when they see the lights she promised."
+    },
+    "06-c21": {
+      "name": "Hachiemon",
+      "before": "A pirate called Zoro paid me to take a shortcut. In my defense, he was already lost when I picked him up.",
+      "won": "Tell Zoro the lake has two shores even if he only sees one. I'll fly high enough for him to see the other."
+    },
+    "06-c22": {
+      "name": "Jinenji",
+      "before": "Chad speaks gently for someone so large. I asked him to stay while I tended the people frightened of the well.",
+      "won": "Tell him we found the missing ones. They don't seem frightened of the size of our hands anymore."
+    },
+    "06-c23": {
+      "name": "Souta Higurashi",
+      "before": "Goten showed me a trick with the wind. I showed him how our stairs sound when someone starts to climb them.",
+      "won": "Tell him I listened to the stairs last night. There are more steps than there are people in the house."
+    },
+    "06-c24": {
+      "name": "Tōga the Great Dog-Demon",
+      "before": "Yamamoto asked which of my sons I'd order to the far side. I asked which of his students he'd choose to forget.",
+      "won": "Tell him both my sons are on the bridge. The only order I gave was to keep it open."
+    },
+    "07-c00": {
+      "name": "Yusuke Urameshi",
+      "before": "Ichigo says people are disappearing from his side of the river too. RVS keeps calling that a jurisdiction issue.",
+      "won": "Tell Ichigo I'm going across. If anyone asks, the river can file the complaint with both of us."
+    },
+    "07-c01": {
+      "name": "Kazuma Kuwabara",
+      "before": "Sango figured out where I'd stand before she drew her weapon. I like people who check the whole room.",
+      "won": "Tell Sango there's a door behind the door. If it takes two people to cut it, I'm ready."
+    },
+    "07-c02": {
+      "name": "Kurama",
+      "before": "Zazie asked what a garden should look like once the pests are gone. I asked which of us was supposed to be a pest.",
+      "won": "Tell Zazie I found seeds where the relay took the soil. A good garden never has a final head count."
+    },
+    "07-c03": {
+      "name": "Hiei",
+      "before": "Sasuke knows how to find the hand behind a trick. I think he ought to consider what happens when it offers to shake his.",
+      "won": "Show him the buried seal. His question about the second promise was the right one."
+    },
+    "07-c04": {
+      "name": "Genkai",
+      "before": "Roshi said his students still surprise him. I suppose that's because he keeps giving them a chance to.",
+      "won": "Tell him I found the test result before the test. He's welcome to help me make it wrong."
+    },
+    "07-c05": {
+      "name": "Koenma",
+      "before": "The list Dende gave me contains people who haven't died. I'd like to keep it that way. Can you see who opened the file?",
+      "won": "Tell Dende I froze the account. RVS is going to have to appear in person if he wants his paperwork back."
+    },
+    "07-c06": {
+      "name": "Botan",
+      "before": "Nelliel asked whether the boats make a second trip. I always hope they won't need to. This time I've got an extra lantern.",
+      "won": "Tell her to watch for the lantern I put on the far bank. If it moves, ask me where the river went."
+    },
+    "07-c07": {
+      "name": "Keiko Yukimura",
+      "before": "Yamcha brought flowers to someone he'd never met. I think that's a better way of finding out who needs us than this ledger.",
+      "won": "Tell him the flowers got there. Next time he can bring something for the people waiting at the other door."
+    },
+    "07-c08": {
+      "name": "Yukina",
+      "before": "Orihime says a wound remembers how to close. I wonder if the world remembers who should be standing beside us.",
+      "won": "Tell Orihime the far bank is lit. The ones who remember the way can take somebody else's hand."
+    },
+    "07-c09": {
+      "name": "Shizuru Kuwabara",
+      "before": "Jaden asked what my brother was like as a kid. He's about to find out what my brother is like when somebody gives him a reason.",
+      "won": "Tell Jaden to bring a folding chair. The argument we need to have with RVS is likely to take a while."
+    },
+    "07-c10": {
+      "name": "Younger Toguro",
+      "before": "Vegeta said a strong man has to be allowed to make a bad decision. I told him I already knew.",
+      "won": "Tell Vegeta I'd like the chance to make a different one. I'll take the bridge when the relay comes on."
+    },
+    "07-c11": {
+      "name": "Elder Toguro",
+      "before": "Mayuri warned me that a specimen is at its most dangerous when you have to ask whether it's still alive.",
+      "won": "Tell Mayuri the thing I found is still alive. It's having a very bad time inside the thing that calls itself a rescue."
+    },
+    "07-c12": {
+      "name": "Sakyo",
+      "before": "Pegasus understood what the crowd had paid for. I'm starting to think nobody knows what RVS bought with their applause.",
+      "won": "Tell Pegasus I kept a copy of the balance sheet. The line with the smallest number of people on it costs the most."
+    },
+    "07-c13": {
+      "name": "Shinobu Sensui",
+      "before": "Kikyo and I once agreed that separating the good from the bad was easy. We both know what happened afterwards.",
+      "won": "Tell Kikyo the plan puts everybody into one of two columns. The only thing it forgets to ask is how anybody wants to live."
+    },
+    "07-c14": {
+      "name": "Karasu",
+      "before": "Yoruichi moved before my eyes caught up. RVS made an entire street disappear and gave the people time to blink.",
+      "won": "Tell Yoruichi what you see from the roof. It's better than what the people on the ground were told to see."
+    },
+    "07-c15": {
+      "name": "Bui",
+      "before": "Garp told me a good fight is the kind you can tell someone about later. I don't know if he knows how rare that is.",
+      "won": "Tell Garp to keep the lights on after the fight. I want to be able to tell him what happened."
+    },
+    "07-c16": {
+      "name": "Jin",
+      "before": "Kisame said the river chased him. I thought he was bragging until the wind tried to pull me through a hole.",
+      "won": "Tell him I can ride the current as far as the opening. He can cut it from the other side."
+    },
+    "07-c17": {
+      "name": "Chu",
+      "before": "Krillin says that whenever things look hopeless somebody ought to offer a drink. He didn't specify how large a drink.",
+      "won": "Tell Krillin I'll pay for the next one. First we've got to make sure they leave enough people to sit at the bar."
+    },
+    "07-c18": {
+      "name": "Rinku",
+      "before": "Goten beat me in a race to the ferry and waited while I caught up. RVS says waiting wastes time.",
+      "won": "Tell Goten to race again. This time we're going to see how many people we can bring with us."
+    },
+    "07-c19": {
+      "name": "Shishiwakamaru",
+      "before": "Elendira and I agree that an audience ought to be allowed to applaud with both hands.",
+      "won": "Tell Elendira the seats are numbered in pairs. I want to find out which one RVS thinks he paid for."
+    },
+    "07-c20": {
+      "name": "Toya",
+      "before": "Tōshirō can stop a river without deciding what gets to live in it. The distinction seems lost on RVS.",
+      "won": "Tell him the ice below the bridge is thin. He can help keep the people above it standing."
+    },
+    "07-c21": {
+      "name": "Suzaku",
+      "before": "Kira Yamato asked me to turn the relay off before I called it a weapon. I asked him why he still expected courtesy.",
+      "won": "Tell Kira I tried turning it off. There is a second switch, and somebody is holding it down."
+    },
+    "07-c22": {
+      "name": "Raizen",
+      "before": "Beerus asked why a hungry person should trust anybody who starts with a fraction. For once I thought a god asked a useful question.",
+      "won": "Tell Beerus the machine has never missed a meal. Let him think about whether that makes it wise."
+    },
+    "07-c23": {
+      "name": "Yomi",
+      "before": "Ulquiorra sent me a pulse in a disconnected line. I wondered whether one heartbeat was enough to stop a machine.",
+      "won": "Tell him I can hear thousands now. I don't want to know how RVS learned to ignore them."
+    },
+    "07-c24": {
+      "name": "Mukuro",
+      "before": "Kaido thinks a prison only has to last as long as the prisoner. I think it depends how long they remember the lock.",
+      "won": "Tell Kaido the relay still has a lock. Somebody used it in the last world and had the nerve to bring it here."
+    },
+    "08-c00": {
+      "name": "Usagi Tsukino (Sailor Moon)",
+      "before": "Vash wrote every name down. I still wish he'd put his own name in the middle of the list, where I'd see it.",
+      "won": "Tell Vash I'm reading his list aloud. If I lose my place, somebody who knows the next name can keep going."
+    },
+    "08-c01": {
+      "name": "Ami Mizuno (Sailor Mercury)",
+      "before": "Bulma sent me measurements from two different clocks. I found a third reading that only appears when someone opens the door.",
+      "won": "Tell Bulma to keep that door open. We're going to need a clock that can still see both sides."
+    },
+    "08-c02": {
+      "name": "Rei Hino (Sailor Mars)",
+      "before": "Kikyo warned me that the fire might give me the answer I wanted to hear. It showed me a staircase that went nowhere.",
+      "won": "Tell her the stairs didn't end. The part of the staircase I couldn't see was behind me."
+    },
+    "08-c03": {
+      "name": "Makoto Kino (Sailor Jupiter)",
+      "before": "Ayame ran farther than the relay expected. I asked what kept her going. It was what keeps me going too.",
+      "won": "Tell Ayame I'm bringing lights for the runners. Everyone they bring back gets dinner."
+    },
+    "08-c04": {
+      "name": "Minako Aino (Sailor Venus)",
+      "before": "Yoruichi said a bright entrance helps only if somebody gets out while everyone looks at you.",
+      "won": "Tell her the next entrance is mine. I'll let her choose how many people leave through the quiet door."
+    },
+    "08-c05": {
+      "name": "Mamoru Chiba (Tuxedo Mask)",
+      "before": "Shanks said he could hear a ship go quiet from across the harbor. I can hear this palace do the same thing.",
+      "won": "Tell Shanks we'll keep the harbor lit. Someone on the ship ought to know we're expecting them back."
+    },
+    "08-c06": {
+      "name": "Chibiusa (Sailor Chibi Moon)",
+      "before": "Goten promised he'd be waiting when I came home. RVS asked which version of home I planned to go to.",
+      "won": "Tell Goten to stay right where he is. I'm coming to the place where he made the promise."
+    },
+    "08-c07": {
+      "name": "Haruka Tenoh (Sailor Uranus)",
+      "before": "Zoro says a clean cut gets you to the other side. I asked if he thought it mattered who got to go with you.",
+      "won": "Tell him the shore is crowded. I brought an extra boat, and I'd like him to try staying pointed toward it."
+    },
+    "08-c08": {
+      "name": "Michiru Kaioh (Sailor Neptune)",
+      "before": "Lalah hears an absence in the music. I hear it before the music stops. The score didn't used to say to stop playing.",
+      "won": "Tell her to hold the last note. If anyone else can hear it, we'll know where the count began."
+    },
+    "08-c09": {
+      "name": "Setsuna Meioh (Sailor Pluto)",
+      "before": "Minato asked what I had to give up to keep the door to time. I asked who told him I had to give up anybody.",
+      "won": "Tell him a moment is still ours until we live it. There's a spare one inside the relay, if he knows how to look."
+    },
+    "08-c10": {
+      "name": "Hotaru Tomoe (Sailor Saturn)",
+      "before": "Dende says things come back to life even if nobody can see the first breath. RVS keeps asking whether that breath counts.",
+      "won": "Tell Dende I'm leaving the lamp on. I think somebody is still learning where to find it."
+    },
+    "08-c11": {
+      "name": "Luna",
+      "before": "Kuroneko left a charm on my terminal. Cats are often more precise than people give us credit for.",
+      "won": "Send Kuroneko a message. The wire was part of a second count, and both our people need to hear that."
+    },
+    "08-c12": {
+      "name": "Artemis",
+      "before": "Haro beeped three times when I showed it a moon chart. Ask Amuro which one means to leave the room quickly.",
+      "won": "Tell Amuro I left the room. Now ask him why the beeping followed me down the hall."
+    },
+    "08-c13": {
+      "name": "Diana",
+      "before": "Shippo thinks the other side of a window is a perfectly reasonable place to be scared. I agree.",
+      "won": "Tell him I'm bringing a light. He should leave his own light on so I know I've found the right window."
+    },
+    "08-c14": {
+      "name": "Seiya Kou (Sailor Star Fighter)",
+      "before": "Jin thinks singing into the wind is useless unless somebody can answer. I thought I'd try it anyway.",
+      "won": "Tell him I heard an answer. It came out of a switch RVS told us could only transmit."
+    },
+    "08-c15": {
+      "name": "Taiki Kou (Sailor Star Maker)",
+      "before": "Yusei sent a timing diagram. I appreciate a person who includes the second between the instructions.",
+      "won": "Tell Yusei that second is where the relay fits its first lie. He can make it too small to fit."
+    },
+    "08-c16": {
+      "name": "Yaten Kou (Sailor Star Healer)",
+      "before": "Hiei said he'd rather see a bad show end early. I asked if he'd help get the audience out first.",
+      "won": "Tell him I left the aisle lights on. If he finds the exit before I do, he should hold it."
+    },
+    "08-c17": {
+      "name": "Queen Beryl",
+      "before": "Linlin promised to bring a kingdom to dinner. I offered her half a table to see what she would say.",
+      "won": "Tell her she can have the whole table. I want to hear her tell RVS the same thing she told me."
+    },
+    "08-c18": {
+      "name": "Queen Metalia",
+      "before": "Yhwach sees a world without tomorrow. I can see it with my eyes closed. I suspect he's using the same machine.",
+      "won": "Tell him I opened my eyes. If there are people on the other side of his future, I want to see their faces."
+    },
+    "08-c19": {
+      "name": "Jadeite",
+      "before": "Meryl asked which map had the mark on it first. A good question, if you have a decent reason for burning the earlier map.",
+      "won": "Give her the map I didn't burn. I'd like her to ask the man who drew it why my house is marked empty."
+    },
+    "08-c20": {
+      "name": "Nephrite",
+      "before": "Gaara said the gate remembers an older season. In mine, this courtyard still had trees.",
+      "won": "Tell him I found one of the trees on the other side. It's taller than the relay."
+    },
+    "08-c21": {
+      "name": "Zoisite",
+      "before": "Shinji kept smiling after he realized the mirror showed someone else. I wondered which face he was doing it for.",
+      "won": "Tell him I saw the other face too. If the count skips it, I'm prepared to say who I saw."
+    },
+    "08-c22": {
+      "name": "Kunzite",
+      "before": "Byakuya said to hold the door until everyone was out. RVS told me he only meant everyone of rank.",
+      "won": "Tell Byakuya I heard what he actually said. RVS can try his interpretation in the doorway if he likes."
+    },
+    "08-c23": {
+      "name": "Prince Demande",
+      "before": "Treize thinks the people making a sacrifice should be the first to know what it means. Has he read the gate contract?",
+      "won": "Give him the contract with the blank page removed. I found another sentence under it."
+    },
+    "08-c24": {
+      "name": "Queen Nehellenia",
+      "before": "Dartz claims a new world is possible if somebody clears the old one. I have enough old worlds to know where that leads.",
+      "won": "Tell Dartz every doorway has a lock. If he hands RVS the key, someone else will get to choose when he comes home."
+    },
+    "09-c00": {
+      "name": "Yugi Muto",
+      "before": "Usagi's list has every person who agreed to come here. Our invitation has somebody else's signature at the bottom.",
+      "won": "Tell Usagi I found the name above the signature. The handwriting changes when the sentence turns into a threat."
+    },
+    "09-c01": {
+      "name": "Yami Yugi",
+      "before": "RVS bets that we'll use the board he prepared. He has forgotten a duelist can refuse to deal until both sides see the rules.",
+      "won": "Take the final rule to Vash. It erases half of existence. If we pass the rule around, RVS can't pretend only one of us read it."
+    },
+    "09-c02": {
+      "name": "Jaden Yuki",
+      "before": "Goku wanted to duel without an audience. I thought he was joking until I saw what the audience had been wired into.",
+      "won": "Tell Goku the people are free to leave the stands. He and I can fight after everybody gets a chance to come back."
+    },
+    "09-c03": {
+      "name": "Yusei Fudo",
+      "before": "Minato's timing mark was right. There's a gap between the relay's last check and the moment it starts cutting.",
+      "won": "Tell Minato I can get someone through that gap. Ask him to mark the exit where everybody can see it."
+    },
+    "09-c04": {
+      "name": "Yuma Tsukumo",
+      "before": "Naruto told me what it felt like when everybody finally believed him. I was hoping we'd get to do that part before the roof comes off.",
+      "won": "Tell him I got the next person to listen. I could use a lot more of that feeling before we go downstairs."
+    },
+    "09-c05": {
+      "name": "Yuya Sakaki",
+      "before": "Luffy asks whether the people who came to see the show are having fun. RVS doesn't seem to know their names.",
+      "won": "Tell Luffy I've stopped the show. I'll start it up again if all the people in the audience get to choose their seats."
+    },
+    "09-c06": {
+      "name": "Yusaku Fujiki",
+      "before": "Amuro sent flight data. I sent him network traffic. For once it was obvious that both files described the same crime.",
+      "won": "Tell Amuro I copied the traffic to an offline drive. RVS can delete his log whenever he likes now."
+    },
+    "09-c07": {
+      "name": "Yuga Ohdo",
+      "before": "Bulma called the core overengineered. I asked her which parts would be left if you let the user decide what to keep.",
+      "won": "Tell Bulma the missing part was a choice. I've got enough wire to make a switch everyone can reach."
+    },
+    "09-c08": {
+      "name": "Seto Kaiba",
+      "before": "Vegeta doesn't ask permission to refuse a bad bargain. I admire that, even if his idea of a good bargain is appalling.",
+      "won": "Tell Vegeta I wrote the only terms I intend to honor. Everybody walks out, then we discuss who's stronger."
+    },
+    "09-c09": {
+      "name": "Joey Wheeler",
+      "before": "Gasback says to put my money on the person next to me. Usually that's a sucker's bet, but I checked who was there first.",
+      "won": "Tell Gasback I took the bet. The ledger can't collect if the people it says it owns walk away."
+    },
+    "09-c10": {
+      "name": "Téa Gardner",
+      "before": "Kagome asked whether a promise counted if you made it to somebody who didn't know what they were agreeing to.",
+      "won": "Tell Kagome I'll be at the gate with the original invitation. The people carrying copies can come read it for themselves."
+    },
+    "09-c11": {
+      "name": "Tristan Taylor",
+      "before": "Jaco said he couldn't tell whether the ship was leaving or arriving. I said the passenger seats were empty either way.",
+      "won": "Tell Jaco I checked under the seats. Someone tied the emergency signal to the place a passenger would have put their bag."
+    },
+    "09-c12": {
+      "name": "Mai Valentine",
+      "before": "Android Eighteen told me never to let a card make my mind up. I'd already learned it, but I like the way she said it.",
+      "won": "Tell her I'm giving the card back. I want the man who dealt it to watch me decide."
+    },
+    "09-c13": {
+      "name": "Mokuba Kaiba",
+      "before": "Rin asked whether the island was supposed to be scary. I said it was supposed to be expensive, which is a different thing.",
+      "won": "Tell Rin there's a free boat in the second slip. She can take anybody she finds out of here."
+    },
+    "09-c14": {
+      "name": "Solomon Muto",
+      "before": "Genkai said to teach the student what to do after they win. RVS had a room full of students and one door marked exit.",
+      "won": "Tell her I found a second door under the first. I'll hold it while you go meet my last student."
+    },
+    "09-c15": {
+      "name": "Duke Devlin",
+      "before": "Zoro complains about maps and then refuses to give them back. RVS doesn't even pretend he wants us to see his.",
+      "won": "Tell Zoro I put the unmarked passage on the map. If he takes it with him, ask him to point out the place where we met."
+    },
+    "09-c16": {
+      "name": "Ishizu Ishtar",
+      "before": "Setsuna can see a moment from either side. I can see what it cost somebody to get there.",
+      "won": "Tell her I'm saving that moment for the people who need it. I think I know where RVS plans to spend it."
+    },
+    "09-c17": {
+      "name": "Alexis Rhodes",
+      "before": "Rukia says nobody should have to win a fight to prove they belong in the world. I wasn't sure I believed her at first.",
+      "won": "Tell Rukia I'll help get the rest of them past the gate. We can ask for her help without making her prove anything."
+    },
+    "09-c18": {
+      "name": "Akiza Izinski",
+      "before": "Kagura says freedom is being able to go where the wind goes. I know what it feels like to be the thing that keeps a door shut.",
+      "won": "Tell her I opened the door this time. When she goes through, she can hold it for someone else if she wants."
+    },
+    "09-c19": {
+      "name": "Astral",
+      "before": "Lalah asked whether the lights in a gate looked like stars. I said only if nobody had decided which of them to turn off.",
+      "won": "Tell Lalah the stars I can still see have names. We'll need to keep reading them aloud until the count stops."
+    },
+    "09-c20": {
+      "name": "Maximillion Pegasus",
+      "before": "Sakyo understood the price of making an audience a party to the game. I think he made the wrong decision about how to pay it.",
+      "won": "Show him the rule written under the card. Every person who drew it has been told it only applies to somebody else."
+    },
+    "09-c21": {
+      "name": "Marik Ishtar",
+      "before": "Orochimaru called a man a vessel while he was still looking at him. RVS calls half a world a remainder.",
+      "won": "Tell Orochimaru I have met the people in the remainder. I won't help someone else decide they deserve the word."
+    },
+    "09-c22": {
+      "name": "Yami Bakura",
+      "before": "Aizen offered me an illusion. I offered him a locked room and a choice about who to leave in it.",
+      "won": "Tell Aizen I left the lock on the outside. I can't make him turn the key, but I can make him look through the window."
+    },
+    "09-c23": {
+      "name": "Bandit Keith",
+      "before": "Kuwabara said I'd never make a fair deal in my life. RVS made me wonder whether I had ever seen a fair deal to begin with.",
+      "won": "Tell Kuwabara I'll keep the exit clear. If he puts that on the record, I'll sign it."
+    },
+    "09-c24": {
+      "name": "Dartz",
+      "before": "Nehellenia dreams of the world that was taken from her. I once thought I could build a new one by taking enough of the old.",
+      "won": "Tell her the machine is about to do exactly what I wished for. I find I would prefer it to be stopped."
+    }
+  },
+  "scenes": {
+    "scene_00_intro": {
+      "speaker": "Meryl Stryfe",
+      "text": "RVS brought the pumps back when July City ran dry. Everyone calls him a hero. I found a second tally in the pump house, and the names on it are ours. The duelists each hold a fragment that can open the next gate. Show them what I found, then ask them to put their names on the record."
+    },
+    "scene_00_signal": {
+      "speaker": "RVS Dub Master",
+      "text": "July City, the water is yours. Keep the relay on after the lamps come back. I only need to know that everyone made it home."
+    },
+    "scene_00_clear": {
+      "speaker": "Meryl Stryfe",
+      "text": "Twenty-five witnesses. The last fragment carries a Side Seven departure stamp. Call Amuro before RVS decides what he's supposed to see in the logs."
+    },
+    "scene_01_intro": {
+      "speaker": "Amuro Ray",
+      "text": "Meryl's list matches the voices in my cockpit. Our launch crew thinks RVS is clearing a corridor for refugees. See if they'll check the second manifest. The doors on the far side keep locking after the head count."
+    },
+    "scene_01_clear": {
+      "speaker": "Bright Noa",
+      "text": "We sent the uncensored record to Bulma. Her tournament gates have been counting the same people twice. This is now a civilian evacuation, and RVS has no authority to stop it."
+    },
+    "scene_02_intro": {
+      "speaker": "Bulma Briefs",
+      "text": "Two clocks and one transmitter. When one clock counts a person, the other drops a name. Goku can keep the crowd occupied. Go ask everyone who signed up whether they remember signing anything about being counted."
+    },
+    "scene_02_clear": {
+      "speaker": "Son Goku",
+      "text": "Bulma says the bad clock is somewhere under Naruto's village. Tell him I can hold a gate open if he needs me. Tell him to get the people out first."
+    },
+    "scene_03_intro": {
+      "speaker": "Naruto",
+      "text": "They told us Vash wanted to turn off the only safe way out. Then I saw the seal underneath the one RVS showed us. Every person here has a different story about who put it there. Get them to talk to each other. I'll make sure they hear you out."
+    },
+    "scene_03_clear": {
+      "speaker": "Gaara",
+      "text": "The last seal opens toward the Soul Society. I sent Rukia the list of people who left footprints here after the census said they were gone."
+    },
+    "scene_04_intro": {
+      "speaker": "Rukia Kuchiki",
+      "text": "The gates are counting souls that are still alive. Ichigo heard somebody behind the wall say his name. Most people here trusted the emergency order. Put the seal and the manifest in their hands and see who still trusts it."
+    },
+    "scene_04_clear": {
+      "speaker": "Ichigo Kurosaki",
+      "text": "The relay's drawing power through a harbor. Luffy sent a flag that says it's safe to land. His other flag says to check who's holding the first one."
+    },
+    "scene_05_intro": {
+      "speaker": "Monkey D. Luffy",
+      "text": "RVS says some people have to stay on the dock. Nobody on my crew agreed to that. Take the skiff and find the captains out past the breakwater. I'll keep the harbor open."
+    },
+    "scene_05_signal": {
+      "speaker": "RVS Dub Master",
+      "text": "Captains, the order to stay in port is for your protection. Any ship that leaves now will be responsible for the people it can't bring back."
+    },
+    "scene_05_clear": {
+      "speaker": "Shanks",
+      "text": "Every captain signed the crossing. Under the false harbor chart there's a route to Kagome's shrine. Someone down there has been sending messages to the people RVS said were lost."
+    },
+    "scene_06_intro": {
+      "speaker": "Kagome Higurashi",
+      "text": "I put the manifests down the well. They came back with extra names in a child's handwriting. People on the other side are still alive. Help the people here see that before somebody seals the well for good."
+    },
+    "scene_06_clear": {
+      "speaker": "Inuyasha",
+      "text": "We found the door RVS left out of the map. It opens on Yusuke's tournament island. I'm leaving it wedged open so everybody we find can come back."
+    },
+    "scene_07_intro": {
+      "speaker": "Yusuke Urameshi",
+      "text": "Koenma got a list of deaths that haven't happened. RVS says we're looking at a drill. Funny how the drill uses people's real names. Go make him explain that to everybody who fought on his stage."
+    },
+    "scene_07_clear": {
+      "speaker": "Genkai",
+      "text": "There are two columns. RVS told the people in each column that the other one was practice. Take the list to the Moon Kingdom. Mercury can show you what happens when the columns touch."
+    },
+    "scene_08_intro": {
+      "speaker": "Usagi Tsukino",
+      "text": "I read the names to Ami while she checked the clocks. The lights went out on one side of the palace each time we got to the next name. I want everybody here to see the test together. We have to trust what we saw."
+    },
+    "scene_08_clear": {
+      "speaker": "Ami Mizuno",
+      "text": "The command comes from Duelist Kingdom. We can all receive the final rule at once if Yusei keeps the line open. It's time somebody read it out where RVS can hear us."
+    },
+    "scene_09_intro": {
+      "speaker": "Yugi Muto",
+      "text": "The last rule is hidden under the score. RVS is going to erase half of everything in existence. A coin toss decides which side. He's made the rescues, the votes, and the duels look like permission. Go tell the duelists exactly what they were asked to approve."
+    },
+    "scene_09_clear": {
+      "speaker": "Yami Yugi",
+      "text": "Every duelist has seen the rule and refused it. The Core is open. RVS still has a hand on the switch. If you can keep him at the table, we'll keep every exit open."
+    },
+    "scene_10_intro": {
+      "speaker": "Vash the Stampede",
+      "text": "Amuro has the lights. Kagome has the way home. Yugi has the relay. I'm staying right here with the people who can't cross yet. You go tell RVS what all of us decided."
+    },
+    "scene_10_boss_open": {
+      "speaker": "RVS Dub Master",
+      "text": "I opened the gates. I kept you alive long enough to call me a liar. Now look at those worlds and tell me which of them can feed twice the mouths they expected."
+    },
+    "scene_10_boss_reveal": {
+      "speaker": "RVS Dub Master",
+      "text": "Half of everything goes. Every world, every family, every living thing. The machine won't see their names, and I won't have to choose. If that's evil, tell me what you call making everyone wait for the end."
+    },
+    "scene_10_boss_reply": {
+      "speaker": "RVS Dub Master",
+      "text": "They refused the count? All of them? Then sit down. If you've got the whole universe behind you, I want to see what you do with your first draw."
+    },
+    "scene_10_boss_defeat": {
+      "speaker": "RVS Dub Master",
+      "text": "I turned the key myself. I thought that meant I could call the result nobody's fault. Shut it down. I'll stay here and answer to the people at the door."
+    },
+    "scene_10_ending": {
+      "speaker": "Meryl Stryfe",
+      "text": "The count stopped. Kagome says the last boat is home. I filed the story with all twenty-five signatures from July and every world that followed. RVS is still at the Core. This time, the people going to see him already know why."
+    }
+  }
+}

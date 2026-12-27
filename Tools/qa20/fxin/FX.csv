@@ -1,0 +1,59 @@
+Game cue,Folder,Source,Start ms,Duration ms,Peak dBFS,Max 45ms RMS dBFS
+flare,New sfx options,biww-big-fire-blast-whoosh-sound-effect-561961.mp3,236,310,-7.1,-15.63
+block,sfx,block.wav,0,235,-6.64,-15.66
+boss,sfx,boss.wav,0,840,-9.4,-15.52
+barrage,New sfx options,chromascension-barrage-punch-small-542394.mp3,156,310,-7.56,-15.63
+clear,sfx,clear.wav,0,840,-6.12,-15.6
+dash,sfx,dash.wav,291,254,-8.0,-15.6
+depth,New sfx options,daviddumaisaudio-large-underwater-explosion-190270.mp3,546,840,-9.25,-15.57
+slice,sfx,decap.wav,291,235,-7.76,-15.61
+kick,New sfx options,djszigen-kick-greg-232043.mp3,21,266,-9.24,-15.57
+burst,New sfx options,dragon-studio-explosion-effect-494317.mp3,16,640,-7.04,-15.68
+debris,New sfx options,dragon-studio-explosion-with-debris-494320.mp3,16,640,-6.09,-15.67
+fist,New sfx options,dragon-studio-hard-punch-sfx-515251.mp3,16,619,-6.91,-15.66
+crush,New sfx options,dragon-studio-heavy-impact-loud-515259.mp3,51,640,-6.56,-15.6
+energy,sfx,energy.wav,481,235,-6.58,-15.69
+echo,New sfx options,flutie8211-gun-shot-and-echo-549910.mp3,21,310,-4.78,-15.71
+rapid,New sfx options,foisal72-gun-fire-346766.mp3,586,310,-6.38,-15.72
+ray,New sfx options,freesound_community-beam-8-43831.mp3,91,310,-4.37,-15.76
+flame,New sfx options,freesound_community-blast-flamethrower-cooldown-7142.mp3,156,310,-6.66,-15.54
+grab,sfx,grab.wav,256,234,-3.64,-16.18
+gun,sfx,gunshot.wav,0,310,-3.22,-16.1
+heavy,sfx,hit_heavy.wav,0,225,-8.95,-15.57
+light,sfx,hit_light.wav,0,200,-6.68,-15.59
+jump,sfx,jump.wav,0,310,-5.82,-15.8
+kick2,New sfx options,khoamthanh-kick-bright-medium-504170.mp3,211,329,-7.01,-15.54
+land,sfx,land.wav,0,235,-5.46,-15.65
+pickup,sfx,pickup.wav,0,235,-8.02,-15.59
+magic,New sfx options,rescopicsound-elemental-magic-spell-impact-outgoing-228342.mp3,46,640,-7.23,-15.55
+double,New sfx options,ribhavagrawal-gun-shots-230534.mp3,46,310,-6.43,-15.65
+slam,sfx,slam.wav,0,345,-7.36,-15.69
+fist2,New sfx options,soraatwod-punch-416719.mp3,391,384,-7.22,-15.55
+super,sfx,super.wav,0,840,-6.05,-15.64
+swing,sfx,swing.wav,106,310,-9.15,-15.57
+shot,New sfx options,u_62htdrvg4y-gun-shot-359196.mp3,91,310,-6.72,-15.66
+lock,sfx,ui_lock.wav,0,235,-9.04,-15.58
+move,sfx,ui_move.wav,16,229,-6.86,-15.61
+fist3,New sfx options,universfield-classic-punch-impact-352711.mp3,81,214,-3.9,-15.9
+hit,New sfx options,universfield-combat-impact-352458.mp3,91,499,-6.03,-15.55
+shade,New sfx options,universfield-dark-impact-hit-636881.mp3,71,640,-9.48,-15.51
+fall,New sfx options,universfield-fast-body-fall-impact-352725.mp3,126,454,-7.73,-15.57
+fall2,New sfx options,universfield-fatal-body-fall-thud-352716.mp3,236,640,-6.39,-15.64
+ground,New sfx options,universfield-ground-impact-352053.mp3,336,589,-5.73,-15.65
+fall3,New sfx options,universfield-heavy-body-fall-636880.mp3,86,640,-8.1,-15.57
+horror,New sfx options,universfield-horror-impact-hit-567238.mp3,221,640,-6.74,-15.61
+boom,New sfx options,universfield-impact-cinematic-boom-02-487858.mp3,81,640,-8.4,-15.58
+metal,New sfx options,universfield-metal-punch-142334.mp3,56,640,-3.74,-15.84
+power,New sfx options,universfield-power-punch-192118.mp3,156,324,-7.03,-15.6
+punch,New sfx options,universfield-punch-03-352040.mp3,296,549,-6.7,-15.58
+punch2,New sfx options,universfield-punch-06-635893.mp3,161,334,-6.11,-15.58
+punch3,New sfx options,universfield-punch-impact-hit-567196.mp3,81,384,-7.3,-15.6
+shotgun,New sfx options,universfield-shotgun-blast-352038.mp3,331,310,-6.38,-15.64
+water,New sfx options,universfield-wet-squelch-impact-352302.mp3,126,640,-6.46,-15.69
+kick3,New sfx options,van_wiese-kick-hardstyle-149281.mp3,21,396,-8.63,-15.51
+kick4,New sfx options,van_wiese-kick-hardstyle-149795.mp3,21,423,-8.92,-15.53
+thud,New sfx options,virtual_vibes-thud-impact-sound-sfx-379990.mp3,96,214,-8.21,-15.59
+blast,New sfx options,yodguard-energy-beam-blast-2-482505.mp3,751,840,-6.03,-15.62
+beam1,New sfx options,yodguard-short-energy-beam-shot-1-482495.mp3,196,310,-8.67,-15.53
+beam2,New sfx options,yodguard-short-energy-beam-shot-2-482496.mp3,111,310,-8.68,-15.55
+beam3,New sfx options,yodguard-short-energy-beam-shot-3-482517.mp3,71,310,-7.58,-15.55

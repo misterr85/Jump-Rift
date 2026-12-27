@@ -1,0 +1,56 @@
+Historical UnrealPak excerpt follows. The compiler warning starts the fresh R520 build and headless test excerpts.
+[2026.11.13-15.26.04:893][  0]LogIoStore: Display: Output:     0.00 GB HeaderData
+[2026.11.13-15.26.04:893][  0]LogIoStore: Display: Output:     2.43 MB InitialLoadData
+[2026.11.13-15.26.04:893][  0]LogIoStore: Display: 
+[2026.11.13-15.26.04:897][  0]LogPakFile: Display: UnrealPak executed in 0.549301 seconds
+Warning: Visual Studio 2022 compiler is not a preferred version
+[1/30] Copy tbb12.dll
+[2/30] Copy tbbmalloc.dll
+[3/30] Copy D3D12Core.dll
+[4/30] Copy d3d12SDKLayers.dll
+[5/30] Copy DirectML.dll
+[6/30] Resource Default.rc2
+[7/30] Compile [x64] SharedPCH.Engine.Project.ValApi.ValExpApi.Cpp20.cpp
+[8/30] Compile [x64] JumpRift.cpp
+[9/30] Compile [x64] RiftCursor.cpp
+[10/30] Compile [x64] Module.JumpRift.gen.cpp
+[11/30] Compile [x64] RiftAvatar.cpp
+[12/30] Compile [x64] RiftGamepad.cpp
+[13/30] Compile [x64] RiftFront.cpp
+[14/30] Compile [x64] RiftMarket.cpp
+[15/30] Compile [x64] RiftCampaign.cpp
+[16/30] Compile [x64] RiftGamecast.cpp
+[17/30] Compile [x64] RiftMenu.cpp
+[18/30] Compile [x64] RiftPadUi.cpp
+[19/30] Compile [x64] RiftSkills.cpp
+[20/30] Compile [x64] RiftShop.cpp
+[21/30] Compile [x64] RiftOverworld.cpp
+[22/30] Compile [x64] RiftTutorial.cpp
+[23/30] Compile [x64] RiftRules.cpp
+[24/30] Compile [x64] RiftSound.cpp
+[25/30] Compile [x64] RiftWorldPlay.cpp
+[26/30] Compile [x64] RiftHUD.cpp
+[27/30] Compile [x64] RiftWorldUi.cpp
+[28/30] Compile [x64] RiftDraw.cpp
+[29/30] Link [x64] JumpRift.exe
+[30/30] WriteMetadata JumpRift.target (UBA disabled)
+Result: Succeeded
+Total execution time: 68.71 seconds
+[2026.12.27-04.53.29:523][  0]LogTemp: Display: RIFT_QUEUE lag=0
+[2026.12.27-04.53.29:542][  0]LogJson: Warning: Field rule_text was not found.
+[2026.12.27-04.53.29:542][  0]LogJson: Warning: Json Value of type 'Null' used as a 'String'.
+[2026.12.27-04.53.29:591][  0]LogTemp: Display: RIFT_QUEUE lag=0
+[2026.12.27-04.53.29:597][  0]LogJson: Warning: Field rule_text was not found.
+[2026.12.27-04.53.29:597][  0]LogJson: Warning: Json Value of type 'Null' used as a 'String'.
+[2026.12.27-04.53.29:598][  0]LogTemp: Display: RIFT_OPENER PASS
+[2026.12.27-04.53.29:598][  0]LogTemp: Display: RIFT_CPU_MILL PASS
+[2026.12.27-04.53.29:598][  0]LogTemp: Display: RIFT_SUMMON PASS: 10 series, 14/7/4, thresholds, same-turn tributes and three-summon cap.
+[2026.12.27-04.53.29:599][  0]LogTemp: Display: RIFT_MARKET PASS: packs=10 rank samples=27110,6041,4047,2013,590,199 save round trip.
+[2026.12.27-04.53.29:599][  0]LogTemp: Display: RIFT_SKILL_DISTRIBUTION PASS
+[2026.12.27-04.53.29:599][  0]LogTemp: Display: RIFT_TEAM_DIRECT PASS
+[2026.12.27-04.53.29:599][  0]LogTemp: Display: RIFT_CHECK MYWAY PASS
+[2026.12.27-04.53.29:600][  0]LogTemp: Display: RIFT_COMBAT: LP=20000 DEF damage, destruction, Ward, direct attacks and Vash sacrifice checked.
+[2026.12.27-04.53.29:603][  0]LogTemp: Display: RIFT_ACE_DECKS PASS: checked 274 themed decks.
+[2026.12.27-04.53.29:604][  0]LogTemp: Display: RIFT_FINALE: verified crew 10 through 1, credits gate and floors 1 through 11.
+[2026.12.27-04.53.29:604][  0]LogTemp: Display: RIFT_STORY: bank=50 starter=30 encounters=250 uniqueDecks=10 finalChapter=10
+[2026.12.27-04.53.29:604][  0]LogTemp: Display: RIFT_CHECK PASS: base cards=400 crew cards=25 starters=10 resolved=10

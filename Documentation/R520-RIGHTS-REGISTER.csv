@@ -1,0 +1,41 @@
+Scope,Count,Bytes,Status,Basis
+.,1,497,included,"Private project code, data or interface. No public IP clearance"
+Build/Windows/FileOpenOrder,2,1609782,generated file order log,Hold outside handoff
+Config,3,810,included,"Private project code, data or interface. No public IP clearance"
+Config/Android,2,528,included,"Private project code, data or interface. No public IP clearance"
+Content/Duel,7,1370707,included,"Private project code, data or interface. No public IP clearance"
+Content/Duel/Art,5,83105,included,"Private project code, data or interface. No public IP clearance"
+Content/Duel/Art,371,268964521,media permission unresolved,Hold outside handoff
+Content/Duel/Art/avatar-suite,423,398350021,media permission unresolved,Hold outside handoff
+Content/Duel/Art/battle-hud,10,24692,included,"Private project code, data or interface. No public IP clearance"
+Content/Duel/Art/battle-hud,291,12357287,media permission unresolved,Hold outside handoff
+Content/Duel/Art/crew,275,33452682,private likeness or reference,Hold outside handoff
+Content/Duel/Art/dialogue,279,63808195,media permission unresolved,Hold outside handoff
+Content/Duel/Art/folio,7,736841,included,Original project Folio illustrations
+Content/Duel/Art/gamecast,41,1461578,restricted external feature,Hold outside handoff
+Content/Duel/Art/gamecast2,32,1645563,restricted external feature,Hold outside handoff
+Content/Duel/Art/gamecastps,26,2104676,restricted external feature,Hold outside handoff
+Content/Duel/Art/idle,277,102650122,media permission unresolved,Hold outside handoff
+Content/Duel/Art/magic,111,288985002,media permission unresolved,Hold outside handoff
+Content/Duel/Art/overworld,43,3881448,included,Verified project procedural maps
+Content/Duel/Art/overworld,456,85865411,media permission unresolved,Hold outside handoff
+Content/Duel/Art/post,286,32886754,media permission unresolved,Hold outside handoff
+Content/Duel/Art/shop,38,7296803,media permission unresolved,Hold outside handoff
+Content/Duel/Art/storycredits,16,3289525,media permission unresolved,Hold outside handoff
+Content/Duel/Art/tutorial,7,10334693,media permission unresolved,Hold outside handoff
+Content/Duel/Art/video,518,1699,included,Frame counts only
+Content/Duel/Art/video,26671,2301003910,media permission unresolved,Hold outside handoff
+Content/Duel/Audio/Fx,58,1191338,audio rights or voice consent unresolved,Hold outside handoff
+Content/Duel/Audio/Fx,28,873712,included,Project synthesis scripts reproduced exact SHA-256
+Content/Duel/Audio/Music,43,981042382,audio rights or voice consent unresolved,Hold outside handoff
+Content/Duel/Audio/Music,31,89307648,included,Project synthesis scripts reproduced exact SHA-256
+Content/Duel/Audio/Story,1675,400461166,audio rights or voice consent unresolved,Hold outside handoff
+Content/Duel/Audio/Voice,610,99665572,audio rights or voice consent unresolved,Hold outside handoff
+Content/Duel/Gamecast,108,602443991,restricted external feature,Hold outside handoff
+Content/Duel/Gamecast2,42,3682795262,restricted external feature,Hold outside handoff
+Content/Duel/Input,2,2845044,included,SDL zlib license retained
+Content/Duel/ReferenceArt,55,87104932,private likeness or reference,Hold outside handoff
+Source,2,692,included,"Private project code, data or interface. No public IP clearance"
+Source/JumpRift,34,737154,included,"Private project code, data or interface. No public IP clearance"
+Tools/,19,135395,included,"Internal utilities, original font masters and cue table only"
+Documentation/,,,included,Internal engineering evidence only

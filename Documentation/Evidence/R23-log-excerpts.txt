@@ -1,0 +1,26 @@
+Result: Succeeded
+Total execution time: 18.43 seconds
+[2026.12.26-23.22.56:521][  0]LogTemp: Display: RIFT_CHECK PASS: base cards=400 crew cards=25 starters=10 resolved=10
+[2026.12.26-23.23.03:663][198]LogTemp: Display: RIFT_PORTRAIT PASS portraits=6
+[2026.12.26-23.23.16:081][185]LogTemp: Display: RIFT_PORTRAIT PASS portraits=6
+[2026.12.26-23.23.24:601][300]LogTemp: Display: RIFT_PACE VSync=1 timingOnly=1 missed=0 pending=0 bytes=0
+[2026.12.26-23.23.24:605][300]LogTemp: Display: RIFT_TITLE shared=0 title=30 arena=31 allocations=0 preview=30
+[2026.12.26-23.23.32:716][295]LogTemp: Display: RIFT_PACE VSync=1 timingOnly=0 missed=0 pending=0 bytes=56382308
+[2026.12.26-23.23.32:751][295]LogTemp: Display: RIFT_TITLE shared=0 title=30 arena=31 allocations=0 preview=30
+[2026.12.26-23.24.03:433][667]LogTemp: Display: RIFT_SOCKET PASS checks=1668 failed=0
+[2026.12.26-23.24.11:935][302]LogTemp: Display: RIFT_PACE VSync=1 timingOnly=1 missed=0 pending=0 bytes=0
+[2026.12.26-23.24.11:938][302]LogTemp: Display: RIFT_TITLE shared=0 title=30 arena=31 allocations=0 preview=30
+[2026.12.26-23.24.54:903][368]LogTemp: Display: RIFT_WORKSHOP PASS
+[2026.12.26-23.25.05:896][  0]LogTemp: Display: RIFT_QUEUE lag=0
+[2026.12.26-23.25.05:924][  0]LogTemp: Display: RIFT_QUEUE lag=0
+[2026.12.26-23.25.05:930][  0]LogTemp: Display: RIFT_CHECK MYWAY PASS
+[2026.12.26-23.25.05:930][  0]LogTemp: Display: RIFT_COMBAT: LP=20000 DEF damage, destruction, Ward, direct attacks and Vash sacrifice checked.
+[2026.12.26-23.25.05:934][  0]LogTemp: Display: RIFT_CHECK PASS: base cards=400 crew cards=25 starters=10 resolved=10
+[2026.12.26-23.25.08:848][  0]LogTemp: Display: RIFT_QUEUE lag=0
+[2026.12.26-23.25.08:904][  0]LogTemp: Display: RIFT_COMBAT_FX: cached 68/68 clips, 1481266 PCM bytes
+[2026.12.26-23.25.08:908][  0]LogTemp: Display: RIFT_QUEUE lag=0
+[2026.12.26-23.25.12:771][204]LogTemp: Display: RIFT_FX energy at 17063306.5092336
+[2026.12.26-23.25.12:920][213]LogTemp: Display: RIFT_FX beam3 at 17063306.6584888
+[2026.12.26-23.25.13:189][229]LogTemp: Display: RIFT_FX boom at 17063306.9270302
+[2026.12.26-23.25.14:389][301]LogTemp: Display: RIFT_PACE VSync=1 timingOnly=0 missed=0 pending=0 bytes=55240808
+[2026.12.26-23.25.14:426][301]LogTemp: Display: RIFT_TITLE shared=0 title=30 arena=31 allocations=0 preview=30

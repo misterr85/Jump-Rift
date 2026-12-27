@@ -1,0 +1,7 @@
+# Preserve exact file bytes across Windows and Linux checkouts.
+* -text
+*.png binary
+*.jpg binary
+*.wav binary
+*.dll binary
+*.ttf binary

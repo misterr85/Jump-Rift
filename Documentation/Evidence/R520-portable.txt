@@ -1,0 +1,6 @@
+3072 backdrop paths passed
+552960 frame and Folio checks passed
+22500 attack cue tests passed.
+50 distinct clips reached across 250 regular fighter IDs. Other card, boss and special cues: boss, depth, horror, land, lock, move, pickup, water
+288 lane, direction and variation combinations passed at 160 ms release and 420 ms contact.
+76032 draw calls passed
