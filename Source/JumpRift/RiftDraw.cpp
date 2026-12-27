@@ -1,4 +1,5 @@
 #include "RiftHUD.h"
+#include "UnrealClient.h"
 #include "GameFramework/PlayerInput.h"
 #include "GameFramework/PlayerController.h"
 #include "KeyState.h"
@@ -22,11 +23,11 @@
 namespace
 {
     // Horizontal face centre and preferred visible height of the transparent bust.
-    struct FCardCrop { const TCHAR* Id; float Focus, Height; };
+    struct FCardCrop { const TCHAR* Id; float Focus, Height, HandHeight, HandTop; };
     constexpr FCardCrop CardCrops[] = {
-        {TEXT("05-c08"), .59f, .71f}, {TEXT("06-c00"), .58f, .73f},
-        {TEXT("07-c00"), .59f, .36f}, {TEXT("08-c00"), .57f, .73f},
-        {TEXT("09-c01"), .64f, .78f}, {TEXT("09-c08"), .50f, .69f}
+        {TEXT("05-c08"), .59f, .71f, .53f, .075f}, {TEXT("06-c00"), .58f, .73f, .53f, .065f},
+        {TEXT("07-c00"), .59f, .36f, .27f, .035f}, {TEXT("08-c00"), .57f, .73f, .55f, .08f},
+        {TEXT("09-c01"), .64f, .78f, .54f, .12f}, {TEXT("09-c08"), .50f, .69f, .50f, .035f}
     };
 
     const FLinearColor Ivory = FColor(247, 237, 213);
@@ -189,6 +190,11 @@ void ARiftHUD::WarmBoard()
         const auto& Card=Duel.Cards[Id];
         const FString PortraitKey = CardArt(Id);
         QueueArt(PortraitKey);
+        if (Card.Kind == ERiftKind::Character)
+        {
+            const FString HandKey = TEXT("bust/") + Duel.Cards[Card.Base].Id;
+            if (ArtExists(HandKey + TEXT(".png"))) QueueArt(HandKey);
+        }
         if (PortraitKey.StartsWith(TEXT("dialogue/")))
             QueueArt(FString::Printf(TEXT("world%d_0"), Card.Series));
         if(Card.Art.IsEmpty() && !Card.Sprite.IsEmpty()) QueueArt(Card.Sprite+TEXT("_sprite"));
@@ -582,9 +588,26 @@ void ARiftHUD::Chip(FFrame R, const FString& Value, FLinearColor Color)
     Label(Value, R.X + R.W * 0.5f, R.Y + 3, 11, Color, 1);
 }
 
-void ARiftHUD::DrawCardArt(int32 Id, FFrame R, bool bAnimated)
+void ARiftHUD::DrawCardArt(int32 Id, FFrame R, bool bAnimated, bool bHandPortrait)
 {
     const FRiftCard& Card = Duel.Cards[Id];
+    // Collection inspection always uses the canonical still, even on selection.
+    const bool bCollection = Card.Kind == ERiftKind::Character && (View == EView::Deck || View == EView::Shop);
+    if (bCollection) bAnimated = false;
+    // An artist-supplied hand still can replace a distant or profile-only source.
+    if (bHandPortrait && !bAnimated && Card.Kind == ERiftKind::Character && R.W > 0 && R.H > 0)
+    {
+        const FString HandKey = TEXT("bust/") + Duel.Cards[Card.Base].Id;
+        if (ArtExists(HandKey + TEXT(".png")))
+        {
+            UTexture2D* HandArt = Texture(HandKey);
+            if (HandArt && HandArt->GetResource())
+            {
+                Picture(HandKey, R, White, false, true);
+                return;
+            }
+        }
+    }
     if (bAnimated)
     {
         const FString& BaseId = Duel.Cards[Card.Base].Id;
@@ -606,18 +629,33 @@ void ARiftHUD::DrawCardArt(int32 Id, FFrame R, bool bAnimated)
                 if (Duel.Cards[Card.Base].Id != Crop.Id) continue;
                 // Frame the upper body without stretching or reflecting asymmetric gear.
                 const float Ratio = (R.W / R.H) * float(Bust->GetSizeY()) / Bust->GetSizeX();
-                const float V = FMath::Min(Crop.Height, 1.f / Ratio);
+                const bool bSmall = bHandPortrait && !bCollection;
+                const float V = FMath::Min(bSmall ? Crop.HandHeight : Crop.Height, 1.f / Ratio);
+                const float Top = bSmall ? Crop.HandTop : 0.f;
                 const float U = FMath::Min(1.f, V * Ratio);
                 const float Left = FMath::Clamp(Crop.Focus - U * .5f, 0.f, 1.f - U);
                 Picture(Arena, R, White, false, true);
                 Box(R, Alpha(Ink, .57f));
                 Picture(TEXT("glow"), R, Alpha(Accent, .52f));
                 FCanvasTileItem PortraitTile(Origin + FVector2D(R.X, R.Y) * Scale, Bust->GetResource(),
-                    FVector2D(R.W, R.H) * Scale, FVector2D(Left, 0), FVector2D(Left + U, V), White);
+                    FVector2D(R.W, R.H) * Scale, FVector2D(Left, Top), FVector2D(Left + U, Top + V), White);
                 PortraitTile.BlendMode = SE_BLEND_Translucent;
                 Canvas->DrawItem(PortraitTile);
                 return;
             }
+        }
+    }
+    if (bCollection && Key != Arena && R.W > 0 && R.H > 0)
+    {
+        // Fit the whole still so edge details survive both slot aspect ratios.
+        UTexture2D* Still = Texture(Key);
+        if (Still && Still->GetResource())
+        {
+            const float FitScale = FMath::Min(R.W / Still->GetSizeX(), R.H / Still->GetSizeY());
+            const float W = FitScale * Still->GetSizeX(), H = FitScale * Still->GetSizeY();
+            Box(R, Ink);
+            Picture(Key, {R.X + (R.W-W)*.5f, R.Y + (R.H-H)*.5f, W, H}, White, false, false);
+            return;
         }
     }
     const bool bAtlas = Key != Arena || Card.Kind == ERiftKind::Field;
@@ -669,7 +707,7 @@ void ARiftHUD::DrawCardArt(int32 Id, FFrame R, bool bAnimated)
     Label(Card.Name.Left(1), C.X, C.Y - D * 0.40f, D * 0.90f, Ivory, 1, true);
 }
 
-void ARiftHUD::CardFace(int32 Id, FFrame R, bool bSelected, bool bMinimal, bool bAnimated)
+void ARiftHUD::CardFace(int32 Id, FFrame R, bool bSelected, bool bMinimal, bool bAnimated, bool bHandPortrait)
 {
     const FRiftCard& Card = Duel.Cards[Id];
     const FLinearColor Accent = CardColor(Id);
@@ -681,7 +719,7 @@ void ARiftHUD::CardFace(int32 Id, FFrame R, bool bSelected, bool bMinimal, bool 
     Stroke(R, Alpha(Accent, bSelected ? 0.98f : 0.62f), bSelected ? 2.0f : 1.0f);
     const FFrame Art{R.X + 4, R.Y + Header, R.W - 8, R.H - Header - Footer};
     Box(Art, Alpha(Accent, 0.2f));
-    DrawCardArt(Id, Art, bAnimated);
+    DrawCardArt(Id, Art, bAnimated, bHandPortrait);
     Picture(TEXT("fade"), {Art.X, Art.Y + Art.H * 0.66f, Art.W, Art.H * 0.34f}, Alpha(White, 0.6f));
     Box({R.X + 3, R.Y + 3, R.W - 6, 1}, Alpha(Accent, 0.62f));
     Fit(Card.Name, {R.X + 6, R.Y + 5 * S, R.W - 12, Header}, FMath::Max(9.f, 19 * S), Ivory, 1);
@@ -975,9 +1013,9 @@ void ARiftHUD::DrawLife(int32 Side)
         {NameX + (bRival ? 10 : 378), 146, 176, 23}, 18, Seat.Deck.Num() <= 1 ? Gold : Color, bRival ? 0 : 2);
     int32 ShownLP = Seat.LP;
     const float Flight = float(Now - FxAt) - AttackCutSeconds();
-    if (!bMagicFx && LastBattle.bValid && LastBattle.LifeLoss > 0 && LastBattle.Side != Side && Flight < 0.72f)
+    if (!bMagicFx && LastBattle.bValid && LastBattle.LifeLoss > 0 && LastBattle.Side != Side && Flight < RiftCombat25::Settled)
         ShownLP = FMath::RoundToInt(FMath::Lerp(float(LastBattle.LifeBefore), float(Seat.LP),
-            FMath::Clamp((Flight - 0.42f) / 0.30f, 0.0f, 1.0f)));
+            RiftCombat25::Drain(Flight, bReducedMotion)));
     const FFrame Track{X,80,590,59};
     Picture(Bar,Track,FLinearColor(.15f,.15f,.18f,.8f),!bRival);
     const float Fill = FMath::Clamp(float(ShownLP)/FRiftSeat::StartingLP,0.f,1.f);
@@ -1007,7 +1045,7 @@ void ARiftHUD::DrawLife(int32 Side)
 void ARiftHUD::DrawBoard()
 {
     const float Flight = float(Now - FxAt) - AttackCutSeconds();
-    const float Drain = FMath::Clamp((Flight - 0.42f) / 0.30f, 0.f, 1.f);
+    const float Drain = RiftCombat25::Drain(Flight, bReducedMotion);
     for (int32 Side = 0; Side < 2; ++Side)
     {
         const FLinearColor Color = Side == 0 ? Cyan : Coral;
@@ -1017,7 +1055,7 @@ void ARiftHUD::DrawBoard()
             const FRiftUnit& Unit = Duel.Seats[Side].Units[Slot];
             const auto& LaneResult = LastBattle.Lanes[Slot];
             const bool bHit = !bMagicFx && LastBattle.bValid && LastBattle.Side != Side &&
-                LaneResult.Card != INDEX_NONE && Flight < .72f;
+                LaneResult.Card != INDEX_NONE && Flight < RiftCombat25::Settled;
             const bool bFalling = bHit && LaneResult.bFallen;
             const bool bOccupied = Unit.Card != INDEX_NONE || bFalling;
             const FFrame Tile{float(C.X) - 84, float(C.Y) - 4, 168, 65};
@@ -1064,21 +1102,31 @@ void ARiftHUD::DrawBoard()
                     else if (UnitName.Equals(TEXT("Son Goku (Kakarot)"), ESearchCase::IgnoreCase)) UnitName = TEXT("Son Goku");
                 }
                 Fit(UnitName, {X, Y, 158, 19}, 19, Ivory, 1);
-                const int32 FinalDef = bFalling ? 0 : Duel.Def(Side, Slot);
-                const int32 ShownDef = bHit && Flight < .42f ? LaneResult.Before : FinalDef;
+                const int32 FinalDef = bHit ? LaneResult.After : Duel.Def(Side, Slot);
+                const int32 ShownDef = bHit && Flight < RiftCombat25::Contact ? LaneResult.Before : FinalDef;
                 const float BarDef = bHit && !bReducedMotion
                     ? FMath::Lerp(float(LaneResult.Before), float(FinalDef), Drain) : float(ShownDef);
-                const int32 MaxDef = bFalling ? LaneResult.Before : Duel.MaxDef(Side, Slot);
+                const int32 MaxDef = bHit && LaneResult.MaxBefore > 0 ? LaneResult.MaxBefore :
+                    bFalling ? LaneResult.Before : Duel.MaxDef(Side, Slot);
                 const float Fraction = FMath::Clamp(BarDef / FMath::Max(1, MaxDef), 0.f, 1.f);
                 const FLinearColor DefColor = Fraction <= .25f ? Coral : Cyan;
                 Fit(TEXT("ATK"), {X, Y + 19, 36, 17}, 17, Ivory);
                 Fit(bFalling ? FString(TEXT("-")) : FString::FromInt(Duel.Atk(Side, Slot)),
                     {X + 39, Y + 17, 119, 19}, 20, Ivory, 2);
-                Fit(TEXT("DEF"), {X, Y + 37, 36, 17}, 17, Cyan);
+                Box({X, Y + 36, 158, 20}, Ink);
+                Fit(TEXT("DEF"), {X, Y + 36, 36, 20}, 19, Cyan);
                 // A fallen lane reports its pre-hit DEF, not its maximum. Never invent a cap.
                 const FString Defense = bFalling ? FString::FromInt(ShownDef) :
                     FString::Printf(TEXT("%d/%d"), ShownDef, MaxDef);
-                Fit(Defense, {X + 39, Y + 35, 119, 20}, 20, DefColor, 2);
+                if (Scale < .85f)
+                {
+                    const FString Current = FString::FromInt(ShownDef);
+                    const float Step25 = 115.f / FMath::Max(6, Current.Len());
+                    for (int32 D = 0; D < Current.Len(); ++D)
+                        Label(Current.Mid(D, 1), X + 156 - (Current.Len() - D - .5f)*Step25,
+                            Y + 35, FMath::Min(22.f, Step25*1.45f), DefColor, 1);
+                }
+                else Fit(Defense, {X + 39, Y + 35, 119, 20}, 20, DefColor, 2);
                 Box({X, Y + 56, 158, 4}, Alpha(Ash, .25f));
                 if (Fraction > 0) Box({X, Y + 56, 158 * Fraction, 4}, DefColor);
             }
@@ -1151,7 +1199,7 @@ void ARiftHUD::DrawUnit(int32 Side, int32 Slot, int32 Id, float Fade, float Fall
         else if (Side != LastBattle.Side && LastBattle.Lanes[Slot].Card == Id)
         {
             const auto& LaneHit = LastBattle.Lanes[Slot];
-            const float Recoil = FMath::Sin(PI * FMath::Clamp((Beat - (LaneHit.bEvaded ? .19f : .42f)) / .35f,0.f,1.f));
+            const float Recoil = FMath::Sin(PI * FMath::Clamp((Beat - (LaneHit.bEvaded ? .19f : RiftCombat25::Contact)) / .35f,0.f,1.f));
             C.X -= Direction * Recoil * (LaneHit.bImmune ? 0 : LaneHit.bWard ? 8 : 26);
             C.Y -= Recoil * (LaneHit.bEvaded ? 58 : 5);
         }
@@ -1205,7 +1253,7 @@ void ARiftHUD::DrawUnit(int32 Side, int32 Slot, int32 Id, float Fade, float Fall
     {
         const auto& Hit = LastBattle.Lanes[Slot];
         if (Hit.bEvaded && Beat >= .19f) Fade *= .55f;
-        else if (!Hit.bEvaded && !Hit.bImmune && Beat >= .42f) Fade *= Hit.bFallen ? .38f : .82f;
+        else if (!Hit.bEvaded && !Hit.bImmune && Beat >= RiftCombat25::Contact) Fade *= Hit.bFallen ? .38f : .82f;
     }
     Picture(TEXT("glow"), {float(C.X) - 104, float(C.Y) - 50, 208, 98}, Alpha(Accent, 0.5f * Fade));
     const bool TrackOrigin = !bMagicFx && LastBattle.bValid && LastBattle.Side == Side &&
@@ -1280,15 +1328,15 @@ void ARiftHUD::DrawUnits()
         for (int32 Side = 0; Side < 2; ++Side)
         {
             const int32 Id = Duel.Seats[Side].Units[Slot].Card;
-            if (Id == INDEX_NONE || (!bMagicFx && LastBattle.bValid && LastBattle.Side != Side && LastBattle.Lanes[Slot].bFallen && Now - FxAt < AttackCutSeconds() + .72)) continue;
+            if (Id == INDEX_NONE || (!bMagicFx && LastBattle.bValid && LastBattle.Side != Side && LastBattle.Lanes[Slot].bFallen && Now - FxAt < AttackCutSeconds() + RiftCombat25::Settled)) continue;
             DrawUnit(Side, Slot, Id);
         }
     }
     const float T = float(Now - FxAt);
     const float Cut = AttackCutSeconds();
-    if (!bMagicFx && LastBattle.bValid && (bReducedMotion ? Now - FxAt < Cut + .72 : T < Cut + .80f))
+    if (!bMagicFx && LastBattle.bValid && (bReducedMotion ? Now - FxAt < Cut + RiftCombat25::Settled : T < Cut + .80f))
     {
-        const float Fall = bReducedMotion ? 0.f : FMath::Clamp((T - Cut - .42f) / .38f, 0.f, 1.f);
+        const float Fall = bReducedMotion ? 0.f : FMath::Clamp((T - Cut - RiftCombat25::Contact) / .38f, 0.f, 1.f);
         for (int32 Lane=0; Lane<3; ++Lane)
         {
             const auto& HitLane = LastBattle.Lanes[Lane];
@@ -1336,7 +1384,7 @@ void ARiftHUD::DrawHand()
                 Fit(FString::Printf(TEXT("Tribute %d / Lane %d"),Order,Slot+1),Tag,17,Gold,1);
             }
             const bool bBeforeSave = !bMagicFx && LastBattle.bValid && LastBattle.Lanes[Slot].bWard &&
-                Side != LastBattle.Side && Now - FxAt < AttackCutSeconds() + .42f;
+                Side != LastBattle.Side && Now - FxAt < AttackCutSeconds() + RiftCombat25::Contact;
             if (Unit.bWard || bBeforeSave)
             {
                 Box({float(C.X) - 84, float(C.Y) - 31, 82, 25}, Cyan);
@@ -1367,13 +1415,13 @@ void ARiftHUD::DrawHand()
         if (Hovered == H) continue;
         const float Enter = HandEntered.IsValidIndex(H) ? FMath::Clamp(float(Now - HandEntered[H]) / 0.195f, 0.0f, 1.0f) : 1.0f;
         const FFrame R{X + Step * H, 734.f + (1 - Enter) * 115 - (SelectedHand == H ? 18 : 0), CardWidth, 156};
-        CardFace(Hand[H], R, SelectedHand == H, false, SelectedHand == H && Hovered != H);
+        CardFace(Hand[H], R, SelectedHand == H, false, SelectedHand == H && Hovered != H, true);
         Register(R, EAction::Hand, H);
     }
     if (Hovered != INDEX_NONE)
     {
         const FFrame R{X + Step * Hovered, 708, CardWidth, 168};
-        CardFace(Hand[Hovered], R, true, false, SelectedHand == Hovered);
+        CardFace(Hand[Hovered], R, true, false, SelectedHand == Hovered, true);
         Register({R.X, R.Y, R.W, 182}, EAction::Hand, Hovered);
     }
     int32 HoverCard = Hovered != INDEX_NONE ? Hand[Hovered] : INDEX_NONE;
@@ -1443,7 +1491,7 @@ void ARiftHUD::DrawActions()
     ActionButton({14, 762, 246, 44}, FString::Printf(TEXT("Rival Graveyard  %d"), Opponent.Grave.Num()), EAction::Grave, 1);
     const bool bStrike = !bMagicFx && LastBattle.bValid && Locked();
     // The rules already resolved the attack. Do not reveal its outcome during wind-up.
-    if (Duel.History.Num() && (!bStrike || Now - FxAt >= AttackCutSeconds() + .42f))
+    if (Duel.History.Num() && (!bStrike || Now - FxAt >= AttackCutSeconds() + RiftCombat25::Contact))
     {
         Label(TEXT("LAST ACTION"), 14, 813, 19, Gold);
         Paragraph(Duel.History.Last(), {14, 837, 246, 61}, 18, Ivory);
@@ -1523,7 +1571,7 @@ void ARiftHUD::DrawActions()
                 }
                 // A disabled button has no controller focus. Show its blocker as
                 // soon as an attacker is selected, until a target takes focus.
-                if (!bFocused && bAiming && (!bDirect || DirectBox.Has(Mouse) || !Opponent.CountUnits()))
+                if (!bFocused && bAiming)
                     Preview = Duel.Forecast(SelectedUnit, INDEX_NONE);
             }
         }
@@ -2125,7 +2173,7 @@ void ARiftHUD::DrawEffects()
         const FVector2D Socket = bOriginSet && OriginStrike == StrikeNumber
             ? LaunchOrigin : Start + FVector2D(Direction * 88, 0);
         FieldStrike(T - Cut, Socket, End, Accent);
-        if (bReducedMotion && T - Cut >= .16f && T - Cut < .42f)
+        if (bReducedMotion && T - Cut >= .16f && T - Cut < RiftCombat25::Contact)
         {
             // A held double chevron pairs the launch socket with the target reticle.
             for (int32 Mark = 0; Mark < 2; ++Mark)
@@ -2145,7 +2193,9 @@ void ARiftHUD::DrawEffects()
             const bool Ally=LastBattle.Side==0;
             const float Center=FMath::Clamp(float(Start.X),Ally ? 162.f : 1187.f,Ally ? 413.f : 1438.f);
             const bool Miss=LastBattle.HitLanes && LastBattle.HitLanes==LastBattle.EvadedLanes;
-            const TCHAR* Cue=T-Cut<.42f ? TEXT("Launch") : Miss ? TEXT("Evaded") :
+            const TCHAR* Cue=T-Cut<RiftCombat25::Contact ? TEXT("Launch") : Miss ? TEXT("Evaded") :
+                LastBattle.bSpread ? TEXT("Lane results") :
+                LastBattle.Target >= 0 && LastBattle.Target < 3 && LastBattle.Lanes[LastBattle.Target].bPierced ? TEXT("Ward pierced") :
                 LastBattle.bWardSaved || LastBattle.bImmune ? TEXT("Blocked") :
                 LastBattle.Fallen!=INDEX_NONE ? TEXT("Knockout") : TEXT("Impact");
             Box({Center-150,188,300,58},Ink);
@@ -2997,13 +3047,78 @@ void ARiftHUD::DrawBattlePreview(APlayerController* PC)
 void ARiftHUD::CheckPortraits()
 {
     const FString Dir = FPaths::ConvertRelativePathToFull(LastScreenRequest);
+    if (FParse::Param(FCommandLine::Get(), TEXT("RiftRoster24")))
+    {
+        static const TCHAR* const Roster[] = {
+#include "RiftRoster24.inl"
+        };
+        constexpr int32 Count = UE_ARRAY_COUNT(Roster);
+        static_assert(Count == 278);
+        if (ReviewStep == 0)
+        {
+            IFileManager::Get().MakeDirectory(*Dir, true);
+            ReviewStep = 1;
+            ReviewAt = Now + 1.;
+        }
+        const int32 First = (ReviewStep - 1) * 3;
+        if (First >= Count)
+        {
+            if (Now >= ReviewAt && !FScreenshotRequest::IsScreenshotRequested())
+                FPlatformMisc::RequestExitWithStatus(false, 0);
+            return;
+        }
+        Box({0,0,1600,900}, Ink);
+        for (int32 N = First; N < First + 3 && N < Count; ++N)
+        {
+            const int32 Id = Duel.Find(Roster[N]);
+            const FString Key = Id == INDEX_NONE ? FString() : CardArt(Id);
+            UTexture2D* SourceArt = Key.IsEmpty() ? nullptr : Texture(Key);
+            if (!SourceArt || !SourceArt->GetResource() || Key.StartsWith(TEXT("world")))
+            {
+                if (Now < ReviewAt) return;
+                UE_LOG(LogTemp, Error, TEXT("RIFT_ROSTER missing %s"), Roster[N]);
+                FPlatformMisc::RequestExitWithStatus(false, 4);
+                return;
+            }
+            const FString BustKey = TEXT("bust/") + Duel.Cards[Duel.Cards[Id].Base].Id;
+            const bool bHasBust = ArtExists(BustKey + TEXT(".png"));
+            UTexture2D* HandStill = bHasBust ? Texture(BustKey) : nullptr;
+            if (bHasBust && (!HandStill || !HandStill->GetResource()))
+            {
+                if (Now < ReviewAt) return;
+                UE_LOG(LogTemp, Error, TEXT("RIFT_ROSTER unreadable %s"), *BustKey);
+                FPlatformMisc::RequestExitWithStatus(false, 4);
+                return;
+            }
+            const float Y = 10.f + 300.f * (N - First);
+            if (bHasBust) Fit(BustKey, {10,Y+190,290,40}, 16, Cyan, 1);
+            Fit(FString(Roster[N]), {10,Y+100,290,40}, 20, Ivory, 1);
+            Fit(Key, {10,Y+150,290,40}, 16, Gold, 1);
+            const float Factor = FMath::Min(300.f / SourceArt->GetSizeX(), 270.f / SourceArt->GetSizeY());
+            Picture(Key, {310,Y,Factor*SourceArt->GetSizeX(),Factor*SourceArt->GetSizeY()});
+            {
+                CardFace(Id, {645,Y+55,122,156}, false, false, false, true);
+                CardFace(Id, {790,Y+55,84,156}, false, false, false, true);
+            }
+            TGuardValue<EView> RestoreView(View, EView::Deck);
+            CardFace(Id, {930,Y+39,136,192}, true, false, true);
+            View = EView::Shop;
+            CardFace(Id, {1110,Y+45,139,180}, true, false, true);
+            CardFace(Id, {1300,Y,204,270}, true, false, true);
+        }
+        if (Now < ReviewAt || FScreenshotRequest::IsScreenshotRequested()) return;
+        CaptureReview(Dir / FString::Printf(TEXT("roster-%03d.png"), ReviewStep), EView::Duel, true);
+        ++ReviewStep;
+        ReviewAt = Now + .9;
+        return;
+    }
     if (ReviewStep == 0)
     {
         IFileManager::Get().MakeDirectory(*Dir, true);
         for (const auto& Crop : CardCrops)
         {
             const int32 Id = Duel.Find(Crop.Id);
-            if (Id == INDEX_NONE || CardArt(Id) != FString(TEXT("dialogue/")) + Crop.Id || !Texture(CardArt(Id)))
+            if (Id == INDEX_NONE || CardArt(Id).StartsWith(TEXT("world")) || !Texture(CardArt(Id)))
             {
                 UE_LOG(LogTemp, Error, TEXT("RIFT_PORTRAIT missing %s"), Crop.Id);
                 FPlatformMisc::RequestExitWithStatus(false, 4);
@@ -3022,7 +3137,7 @@ void ARiftHUD::CheckPortraits()
             const float X = 38 + Index * 256;
             CardFace(Id, {X, 72, 236, 336});
             DrawCardArt(Id, {X, 449, 236, 236});
-            CardFace(Id, {X + 58, 709, 120, 170});
+            CardFace(Id, {X + 58, 709, 120, 170}, false, false, false, true);
         }
     }
     else

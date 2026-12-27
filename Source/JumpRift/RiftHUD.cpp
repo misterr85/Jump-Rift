@@ -1,4 +1,5 @@
 #include "RiftHUD.h"
+#include "RiftTrialCheck.h"
 #include "Components/AudioComponent.h"
 #include "RiftRvsVisual.h"
 
@@ -205,7 +206,7 @@ void ARiftHUD::MotionReview(APlayerController* PC)
         Hit=false;
         Events+=FString::Printf(TEXT("%d,start,%.7f,%.6f\n"),Pass,FPlatformTime::Seconds(),Now);
     }
-    if (Pass>0 && !(bReviewTitle && Pass==12) && Pass!=13 && !Hit && Now-FxAt >= (bFolio ? 0. : AttackCutSeconds())+.42)
+    if (Pass>0 && !(bReviewTitle && Pass==12) && Pass!=13 && !Hit && Now-FxAt >= (bFolio ? 0. : AttackCutSeconds())+RiftCombat25::Contact)
     {
         Hit=true;
         Events+=FString::Printf(TEXT("%d,hit,%.7f,%.6f\n"),Pass,FPlatformTime::Seconds(),Now-FxAt);
@@ -533,6 +534,37 @@ void ARiftMode::BeginPlay()
                 if (!bLegal) UE_LOG(LogTemp, Error, TEXT("Rift starter failed: %d"), Series);
                 bPass &= bLegal && bHasAce;
             }
+            {
+                FRiftDuel Probe = Game;
+                Probe.Start(Probe.Starter(0), Probe.Starter(1), false, 325);
+                for (auto& C : Probe.Cards) C.Skill = 0;
+                Probe.Seats[0].Units[0].Card = Probe.Find(TEXT("crew-08"));
+                Probe.Seats[1].Units[0].Card = Probe.Find(TEXT("crew-09"));
+                for (int32 I : {1,2}) Probe.Seats[1].Units[I].Card = Probe.Find(TEXT("crew-scooby"));
+                Probe.bBattle = true;
+                bool bOk25 = Probe.CanSpreadAttack(0);
+                if (bOk25)
+                {
+                    for (int32 I : {1,2})
+                    {
+                        auto& U = Probe.Seats[1].Units[I];
+                        U.bWard = I == 1;
+                        U.DefDamage = FMath::Max(0, Probe.MaxDef(1,I) - 1);
+                    }
+                    const uint64 Prior = Probe.ResolutionSerial;
+                    const FString Preview25 = Probe.Forecast(0, FRiftDuel::SpreadTarget, true);
+                    bOk25 &= !Preview25.IsEmpty() && Probe.ResolutionSerial == Prior;
+                    const auto Shot25 = Probe.Attack(0, FRiftDuel::SpreadTarget);
+                    uint64 Seen25 = Prior;
+                    bOk25 &= Shot25.bValid && Shot25.Lanes[0].bEvaded && Shot25.Lanes[1].bWard &&
+                        Shot25.Lanes[1].After == 1 && Shot25.Lanes[2].bFallen &&
+                        RiftCombat25::Accept(Shot25.ResolutionId, Seen25) &&
+                        !RiftCombat25::Accept(Shot25.ResolutionId, Seen25) &&
+                        !Probe.Attack(0, FRiftDuel::SpreadTarget).bValid && Probe.ResolutionSerial == Seen25;
+                }
+                UE_LOG(LogTemp, Display, TEXT("RIFT_CHECK R25 %s"), bOk25 ? TEXT("PASS") : TEXT("FAIL"));
+                bPass &= bOk25;
+            }
             // This scripted fixture measures printed abilities and exact base damage.
             for (auto& Card : Game.Cards) Card.Skill = 0;
             Game.Start(Game.Starter(0), Game.Starter(2), true, 741, INDEX_NONE, true);
@@ -698,6 +730,10 @@ void ARiftMode::BeginPlay()
             UE_LOG(LogTemp, Display, TEXT("RIFT_STORY: bank=%d starter=%d encounters=%d uniqueDecks=%d finalChapter=%d"),
                 Bank.Num(), Starter.Num(), LegalEncounters, DeckLists.Num(), Story.Chapter);
         }
+        const int32 FailedTrial = RiftTrials::CheckAll();
+        bPass &= FailedTrial == 0;
+        UE_LOG(LogTemp, Display, TEXT("RIFT_TRIALS %s: count=%d failed=%d"),
+            FailedTrial == 0 ? TEXT("PASS") : TEXT("FAIL"), RiftTrials::Total, FailedTrial);
         UE_LOG(LogTemp, Display, TEXT("RIFT_CHECK %s: base cards=%d crew cards=%d starters=10 resolved=%d"), bPass ? TEXT("PASS") : TEXT("FAIL"), Game.Boss, Game.Crew.Num(), Resolved);
         FPlatformMisc::RequestExitWithStatus(false, bPass ? 0 : 1);
     }
@@ -794,6 +830,7 @@ void ARiftHUD::Start(bool Practice)
     View = EView::Duel;
     Hint.Reset();
     for (auto& Counts : FighterStrikes) Counts.Reset();
+    PresentedResolution = 0;
     LastBattle = {};
     FxAt = TheaterAt = MotionAt = -100.0;
     HandEntered.Init(-100.0, Duel.Seats[0].Hand.Num());
@@ -997,7 +1034,8 @@ void ARiftHUD::MoveCard(int32 Id, int32 Hand, int32 Count, FVector2D Target)
 
 void ARiftHUD::BeginImpact(FRiftBattle Battle)
 {
-    if (!Battle.bValid) return;
+    // The rules have committed this result. Playback must never call Attack again.
+    if (!Battle.bValid || !RiftCombat25::Accept(Battle.ResolutionId, PresentedResolution)) return;
     const auto& Attacker=Duel.Cards[Battle.Card];
     for(int32 I=0;I<FMath::Min(Attacker.PostFrames,4);++I)
         QueueArt(FString::Printf(TEXT("post/%s_%03d"),*Duel.Cards[Attacker.Base].Id,I));
@@ -1007,6 +1045,8 @@ void ARiftHUD::BeginImpact(FRiftBattle Battle)
     const bool SkipClip=bCompactCinematics || bReducedMotion || bReduceFlashes;
     AttackVariation = ++FighterStrikes[Battle.Side].FindOrAdd(Attacker.Base);
     ++StrikeNumber;
+    UE_LOG(LogTemp, Verbose, TEXT("RIFT_RESOLVE id=%llu strike=%llu"),
+        (unsigned long long)Battle.ResolutionId, (unsigned long long)StrikeNumber);
     LastBattle = MoveTemp(Battle);
     FString Frames;
     const FString& BaseId = Duel.Cards[Duel.Cards[LastBattle.Card].Base].Id;
@@ -1311,7 +1351,7 @@ void ARiftHUD::UpdateReview()
             ReviewAt = Now + 0.38;
             break;
         case 4: Shot(TEXT("03-signature.png"), EView::Duel, LastBattle.bValid && Locked()); ReviewAt = Now + 1.10; break;
-        case 5: Shot(TEXT("04-impact.png"), EView::Duel, LastBattle.bValid && Now-FxAt>=AttackCutSeconds()+.42); ReviewAt = Now + 0.7; break;
+        case 5: Shot(TEXT("04-impact.png"), EView::Duel, LastBattle.bValid && Now-FxAt>=AttackCutSeconds()+RiftCombat25::Contact); ReviewAt = Now + 0.7; break;
         case 6: Shot(TEXT("05-theater.png"), EView::Duel, !Locked() && Duel.Field!=INDEX_NONE); ReviewAt = Now + 1.0; break;
         case 7: Click({{}, EAction::Deck, 0, 0}); ReviewAt = Now + 0.7; break;
         case 8:
@@ -1762,6 +1802,7 @@ void ARiftHUD::Click(const FHit& Hit)
             if (View == EView::Duel && Duel.DirectAttackers())
             {
                 const int32 Loss = Duel.TeamDirectAttack();
+                if (!RiftCombat25::Accept(Duel.ResolutionSerial, PresentedResolution)) break;
                 ResetSelection();
                 Message(FString::Printf(TEXT("Direct attack: -%d LP"), Loss));
             }

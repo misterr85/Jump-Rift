@@ -71,10 +71,13 @@ struct FRiftBattle
     struct FLane
     {
         int32 Before = 0, After = 0, Card = INDEX_NONE;
+        int32 MaxBefore = 0, PowerAtImpact = 0;
+        uint64 ResolutionId = 0;
         bool bWard = false, bPierced = false, bFallen = false, bImmune = false;
         bool bEvaded = false, bRestored = false;
     };
     FLane Lanes[3];
+    uint64 ResolutionId = 0;
     bool bValid = false, bWardSaved = false, bImmune = false, bSpread = false;
     uint8 HitLanes = 0, EvadedLanes = 0;
     int32 Side = 0, Source = 0, Target = INDEX_NONE, Card = INDEX_NONE, Fallen = INDEX_NONE;
@@ -84,6 +87,7 @@ struct FRiftBattle
 
 struct FRiftDuel
 {
+    uint64 ResolutionSerial = 0;
     TArray<FString> Worlds;
     TArray<FRiftCard> Cards;
     FRiftSeat Seats[2];

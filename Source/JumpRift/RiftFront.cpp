@@ -292,8 +292,46 @@ void ARiftHUD::HandleFront(const FHit& Hit)
             View = EView::Arcade;
             break;
         case EAction::Options: View = EView::Options; break;
-        case EAction::Tutorial: View = EView::Tutorial; TutorialPage = 0; break;
-        case EAction::TutorialPage: TutorialPage = FMath::Clamp(TutorialPage + Hit.A, 0, 6); break;
+        case EAction::Tutorial: View = EView::Tutorial; TutorialPage = LessonDetail = 0; break;
+        case EAction::TutorialPage:
+            if (Hit.A >= 300 && Hit.A <= 309)
+            {
+                if (TutorialPage != 3) break;
+                if (Hit.A == 300) LessonDetail = 6;
+                else if (LessonDetail == 6)
+                {
+                    switch (Hit.A)
+                    {
+                        case 301: Trials100.Move(-1); break;
+                        case 302: Trials100.Move(1); break;
+                        case 303: case 304: Trials100.Answer(Hit.A - 303); break;
+                        case 305: Trials100.Move(0); break;
+                        case 306: Trials100.Move(-20); break;
+                        case 307: Trials100.Move(20); break;
+                        default: break;
+                    }
+                }
+                break;
+            }
+            if (TutorialPage == 3 && Hit.A == 200)
+            {
+                Lab40.Start(0);
+                LessonDetail = 5;
+                break;
+            }
+            if (Hit.A >= 210 && Hit.A < 226)
+            {
+                if (TutorialPage == 3 && LessonDetail == 5) Lab40.Press(Hit.A-210);
+                break;
+            }
+            if (Hit.A >= 100 && Hit.A <= 104)
+            {
+                if (TutorialPage == 3) LessonDetail = Hit.A - 100;
+                break;
+            }
+            LessonDetail = 0;
+            TutorialPage = FMath::Clamp(TutorialPage + Hit.A, 0, 6);
+            break;
         case EAction::CreditsNext:
             if (bTrueCredits && Now - CreditsAt >= 32)
             {
